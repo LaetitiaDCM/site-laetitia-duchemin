@@ -400,7 +400,9 @@ if(!isApp){
   var slot=document.getElementById('avent');
   if(slot){ slot.className='av'; box=slot; box.innerHTML=calendarHTML(); }
   if(NY&&!store.off&&document.querySelector('.hero')) setTimeout(function(){fireworks()},900);
-  hideLutin();
+  /* Sur l'accueil, ce script est lu juste après l'emplacement du calendrier, avant la suite de la page (pas de saut) :
+     le lutin, qui se place dans toute la page, attend qu'elle soit lue. Ailleurs (defer), il se place tout de suite. */
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',hideLutin); else hideLutin();
 }
 
 /* Pour l'appli : elle affiche le calendrier dans son accueil et met l'outil du jour en tête. */
