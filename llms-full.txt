@@ -5030,7 +5030,7 @@ Prendre rendez-vous
 
 - Les addictions comportementales : jeux d'argent, jeux vidéo, écrans, achats, travail, sport…
 
-- Les troubles du comportement alimentaire, qui relèvent à la fois du comportement et de l'alimentation.
+- Les troubles du comportement alimentaire, souvent rapprochés des addictions comportementales.
 
 - La pornographie et les comportements sexuels compulsifs (voir plus bas).
 
@@ -5069,6 +5069,12 @@ EAu moins cinq des neuf critères suivants :
 FCertains de ces éléments durent depuis plus d'un mois ou se répètent sur une longue période.
 
 Ces critères sont un repère historique, utile pour comprendre ce que les addictions ont en commun, avec ou sans substance : ils ne constituent pas une grille diagnostique officielle. La classification de l'Organisation mondiale de la santé (CIM-11) décrit les troubles liés à l'usage de substances et, du côté des comportements, deux troubles : le trouble du jeu d'argent et le trouble du jeu vidéo. Le trouble du comportement sexuel compulsif y est classé à part, parmi les troubles du contrôle des impulsions (voir pornographie et comportements sexuels compulsifs). Le diagnostic se fait en consultation.
+
+## Où en êtes-vous ?
+
+S'interroger sur une perte de contrôle est un bon indicateur que l'on devrait en discuter avec un professionnel de santé. L'association Généralistes et Addictions Hauts-de-France propose l'Addicto'repère, un support visuel pour réfléchir à une consommation ou à un comportement et en parler. Il ne pose pas de diagnostic.
+
+Voir l'affiche Addicto'repère (PDF, site de l'association) : https://gahdf.fr/wp-content/uploads/2025/09/AddictoRepere-Affiche-A4.pdf
 
 ## Une stratégie de régulation
 
@@ -5138,7 +5144,7 @@ Depuis plus de dix ans, j'accompagne différentes addictions : alcool, tabac, m�
 
 ## Quand consulter
 
-Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute anonymes et gratuites existent : Alcool Info Service (0 980 980 930), Drogues Info Service (0 800 23 13 13), Joueurs Info Service (09 74 75 13 13), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
+Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute peuvent vous répondre : Alcool Info Service (0 980 980 930, anonyme et non surtaxé), Drogues Info Service (0 800 23 13 13, anonyme et gratuit), Joueurs Info Service (09 74 75 13 13, anonyme et non surtaxé), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
 
 ## Questions fréquentes
 
