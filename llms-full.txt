@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 52 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 18 novembre 2026.
+> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 18 novembre 2026.
 
 ---
 
@@ -5144,7 +5144,7 @@ Depuis plus de dix ans, j'accompagne différentes addictions : alcool, tabac, m�
 
 ## Quand consulter
 
-Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute peuvent vous répondre : Alcool Info Service (0 980 980 930, anonyme et non surtaxé), Drogues Info Service (0 800 23 13 13, anonyme et gratuit), Joueurs Info Service (09 74 75 13 13, anonyme et non surtaxé), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
+Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute peuvent vous répondre : Alcool Info Service (0 980 980 930, anonyme et non surtaxé), Drogues Info Service (0 800 23 13 13, anonyme et gratuit), Joueurs Info Service (09 74 75 13 13, anonyme et non surtaxé), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
 
 ## Questions fréquentes
 
@@ -5264,7 +5264,7 @@ Pour certains médicaments, même une consommation occasionnelle compte. Quelque
 - Antidiabétiques et insuline : le risque d'hypoglycémie augmente.
 - Anticoagulants de type antivitamine K : une forte consommation occasionnelle augmente le risque d'hémorragie.
 - Paracétamol : chez les personnes qui boivent beaucoup régulièrement, il devient plus vite toxique pour le foie.
-- La pilule : l'alcool n'en annule pas l'effet. En revanche, des vomissements après la prise l'empêchent d'agir, et l'ivresse peut faire oublier un comprimé.
+- La pilule : des vomissements peu après la prise l'empêchent d'agir, et l'ivresse peut faire oublier un comprimé.
 
 En cas de doute, demandez conseil à votre pharmacien ou à votre médecin.
 

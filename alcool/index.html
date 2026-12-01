@@ -473,6 +473,8 @@ figure figcaption a{padding-block:.7rem}
 .jz-warn:not(:empty){padding:.8rem 1rem;border-left:3px solid #b23a3a;text-align:left;background:var(--c-lav);border-radius:0 12px 12px 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .byline{color:var(--muted);font-size:.95rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .jeu-fb.err{color:#ffb4b4}}
+:root[data-theme="dark"] .jeu-fb.err{color:#ffb4b4}
 </style>
 <style id="nav-dd">
 .nav .nav-top{display:flex;gap:1rem;align-items:center;list-style:none;margin:0;padding:0}
@@ -584,8 +586,8 @@ figure figcaption a{padding-block:.7rem}
         <li class="dd here">
           <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-addictions">Addictions<span class="dd-caret" aria-hidden="true"></span></button>
           <ul class="dd-panel" id="dd-addictions">
-            <li><a href="/addictions/" class="dd-main" aria-current="page">Addictions</a></li>
-            <li><a href="/alcool/">Alcool</a></li>
+            <li><a href="/addictions/" class="dd-main">Addictions</a></li>
+            <li><a href="/alcool/" aria-current="page">Alcool</a></li>
             <li><a href="/pornographie-comportements-sexuels-compulsifs/">Pornographie et compulsions sexuelles</a></li>
           </ul>
         </li>
@@ -683,7 +685,7 @@ figure figcaption a{padding-block:.7rem}
       <li><strong>Antidiabétiques et insuline :</strong> le risque d'hypoglycémie augmente.</li>
       <li><strong>Anticoagulants de type antivitamine K :</strong> une forte consommation occasionnelle augmente le risque d'hémorragie.</li>
       <li><strong>Paracétamol :</strong> chez les personnes qui boivent beaucoup régulièrement, il devient plus vite toxique pour le foie.</li>
-      <li><strong>La pilule :</strong> l'alcool n'en annule pas l'effet. En revanche, des vomissements après la prise l'empêchent d'agir, et l'ivresse peut faire oublier un comprimé.</li>
+      <li><strong>La pilule :</strong> des vomissements peu après la prise l'empêchent d'agir, et l'ivresse peut faire oublier un comprimé.</li>
     </ul>
     <p>En cas de doute, demandez conseil à votre pharmacien ou à votre médecin.</p>
     <h2 id="remplissez-le-verre">Jeu : remplissez le verre</h2>
@@ -692,7 +694,7 @@ figure figcaption a{padding-block:.7rem}
       <p class="jeu-step" id="jv-step">Verre 1 sur 4</p>
       <p class="jeu-q" id="jv-q">Vin à 12°. Versez la quantité d'un verre standard.</p>
       <svg id="jv-svg" viewBox="0 0 200 230" width="200" height="230" role="img" aria-labelledby="jv-q jv-vol"><clipPath id="jv-cp"><path id="jv-clip" d=""/></clipPath><rect id="jv-liq" x="0" y="230" width="200" height="0" clip-path="url(#jv-cp)"/><path id="jv-out" d="" fill="none" stroke-width="2.5"/><line id="jv-tgt" x1="28" x2="146" y1="0" y2="0" stroke-width="2" stroke-dasharray="6 5" visibility="hidden"/><text id="jv-tl" x="150" y="0" font-size="14" visibility="hidden">repère</text></svg>
-      <p class="jeu-vol" id="jv-vol" aria-live="polite">0 cl</p>
+      <p class="jeu-vol" id="jv-vol">0 cl</p>
       <label class="sr" for="jv-sl">Quantité versée, en centilitres</label>
       <input type="range" id="jv-sl" min="0" max="25" step="0.5" value="0">
       <div class="jeu-btns"><button type="button" class="btn" id="jv-minus">− Moins</button><button type="button" class="btn" id="jv-plus">+ Plus</button></div>
@@ -705,7 +707,7 @@ figure figcaption a{padding-block:.7rem}
       <p class="jeu-q" id="jz-q">Combien de verres standard avez-vous bus ?</p>
       <div class="jeu-btns jz"><button type="button" class="btn" id="jz-m" aria-label="Un verre de moins">−</button><span class="jz-n" id="jz-n">1</span><button type="button" class="btn" id="jz-p" aria-label="Un verre de plus">+</button></div>
       <p class="jeu-small" id="jz-lbl">verre standard</p>
-      <div class="jz-res" aria-live="polite"><p class="jeu-small">Retour à zéro</p><p class="jz-big" id="jz-res">environ 2 h</p><p class="jeu-small">après le dernier verre, parfois plus</p></div>
+      <div class="jz-res" aria-live="polite" aria-atomic="true"><p class="sr" id="jz-sr">1 verre standard</p><p class="jeu-small">Retour à zéro</p><p class="jz-big" id="jz-res">environ 2 h</p><p class="jeu-small">après le dernier verre, parfois plus</p></div>
       <p class="jz-warn" id="jz-warn" aria-live="polite"></p>
     </div>
     <ul class="dash">
@@ -885,7 +887,7 @@ var S={wine:{p:"M50 20 L150 20 L135 150 L65 150 Z",top:20,bot:150},beer:{p:"M45 
 var i=0,sl=$('jv-sl');
 function f(x){return (Math.round(x*10)/10).toString().replace('.',',')}
 function y(cl){var q=Q[i],s=S[q.shape];return s.bot-(s.bot-s.top)*cl/q.cap}
-function draw(){var v=+sl.value,yy=y(v);$('jv-liq').setAttribute('y',yy);$('jv-liq').setAttribute('height',230-yy);$('jv-vol').textContent=f(v)+' cl'}
+function draw(){var v=+sl.value,yy=y(v);sl.setAttribute('aria-valuetext',f(v)+' cl');$('jv-liq').setAttribute('y',yy);$('jv-liq').setAttribute('height',230-yy);$('jv-vol').textContent=f(v)+' cl'}
 function hideT(){$('jv-tgt').setAttribute('visibility','hidden');$('jv-tl').setAttribute('visibility','hidden')}
 function load(){var q=Q[i],s=S[q.shape];$('jv-step').textContent='Verre '+(i+1)+' sur 4';$('jv-q').textContent=q.t;$('jv-out').setAttribute('d',s.p);$('jv-clip').setAttribute('d',s.p);$('jv-liq').setAttribute('fill',q.color);sl.max=q.cap;sl.step=q.cap<=12?0.5:1;sl.value=0;hideT();$('jv-fb').textContent='';$('jv-fb').className='jeu-fb';$('jv-next').textContent=i<3?'Verre suivant':'Recommencer';draw()}
 sl.addEventListener('input',function(){draw();$('jv-fb').textContent=''});
@@ -898,7 +900,7 @@ m+=r>1.15?"C'est plus que le repère ("+q.target+' cl).':r<0.85?"C'est moins que
 else m+='À la maison, les verres sont souvent plus remplis que dans un bar.';fb.textContent=m});
 $('jv-next').addEventListener('click',function(){i=(i+1)%4;load()});
 load();
-var n=1;function upd(){$('jz-n').textContent=n;$('jz-lbl').textContent=n>1?'verres standard':'verre standard';$('jz-res').textContent='environ '+(2*n)+' h';
+var n=1;function upd(){$('jz-n').textContent=n;$('jz-lbl').textContent=n>1?'verres standard':'verre standard';$('jz-res').textContent='environ '+(2*n)+' h';$('jz-sr').textContent=n+(n>1?' verres standard':' verre standard');
 $('jz-warn').textContent=n>=8?"C'est une grande quantité. Si une personne ne réagit plus ou ne se réveille pas : appelez le 15 ou le 18, placez-la sur le côté et restez avec elle.":''}
 $('jz-p').addEventListener('click',function(){if(n<20){n++;upd()}});$('jz-m').addEventListener('click',function(){if(n>1){n--;upd()}});upd();
 })();
