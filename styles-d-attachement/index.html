@@ -30,7 +30,7 @@
    "name": "Styles d'attachement et théorie de l'attachement — L. Duchemin",
    "description": "Styles et types d'attachement (sécure, anxieux, évitant, désorganisé) : d'où ils viennent, leurs effets à l'âge adulte et l'accompagnement en ligne.",
    "inLanguage": "fr",
-   "dateModified": "2026-11-04",
+   "dateModified": "2026-12-01",
    "about": {
     "@type": "Thing",
     "name": "Styles d'attachement"
@@ -427,6 +427,16 @@ figure figcaption a{padding-block:.7rem}
 .toc a{display:block;padding-block:.7rem;line-height:1.35}
 .refs-list a{overflow-wrap:anywhere}
 @media (max-width:360px){.brand{gap:.6rem}.brand .mark{width:34px}.brand b{font-size:.84rem;letter-spacing:.08em}.brand small{font-size:.78rem;letter-spacing:.02em}.menu-btn{padding:.45rem .8rem}} /* en-tête à 320 px (02/11/2026) */
+.carte-att{margin:1.4rem 0 2rem;padding:1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.carte-att svg{display:block;width:100%;max-width:420px;height:auto;margin:0 auto}
+.carte-att .ca-t{font-family:var(--serif);font-size:17px;font-weight:500;fill:var(--heading)}
+.carte-att .ca-s{font-size:14px;fill:var(--muted)}
+#ca-dot{fill:#993556;stroke:#fff;stroke-width:3;transition:cx .15s,cy .15s}
+.ca-row{display:grid;grid-template-columns:1fr auto;gap:.2rem .8rem;align-items:center;margin:.7rem 0}
+.ca-row label{font-size:.95rem;color:var(--ink)}
+.ca-row output{font-weight:500;color:var(--heading);text-align:right}
+.ca-row input{grid-column:1/-1;width:100%;min-height:44px;accent-color:#d9a648}
+.ca-out{text-align:center;margin:.6rem 0 0;min-height:3em;color:var(--ink)}
 </style>
 <style id="nav-dd">
 .nav .nav-top{display:flex;gap:1rem;align-items:center;list-style:none;margin:0;padding:0}
@@ -641,6 +651,30 @@ figure figcaption a{padding-block:.7rem}
 <text x="419" y="450" text-anchor="middle" class="q-d">distance aux émotions</text>
 </svg></figure>
     <p>Aujourd'hui, les chercheurs décrivent plutôt l'attachement adulte selon deux dimensions continues, l'anxiété d'abandon et l'évitement de la proximité : chacun se situe quelque part sur ces deux axes, plutôt que dans une case.</p>
+    <p>Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette. Déplacez les deux curseurs pour le voir. Si vous avez fait le test <a href="/test-style-d-attachement/">« Quel est mon style d'attachement ? »</a>, vous pouvez y reporter vos deux scores sur 7.</p>
+    <div class="carte-att" id="carte-continuum">
+      <svg viewBox="0 0 340 340" role="img" aria-labelledby="ca-out">
+        <defs>
+          <linearGradient id="ca-gx" x1="0" x2="1"><stop offset="0" stop-color="#5DCAA5" stop-opacity=".4"/><stop offset="1" stop-color="#7F77DD" stop-opacity=".4"/></linearGradient>
+          <linearGradient id="ca-gy" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#D85A30" stop-opacity=".4"/></linearGradient>
+        </defs>
+        <rect x="30" y="10" width="300" height="300" rx="14" fill="url(#ca-gx)"/>
+        <rect x="30" y="10" width="300" height="300" rx="14" fill="url(#ca-gy)"/>
+        <text x="85" y="288" class="ca-t" text-anchor="middle">Sécure</text>
+        <text x="275" y="288" class="ca-t" text-anchor="middle">Évitant</text>
+        <text x="275" y="303" class="ca-s" text-anchor="middle">(détaché)</text>
+        <text x="85" y="40" class="ca-t" text-anchor="middle">Anxieux</text>
+        <text x="85" y="55" class="ca-s" text-anchor="middle">(préoccupé)</text>
+        <text x="275" y="40" class="ca-t" text-anchor="middle">Désorganisé</text>
+        <text x="275" y="55" class="ca-s" text-anchor="middle">(craintif)</text>
+        <text x="180" y="332" class="ca-s" text-anchor="middle">Évitement de l'intimité →</text>
+        <text x="14" y="160" class="ca-s" text-anchor="middle" transform="rotate(-90 14 160)">Anxiété d'abandon →</text>
+        <circle id="ca-dot" cx="80" cy="260" r="11"/>
+      </svg>
+      <div class="ca-row"><label for="ca-av">Évitement de l'intimité</label><input type="range" id="ca-av" min="1" max="7" step="0.1" value="2"><output id="ca-avv" for="ca-av">2,0 / 7</output></div>
+      <div class="ca-row"><label for="ca-ax">Anxiété d'abandon</label><input type="range" id="ca-ax" min="1" max="7" step="0.1" value="2"><output id="ca-axv" for="ca-ax">2,0 / 7</output></div>
+      <p class="ca-out" id="ca-out" aria-live="polite"></p>
+    </div>
     <h2 id="un-style-preferentiel">Un style préférentiel, mais pas une étiquette</h2>
     <p>Les conceptions actuelles de la théorie de l'attachement insistent sur un point : nous avons souvent un style d'attachement préférentiel, mais aussi des styles différents selon les personnes que nous côtoyons et selon l'environnement : on peut se sentir en sécurité avec un ami et beaucoup plus insécure dans une relation amoureuse ou au travail. Ce ne sont pas des étiquettes figées, mais des tendances qui continuent d'influencer les relations à l'âge adulte, sans les déterminer.</p>
     <h2 id="style-insecure-ou-trouble">Style insécure ou trouble de l'attachement : ce que c'est, ce que ce n'est pas</h2>
@@ -740,7 +774,7 @@ figure figcaption a{padding-block:.7rem}
       <p>Éditrice du site : Laetitia Duchemin, psychologue clinicienne exerçant en libéral, titre professionnel de psychologue, n° ADELI 809305931, n° RPPS 10009112649, SIREN 821 507 720. Directrice de la publication : Laetitia Duchemin. Contact : duchemin.laetitia.psy@gmail.com, 07 59 56 06 00, ou formulaire de contact de ma page de réservation Deiz. Hébergeur du site : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis, +1 888 993 5273. La prise de rendez-vous en ligne est assurée par la plateforme Deiz. Les contenus de ce site (textes, visuels, identité graphique) sont protégés par le droit d'auteur. Ce site n'utilise pas de cookies de suivi ; les coordonnées que vous transmettez par email ou par le formulaire de contact servent uniquement à répondre à votre demande, et vous disposez d'un droit d'accès, de rectification et de suppression en m'écrivant à l'adresse ci-dessus, ainsi que du droit d'introduire une réclamation auprès de la CNIL (cnil.fr). J'exerce dans le respect du Code de déontologie des psychologues ; pour toute question déontologique, vous pouvez saisir la Commission nationale consultative de déontologie des psychologues (CNCDP).</p>
       <p><a href="/mentions-legales/" style="display:inline-block;padding-block:.7rem">Mentions légales complètes</a></p>
     </details>
-    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 4 novembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
+    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 1er décembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
   </div>
 </footer>
 <script>
@@ -750,6 +784,17 @@ figure figcaption a{padding-block:.7rem}
   n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
+</script>
+<script>
+(function(){var av=document.getElementById('ca-av');if(!av)return;var ax=document.getElementById('ca-ax'),dot=document.getElementById('ca-dot'),out=document.getElementById('ca-out');
+var ST=[['sec','sécure','/attachement-secure/'],['anx','anxieux','/attachement-anxieux/'],['evi','évitant','/attachement-evitant/'],['des','désorganisé','/attachement-desorganise/']];
+function f(v){return v.toFixed(1).replace('.',',')+'\u00a0/\u00a07'}
+function upd(){var V=(+av.value-1)/6,A=(+ax.value-1)/6;dot.setAttribute('cx',62+V*236);dot.setAttribute('cy',255-A*170);
+document.getElementById('ca-avv').textContent=f(+av.value);document.getElementById('ca-axv').textContent=f(+ax.value);
+var w={sec:(1-A)*(1-V),anx:A*(1-V),evi:(1-A)*V,des:A*V};var o=ST.slice().sort(function(x,y){return w[y[0]]-w[x[0]]});
+out.innerHTML='';out.appendChild(document.createTextNode('Plutôt du côté du style '));var a=document.createElement('a');a.href=o[0][2];a.textContent=o[0][1];out.appendChild(a);
+if(w[o[0][0]]-w[o[1][0]]<0.08){out.appendChild(document.createTextNode(', avec une part du style '));var b=document.createElement('a');b.href=o[1][2];b.textContent=o[1][1];out.appendChild(b);out.appendChild(document.createTextNode(' : la frontière n\u2019est pas nette.'))}else out.appendChild(document.createTextNode('.'))}
+av.addEventListener('input',upd);ax.addEventListener('input',upd);upd()})();
 </script>
 <script id="nav-dd-js">
 (function(){
