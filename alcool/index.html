@@ -457,7 +457,7 @@ figure figcaption a{padding-block:.7rem}
 .jeu-step,.jeu-small{font-size:.95rem;color:var(--muted);margin:0}
 .jeu-q{font-size:1.1rem;color:var(--ink);margin:.3rem 0 .6rem}
 .jeu svg{display:block;margin:.4rem auto;max-width:100%;height:auto}
-#jv-out{stroke:var(--muted)}#jv-tgt{stroke:var(--ink)}#jv-tl{fill:var(--ink)}
+#jv-svg .jv-line{stroke:var(--muted);stroke-opacity:.7}#jv-svg .jv-tgt{stroke:var(--ink)}#jv-svg .jv-tl{fill:var(--ink)}
 .jeu-vol{font-size:1.3rem;font-weight:500;color:var(--heading);margin:.2rem 0}
 .jeu input[type=range]{width:100%;min-height:44px;accent-color:#d9a648}
 .jeu-btns{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:.6rem 0}
@@ -693,7 +693,7 @@ figure figcaption a{padding-block:.7rem}
     <div class="jeu" id="jeu-verre">
       <p class="jeu-step" id="jv-step">Verre 1 sur 4</p>
       <p class="jeu-q" id="jv-q">Vin à 12°. Versez la quantité d'un verre standard.</p>
-      <svg id="jv-svg" viewBox="0 0 200 230" width="200" height="230" role="img" aria-labelledby="jv-q jv-vol"><clipPath id="jv-cp"><path id="jv-clip" d=""/></clipPath><rect id="jv-liq" x="0" y="230" width="200" height="0" clip-path="url(#jv-cp)"/><path id="jv-out" d="" fill="none" stroke-width="2.5"/><line id="jv-tgt" x1="28" x2="146" y1="0" y2="0" stroke-width="2" stroke-dasharray="6 5" visibility="hidden"/><text id="jv-tl" x="150" y="0" font-size="14" visibility="hidden">repère</text></svg>
+      <svg id="jv-svg" viewBox="0 0 220 260" width="220" height="260" role="img" aria-labelledby="jv-q jv-vol"></svg>
       <p class="jeu-vol" id="jv-vol">0 cl</p>
       <label class="sr" for="jv-sl">Quantité versée, en centilitres</label>
       <input type="range" id="jv-sl" min="0" max="25" step="0.5" value="0">
@@ -879,23 +879,58 @@ figure figcaption a{padding-block:.7rem}
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};if(!$('jeu-verre'))return;
-var Q=[{t:"Vin à 12°. Versez la quantité d'un verre standard.",cap:25,deg:12,target:10,color:"#993556",shape:"wine"},
-{t:"Bière à 5°. Versez la quantité d'un verre standard.",cap:50,deg:5,target:25,color:"#EF9F27",shape:"beer"},
-{t:"Whisky à 40°. Versez la quantité d'un verre standard.",cap:12,deg:40,target:3,color:"#BA7517",shape:"shot"},
-{t:"Maintenant, servez un verre de vin à 12° comme chez vous.",cap:25,deg:12,target:null,color:"#993556",shape:"wine"}];
-var S={wine:{p:"M50 20 L150 20 L135 150 L65 150 Z",top:20,bot:150},beer:{p:"M45 20 L155 20 L145 215 L55 215 Z",top:20,bot:215},shot:{p:"M65 100 L135 100 L128 215 L72 215 Z",top:100,bot:215}};
-var i=0,sl=$('jv-sl');
-function f(x){return (Math.round(x*10)/10).toString().replace('.',',')}
-function y(cl){var q=Q[i],s=S[q.shape];return s.bot-(s.bot-s.top)*cl/q.cap}
-function draw(){var v=+sl.value,yy=y(v);sl.setAttribute('aria-valuetext',f(v)+' cl');$('jv-liq').setAttribute('y',yy);$('jv-liq').setAttribute('height',230-yy);$('jv-vol').textContent=f(v)+' cl'}
-function hideT(){$('jv-tgt').setAttribute('visibility','hidden');$('jv-tl').setAttribute('visibility','hidden')}
-function load(){var q=Q[i],s=S[q.shape];$('jv-step').textContent='Verre '+(i+1)+' sur 4';$('jv-q').textContent=q.t;$('jv-out').setAttribute('d',s.p);$('jv-clip').setAttribute('d',s.p);$('jv-liq').setAttribute('fill',q.color);sl.max=q.cap;sl.step=q.cap<=12?0.5:1;sl.value=0;hideT();$('jv-fb').textContent='';$('jv-fb').className='jeu-fb';$('jv-next').textContent=i<3?'Verre suivant':'Recommencer';draw()}
-sl.addEventListener('input',function(){draw();$('jv-fb').textContent=''});
-$('jv-plus').addEventListener('click',function(){sl.value=Math.min(+sl.max,+sl.value+(+sl.step));draw()});
-$('jv-minus').addEventListener('click',function(){sl.value=Math.max(0,+sl.value-(+sl.step));draw()});
+var NS='http://www.w3.org/2000/svg';
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+var Q=[{t:"Vin à 12°. Versez la quantité d'un verre standard.",cap:25,deg:12,target:10,color:[153,53,86],shape:"wine"},
+{t:"Bière à 5°. Versez la quantité d'un verre standard.",cap:50,deg:5,target:25,color:[232,160,44],shape:"beer"},
+{t:"Whisky à 40°. Versez la quantité d'un verre standard.",cap:12,deg:40,target:3,color:[186,117,23],shape:"shot"},
+{t:"Maintenant, servez un verre de vin à 12° comme chez vous.",cap:25,deg:12,target:null,color:[153,53,86],shape:"wine"}];
+var CX=110;
+var S={
+wine:{top:22,bot:150,hw:function(y){var t=(y-22)/128;return 58*Math.sqrt(Math.max(0,1-t*t*t))+2},stem:true},
+beer:{top:18,bot:236,hw:function(y){return 56-12*(y-18)/218},base:10},
+shot:{top:128,bot:228,hw:function(y){return 38-6*(y-128)/100},base:14}};
+var svg=$('jv-svg'),sl=$('jv-sl'),i=0,cur=0,goal=0,raf=0,tab=[];
+function rgb(c,k){return 'rgb('+c.map(function(v){return Math.max(0,Math.min(255,Math.round(v*k)))}).join(',')+')'}
+function body(s){var L=[],R=[],y;for(y=s.top;y<=s.bot;y+=2){L.push((CX-s.hw(y)).toFixed(1)+' '+y);R.unshift((CX+s.hw(y)).toFixed(1)+' '+y)}return 'M'+L.join(' L')+' L'+R.join(' L')+' Z'}
+function table(s){tab=[{y:s.bot,v:0}];var v=0;for(var y=s.bot;y>s.top;y-=1){var h=s.hw(y-0.5);v+=h*h;tab.push({y:y-1,v:v})}var m=tab[tab.length-1].v;tab.forEach(function(p){p.v/=m})}
+function yOf(frac){if(frac<=0)return tab[0].y;for(var k=1;k<tab.length;k++)if(tab[k].v>=frac){var a=tab[k-1],b=tab[k];return a.y+(b.y-a.y)*(frac-a.v)/(b.v-a.v)}return tab[tab.length-1].y}
+var g={};
+function build(){var q=Q[i],s=S[q.shape];svg.innerHTML='';table(s);var d=body(s),c=q.color;
+var defs=el('defs',{});
+var lg=el('linearGradient',{id:'jv-lg',x1:0,x2:1,y1:0,y2:0},defs);[[0,.55],[.35,1.08],[.6,1],[1,.5]].forEach(function(p){el('stop',{offset:p[0],'stop-color':rgb(c,p[1])},lg)});
+var gg=el('linearGradient',{id:'jv-gg',x1:0,x2:1,y1:0,y2:0},defs);[[0,.5],[.15,.12],[.8,.05],[1,.35]].forEach(function(p){el('stop',{offset:p[0],'stop-color':'#fff','stop-opacity':p[1]},gg)});
+var cp=el('clipPath',{id:'jv-cp'},defs);el('path',{d:d},cp);
+el('ellipse',{cx:CX,cy:(s.stem?248:s.bot+s.base)+4,rx:s.hw(s.bot)+(s.stem?14:8),ry:5,fill:'rgba(0,0,0,.12)'});
+if(s.stem){el('path',{d:'M'+(CX-3)+' 150 L'+(CX-4)+' 240 L'+(CX+4)+' 240 L'+(CX+3)+' 150 Z',fill:'url(#jv-gg)',class:'jv-line'});el('ellipse',{cx:CX,cy:242,rx:40,ry:7,fill:'url(#jv-gg)',class:'jv-line'})}
+else el('path',{d:'M'+(CX-s.hw(s.bot))+' '+s.bot+' L'+(CX-s.hw(s.bot))+' '+(s.bot+s.base)+' Q'+CX+' '+(s.bot+s.base+6)+' '+(CX+s.hw(s.bot))+' '+(s.bot+s.base)+' L'+(CX+s.hw(s.bot))+' '+s.bot+' Z',fill:'url(#jv-gg)',class:'jv-line'});
+el('path',{d:d,fill:'url(#jv-gg)'});
+var lq=el('g',{'clip-path':'url(#jv-cp)'});
+g.liq=el('rect',{x:0,y:300,width:220,height:0,fill:'url(#jv-lg)'},lq);
+g.surf=el('ellipse',{cx:CX,cy:300,rx:0,ry:0,fill:rgb(c,1.35)},lq);
+g.foam=q.shape=='beer'?el('rect',{x:0,y:300,width:220,height:0,fill:'#fff8e8',opacity:.95},lq):null;
+el('path',{d:d,fill:'none',class:'jv-line','stroke-width':1.6});
+el('ellipse',{cx:CX,cy:s.top,rx:s.hw(s.top),ry:Math.max(4,s.hw(s.top)*.14),fill:'rgba(255,255,255,.08)',class:'jv-line','stroke-width':1.6});
+el('path',{d:'M'+(CX-s.hw(s.top)+9)+' '+(s.top+12)+' Q'+(CX-s.hw((s.top+s.bot)/2)+6)+' '+((s.top+s.bot)/2)+' '+(CX-s.hw(s.bot-10)+8)+' '+(s.bot-12),fill:'none',stroke:'#fff','stroke-width':3,'stroke-linecap':'round',opacity:.55});
+g.tgt=el('ellipse',{cx:CX,cy:0,rx:0,ry:0,fill:'none',class:'jv-tgt','stroke-width':2,'stroke-dasharray':'5 4',visibility:'hidden'});
+g.tl=el('text',{x:0,y:0,'font-size':14,class:'jv-tl',visibility:'hidden'});g.tl.textContent='repère';
+cur=0;goal=0;render()}
+function render(){var q=Q[i],s=S[q.shape],f=cur/q.cap,y=yOf(f),h=s.hw(y);
+g.liq.setAttribute('y',y);g.liq.setAttribute('height',Math.max(0,s.bot-y+2));
+var on=f>0.002;g.surf.setAttribute('cy',y);g.surf.setAttribute('rx',on?h:0);g.surf.setAttribute('ry',on?Math.max(2.5,h*.13):0);
+if(g.foam){g.foam.setAttribute('y',y-3);g.foam.setAttribute('height',on?Math.min(10,(s.bot-y)*.25)+3:0)}
+$('jv-vol').textContent=fmt(cur)+' cl'}
+function anim(){var d=goal-cur;if(Math.abs(d)<0.02){cur=goal;render();raf=0;return}cur+=d*0.18;render();raf=requestAnimationFrame(anim)}
+function setGoal(v){goal=v;$('jv-vol').textContent=fmt(v)+' cl';sl.setAttribute('aria-valuetext',fmt(v)+' cl');if(matchMedia('(prefers-reduced-motion: reduce)').matches){cur=v;render();return}if(!raf)raf=requestAnimationFrame(anim)}
+function fmt(x){return (Math.round(x*10)/10).toString().replace('.',',')}
+function hideT(){g.tgt.setAttribute('visibility','hidden');g.tl.setAttribute('visibility','hidden')}
+function load(){var q=Q[i];$('jv-step').textContent='Verre '+(i+1)+' sur 4';$('jv-q').textContent=q.t;sl.max=q.cap;sl.step=q.cap<=12?0.5:1;sl.value=0;build();hideT();$('jv-fb').textContent='';$('jv-fb').className='jeu-fb';$('jv-next').textContent=i<3?'Verre suivant':'Recommencer';setGoal(0)}
+sl.addEventListener('input',function(){setGoal(+sl.value);$('jv-fb').textContent=''});
+$('jv-plus').addEventListener('click',function(){sl.value=Math.min(+sl.max,+sl.value+(+sl.step));setGoal(+sl.value)});
+$('jv-minus').addEventListener('click',function(){sl.value=Math.max(0,+sl.value-(+sl.step));setGoal(+sl.value)});
 $('jv-check').addEventListener('click',function(){var q=Q[i],v=+sl.value,fb=$('jv-fb');if(v===0){fb.className='jeu-fb err';fb.textContent="Versez d'abord un peu de boisson.";return}
-fb.className='jeu-fb';var n=v*q.deg*0.08/10,m='Vous avez versé '+f(v)+' cl, soit environ '+f(n)+' verre'+(n>=2?'s':'')+' standard. ';
-if(q.target){var yy=y(q.target);$('jv-tgt').setAttribute('y1',yy);$('jv-tgt').setAttribute('y2',yy);$('jv-tl').setAttribute('y',yy+5);$('jv-tgt').setAttribute('visibility','visible');$('jv-tl').setAttribute('visibility','visible');var r=v/q.target;
+fb.className='jeu-fb';var n=v*q.deg*0.08/10,m='Vous avez versé '+fmt(v)+' cl, soit environ '+fmt(n)+' verre'+(n>=2?'s':'')+' standard. ';
+if(q.target){var s=S[q.shape],yy=yOf(q.target/q.cap),h=s.hw(yy);g.tgt.setAttribute('cy',yy);g.tgt.setAttribute('rx',h);g.tgt.setAttribute('ry',Math.max(2.5,h*.13));g.tl.setAttribute('x',CX+h+4);g.tl.setAttribute('y',yy+5);g.tgt.setAttribute('visibility','visible');g.tl.setAttribute('visibility','visible');var r=v/q.target;
 m+=r>1.15?"C'est plus que le repère ("+q.target+' cl).':r<0.85?"C'est moins que le repère ("+q.target+' cl).':'Vous êtes tout près du repère ('+q.target+' cl).'}
 else m+='À la maison, les verres sont souvent plus remplis que dans un bar.';fb.textContent=m});
 $('jv-next').addEventListener('click',function(){i=(i+1)%4;load()});
