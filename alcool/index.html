@@ -884,7 +884,7 @@ function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttr
 var Q=[{t:"Vin à 12°. Versez la quantité d'un verre standard.",cap:25,deg:12,target:10,color:[153,53,86],shape:"wine"},
 {t:"Bière à 5°. Versez la quantité d'un verre standard.",cap:50,deg:5,target:25,color:[232,160,44],shape:"beer"},
 {t:"Whisky à 40°. Versez la quantité d'un verre standard.",cap:12,deg:40,target:3,color:[186,117,23],shape:"shot"},
-{t:"Maintenant, servez un verre de vin à 12° comme chez vous.",cap:25,deg:12,target:null,color:[153,53,86],shape:"wine"}];
+{t:"Maintenant, servez un verre de vin à 12° comme chez vous.",cap:25,deg:12,target:10,home:true,color:[153,53,86],shape:"wine"}];
 var CX=110;
 var S={
 wine:{top:22,bot:150,hw:function(y){var t=(y-22)/128;return 58*Math.sqrt(Math.max(0,1-t*t*t))+2},stem:true},
@@ -931,8 +931,8 @@ $('jv-minus').addEventListener('click',function(){sl.value=Math.max(0,+sl.value-
 $('jv-check').addEventListener('click',function(){var q=Q[i],v=+sl.value,fb=$('jv-fb');if(v===0){fb.className='jeu-fb err';fb.textContent="Versez d'abord un peu de boisson.";return}
 fb.className='jeu-fb';var n=v*q.deg*0.08/10,m='Vous avez versé '+fmt(v)+' cl, soit environ '+fmt(n)+' verre'+(n>=2?'s':'')+' standard. ';
 if(q.target){var s=S[q.shape],yy=yOf(q.target/q.cap),h=s.hw(yy);g.tgt.setAttribute('cy',yy);g.tgt.setAttribute('rx',h);g.tgt.setAttribute('ry',Math.max(2.5,h*.13));g.tl.setAttribute('x',CX+h+4);g.tl.setAttribute('y',yy+5);g.tgt.setAttribute('visibility','visible');g.tl.setAttribute('visibility','visible');var r=v/q.target;
-m+=r>1.15?"C'est plus que le repère ("+q.target+' cl).':r<0.85?"C'est moins que le repère ("+q.target+' cl).':'Vous êtes tout près du repère ('+q.target+' cl).'}
-else m+='À la maison, les verres sont souvent plus remplis que dans un bar.';fb.textContent=m});
+if(q.home)m+="Le repère d'un verre standard est 10 cl. À la maison, les verres sont souvent plus remplis que dans un bar.";else m+=r>1.15?"C'est plus que le repère ("+q.target+' cl).':r<0.85?"C'est moins que le repère ("+q.target+' cl).':'Vous êtes tout près du repère ('+q.target+' cl).'}
+fb.textContent=m});
 $('jv-next').addEventListener('click',function(){i=(i+1)%4;load()});
 load();
 var n=1;function upd(){$('jz-n').textContent=n;$('jz-lbl').textContent=n>1?'verres standard':'verre standard';$('jz-res').textContent='environ '+(2*n)+' h';$('jz-sr').textContent=n+(n>1?' verres standard':' verre standard');
