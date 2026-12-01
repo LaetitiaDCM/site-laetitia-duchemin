@@ -356,7 +356,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .tr-pers{display:flex;flex-direction:column;gap:6px}.tr-pers+.tr-pers{margin-top:6px}.tr-call{min-height:44px;padding:9px 16px;color:var(--ink)}.tr-call[hidden]{display:none}
 .tr-add{align-self:flex-start;min-height:44px}
 .tr-bloc .confirm{scroll-margin-bottom:170px}
-@media print{#printArea.trp{font-size:9pt}#printArea.trp header{margin-bottom:4pt}#printArea.trp p{margin:4pt 0 0}#printArea.trp li{overflow-wrap:anywhere}#printArea.trp ul{margin:0;padding-left:14pt}#printArea.trp .blank{border-bottom:.6pt solid #cfc4ae;height:14pt;margin:0}#printArea.trp h2.pt{margin:8pt 0 2pt;break-after:avoid}}
+@media print{#printArea.trp{font-size:9pt}#printArea.trp header{margin-bottom:4pt}#printArea.trp p{margin:4pt 0 0}#printArea.trp p.urgp{margin-top:18pt}#printArea.trp li{overflow-wrap:anywhere}#printArea.trp ul{margin:0;padding-left:14pt}#printArea.trp .blank{border-bottom:.6pt solid #cfc4ae;height:14pt;margin:0}#printArea.trp h2.pt{margin:8pt 0 2pt;break-after:avoid}}
 #printArea{display:none}
 @media print{
   @page{size:A4 landscape;margin:12mm}
@@ -704,6 +704,7 @@ function vAccueil(){
    '<div class="top"><img src="img/logo.webp" alt="" width="40" height="40"><div><div class="n">Laetitia Duchemin</div><div class="r">Psychologue clinicienne intégrative</div></div></div>'+
    '<div class="hello"><h1 class="h1">'+hello()+'</h1><p>'+esc(d.charAt(0).toUpperCase()+d.slice(1))+'</p></div>'+
    installHTML()+'<button type="button" class="calm" data-tab="sos">'+RINGS+'<h2>Besoin de vous apaiser maintenant ?</h2><p>Trois outils pour faire baisser l’intensité, et les numéros d’urgence.</p><span class="go">Y aller</span></button>'+
+   '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
    (window.AVENT?AVENT.html():'')+
    secH('Écouter','ecouter')+'<ul class="rail">'+DATA.tracks.map(trackCard).join('')+'</ul>'+
    secH('Mon carnet','carnet',last?'Mes pages':'')+'<div class="rail tools">'+TOOLS.map(function(o){return toolCard(o,1)}).join('')+'</div>'+
@@ -803,7 +804,7 @@ function trPrint(){
   var st=document.getElementById('tqPage'); if(st) st.remove();
   st=document.createElement('style'); st.id='tqPage'; st.textContent='@page{size:A4 portrait;margin:12mm}'; document.body.appendChild(st);
   p.innerHTML='<header><h1>Ma trousse de secours</h1></header>'+TR_R.map(function(r){var v=trItems(r); return '<h2 class="pt">'+r.t+'</h2>'+(v.length?'<ul>'+v.map(function(x){return '<li>'+esc(x).replace(/\n/g,'<br>')+'</li>'}).join('')+'</ul>':'<p class="blank"></p><p class="blank"></p>')}).join('')+
-   '<p><b>En cas d’urgence :</b> 3114 (prévention du suicide) · 15 (SAMU) · 112</p><footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
+   '<p class="urgp"><b>En cas d’urgence :</b> 3114 (prévention du suicide) · 15 (SAMU) · 112</p><footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
   var done=function(){var x=document.getElementById('tqPage'); if(x) x.remove(); p.className=''; window.removeEventListener('afterprint',done)};
   window.addEventListener('afterprint',done);
   try{window.print()}catch(e){}
@@ -987,6 +988,30 @@ function entryText(e){
 
 /* ---------- rendu ---------- */
 var history=[];
+/* Bouton retour du téléphone ou du navigateur : chaque écran ouvert ajoute une entrée à l'historique, « retour » revient au précédent. */
+var navN=0, navLast='', navP=null, navBusy=false;
+function navSnap(){return {ld:1,n:navN,p:navP,tab:state.tab,fiche:state.fiche,entry:state.entry,tq:state.tq||null,kind:state.kind||null,stack:history.slice()}}
+function navPut(s,push){try{window.history[push?'pushState':'replaceState'](s,''); return true}catch(e){return false}}
+function navSync(){var s=navSnap(), j=JSON.stringify(s); if(j!==navLast&&navPut(s)) navLast=j}
+function navPush(){var s=navSnap(); s.y=window.scrollY; navPut(s); s=navSnap(); s.n=navN+1; s.p=state.tab; if(navPut(s,true)){navN++; navP=s.p; navLast=''}}
+/* bouton de l'appli : un second appui avant la fin du retour est ignoré */
+function navBack(){if(navBusy) return; navBusy=true; setTimeout(function(){navBusy=false},600); window.history.back()}
+function navKey(s){return [s.tab,s.tab==='fiche'?s.fiche:'',s.tab==='entry'?s.entry:'',s.tab==='test'?s.tq:''].join('|')}
+try{window.history.scrollRestoration='manual'; var s0=window.history.state; if(s0&&s0.ld){navN=s0.n; navP=s0.p}}catch(e){}
+addEventListener('popstate',function(ev){
+  var s=ev.state; if(!s||!s.ld) return;
+  var dl=document.querySelector('dialog.av-dlg'); if(dl&&dl.open) dl.close();
+  clearTimeout(tqTimer);
+  if(state.tab==='step'&&state.draft) readStep();
+  var back=s.n<=navN, same=navKey(s)===navKey(navSnap()); navN=s.n; navP=s.p;
+  /* écran qui n'existe plus (formulaire quitté ou enregistré, page effacée) ou identique à l'écran affiché : on passe au suivant */
+  var gone=(s.tab==='step'&&(!state.draft||state.draft.kind!==s.kind))||(s.tab==='entry'&&!load().entries.some(function(x){return x.id===s.entry}));
+  if((gone||same)&&s.n>0){ if(back) window.history.back(); else window.history.forward(); return }
+  if(s.tab==='test'&&(state.tq!==s.tq||!state.ts)){state.ts='intro'; state.ti=0; state.ta=[]; state.rels=[]; state.tsaved=false}
+  state.tab=gone?'carnet':s.tab; state.fiche=s.fiche; state.entry=s.entry; if(s.tab==='test') state.tq=s.tq; if(s.tab==='step'&&!gone) state.kind=s.kind;
+  history=s.stack.slice(); state.confirm=null; navLast=''; navBusy=false; render(); window.scrollTo(0,s.y||0);
+  var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1'); h.focus({preventScroll:true})}
+});
 function render(){
   var t=state.tab, html;
   if(t==='sos') html=vSOS(); else if(t==='outils') html=vOutils(); else if(t==='fiche') html=vFiche();
@@ -998,12 +1023,14 @@ function render(){
   if(t==='outils') renderRes();
   if(t==='ecouter') syncPlayer();
   syncMini();
+  navSync();
   var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',tests:'tests',test:'tests'}[t];
   document.querySelectorAll('.tabs [data-tab]').forEach(function(b){b.setAttribute('aria-current',b.dataset.tab===tabFor?'page':'false')});
 }
-function go(tab){if(state.tab!==tab) history.push(state.tab); state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
+function go(tab){if(state.tab!==tab){navPush(); history.push(state.tab)} state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
 
 function readStep(){
+  if(!state.draft) return;
   posCommit();
   main.querySelectorAll('textarea[data-k]').forEach(function(t){state.draft[t.dataset.k]=t.value});
   main.querySelectorAll('input[data-r]').forEach(function(r){state.draft[r.dataset.r]=+r.value});
@@ -1127,14 +1154,14 @@ aud.addEventListener('play',mediaSession);
 document.addEventListener('click',function(ev){
   var el=ev.target.closest('button,a'); if(!el||el.tagName==='A') return;
   var d=el.dataset;
-  if(d.tab){ if(state.tab==='step') readStep(); go(d.tab); return; }
+  if(d.tab){ if(state.tab==='step') readStep(); if(el.classList.contains('back')&&navN>0&&navP===d.tab){navBack();return} go(d.tab); return; }
   if(d.install&&deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.then(function(){deferredInstall=null;render()});return}
   if(d.insthide){try{localStorage.setItem('ld-inst-hide','1')}catch(x){} render();return}
   if(d.goB){state.b=[d.goB];state.f=[];state.q='';go('outils');return}
   if(d.b||d.f){var key=d.b?'b':'f',v=d.b||d.f,on=state[key][0]===v; state[key]=on?[]:[v]; main.querySelectorAll('[data-'+key+']').forEach(function(c){c.setAttribute('aria-pressed',!on&&c.dataset[key]===v)}); renderRes(); return}
   if(d.reset){state.b=[];state.f=[];state.q='';render();return}
   if(d.fiche){state.fiche=d.fiche;go('fiche');return}
-  if(d.back){var from=state.tab, prev=history.pop()||(from==='trousse'?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse') window.scrollTo(0,0); return}
+  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||(from==='trousse'?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse') window.scrollTo(0,0); return}
   if(d.mini){ if(d.mini==='open'){go('ecouter');return}
     if(d.mini==='pp'){ if(aud.paused){var pm=aud.play(); if(pm&&pm.catch)pm.catch(function(){})} else aud.pause(); return}
     if(d.mini==='close'){aud.pause(); try{aud.currentTime=0}catch(x){} aud.removeAttribute('src'); aud.load(); syncMini(); return} }
@@ -1153,7 +1180,7 @@ document.addEventListener('click',function(ev){
   if(d.edit){readStep();state.step=+d.edit;render();scrollActive();return}
   if(d.phdel){var op=state.draft.photo; delete state.draft.photo; posAuto(); phDel(op); phRefresh(true); return}
   if(d.next){readStep(); if(!filled(S()[state.step].k,state.draft)) return; state.step++;render();scrollActive();return}
-  if(d.quit){readStep();go('carnet');return}
+  if(d.quit){if(!state.draft) return; readStep(); state.draft=null; if(navN>0&&navP==='carnet') navBack(); else go('carnet'); return}
   if(d.save){readStep(); if(!filled(S()[S().length-1].k,state.draft)) return; var c=load(), e;
     if(state.editId){var old=c.entries.filter(function(x){return x.id===state.editId})[0]; e=Object.assign({},state.draft,{id:state.editId,date:old?old.date:new Date().toISOString()}); delete e.ex; c.entries=c.entries.map(function(x){return x.id===state.editId?e:x}); state.editId=null;}
     else {e=Object.assign({id:'e'+Date.now(),date:new Date().toISOString()},state.draft); c.entries.unshift(e);} save(); try{sessionStorage.removeItem('ld-draft-'+state.kind)}catch(x){} state.draft=null; state.entry=e.id; state.tab='entry'; history=['carnet']; render(); toast('Page enregistrée sur ce téléphone'); return}
