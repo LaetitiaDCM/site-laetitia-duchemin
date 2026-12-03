@@ -475,6 +475,19 @@ figure figcaption a{padding-block:.7rem}
 .byline{color:var(--muted);font-size:.95rem}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .jeu-fb.err{color:#ffb4b4}}
 :root[data-theme="dark"] .jeu-fb.err{color:#ffb4b4}
+.audit{margin:1rem 0}
+.au-q{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:0 0 .8rem;background:var(--surface)}
+.au-q legend{float:left;width:100%;font-weight:500;color:var(--heading);padding:0;margin:0 0 .4rem;line-height:1.45}
+.au-q legend+label{clear:both}
+.au-q label{display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer;color:var(--ink)}
+.au-q input{width:20px;height:20px;accent-color:#d9a648;flex:none}
+.au-q.manque{border-color:#b23a3a}
+.au-err{color:#b23a3a;min-height:1.2em}
+.au-res{background:var(--c-sand);border-radius:12px;padding:1rem 1.2rem;margin:.4rem 0 1rem;text-align:center}
+.au-res p{margin:.2rem 0}
+.qz-src-al{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.6rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .au-err{color:#ffb4b4}}
+:root[data-theme="dark"] .au-err{color:#ffb4b4}
 </style>
 <style id="nav-dd">
 .nav .nav-top{display:flex;gap:1rem;align-items:center;list-style:none;margin:0;padding:0}
@@ -640,6 +653,7 @@ figure figcaption a{padding-block:.7rem}
       <li><a href="#remplissez-le-verre">Jeu : remplissez le verre</a></li>
       <li><a href="#retour-a-zero">Combien de temps pour revenir à zéro ?</a></li>
       <li><a href="#a-partir-de-quand-parle-t-on-d-addiction">À partir de quand parle-t-on d'addiction ?</a></li>
+      <li><a href="#faire-le-point">Faire le point : le questionnaire AUDIT</a></li>
       <li><a href="#le-foie">Le foie</a></li>
       <li><a href="#le-cerveau">Le cerveau</a></li>
       <li><a href="#changer-a-votre-rythme">Changer à votre rythme</a></li>
@@ -736,6 +750,83 @@ figure figcaption a{padding-block:.7rem}
       <li>Que se passe-t-il quand je ne bois pas ?</li>
     </ul>
     <p>Seul un professionnel peut poser un diagnostic, en consultation. La page <a href="/addictions/#ou-en-etes-vous">Addictions</a> propose aussi un repère visuel pour situer sa consommation.</p>
+    <h2 id="faire-le-point">Faire le point : le questionnaire AUDIT</h2>
+    <p>L'AUDIT (Alcohol Use Disorders Identification Test) est un questionnaire de repérage mis au point pour l'Organisation mondiale de la santé. Il porte sur votre consommation des <strong>douze derniers mois</strong>, et pas seulement des dernières semaines. Un verre standard contient 10 g d'alcool pur (voir <a href="#les-reperes">les repères</a>).</p>
+    <form class="audit" id="audit" novalidate>
+        <fieldset class="au-q" id="au-q1"><legend><span class="au-n">1.</span> Combien de fois vous arrive-t-il de consommer de l'alcool ?</legend>
+          <label><input type="radio" name="au1" value="0"> jamais</label>
+          <label><input type="radio" name="au1" value="1"> une fois par mois ou moins</label>
+          <label><input type="radio" name="au1" value="2"> 2 à 4 fois par mois</label>
+          <label><input type="radio" name="au1" value="3"> 2 à 3 fois par semaine</label>
+          <label><input type="radio" name="au1" value="4"> 4 fois ou plus par semaine</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q2"><legend><span class="au-n">2.</span> Combien de verres standards buvez-vous au cours d'une journée ordinaire où vous buvez de l'alcool ?</legend>
+          <label><input type="radio" name="au2" value="0"> un ou deux</label>
+          <label><input type="radio" name="au2" value="1"> trois ou quatre</label>
+          <label><input type="radio" name="au2" value="2"> cinq ou six</label>
+          <label><input type="radio" name="au2" value="3"> sept à neuf</label>
+          <label><input type="radio" name="au2" value="4"> dix ou plus</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q3"><legend><span class="au-n">3.</span> Au cours d'une même occasion, combien de fois vous arrive-t-il de boire six verres standards ou plus ?</legend>
+          <label><input type="radio" name="au3" value="0"> jamais</label>
+          <label><input type="radio" name="au3" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au3" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au3" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au3" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q4"><legend><span class="au-n">4.</span> Dans les douze derniers mois, combien de fois avez-vous observé que vous n'étiez plus capable de vous arrêter de boire après avoir commencé ?</legend>
+          <label><input type="radio" name="au4" value="0"> jamais</label>
+          <label><input type="radio" name="au4" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au4" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au4" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au4" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q5"><legend><span class="au-n">5.</span> Dans les douze derniers mois, combien de fois le fait d'avoir bu de l'alcool vous a-t-il empêché de faire ce qu'on attendait normalement de vous ?</legend>
+          <label><input type="radio" name="au5" value="0"> jamais</label>
+          <label><input type="radio" name="au5" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au5" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au5" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au5" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q6"><legend><span class="au-n">6.</span> Dans les douze derniers mois, combien de fois, après une période de forte consommation, avez-vous dû boire de l'alcool dès le matin pour vous remettre en forme ?</legend>
+          <label><input type="radio" name="au6" value="0"> jamais</label>
+          <label><input type="radio" name="au6" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au6" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au6" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au6" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q7"><legend><span class="au-n">7.</span> Dans les douze derniers mois, combien de fois avez-vous eu un sentiment de culpabilité ou de regret après avoir bu ?</legend>
+          <label><input type="radio" name="au7" value="0"> jamais</label>
+          <label><input type="radio" name="au7" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au7" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au7" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au7" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q8"><legend><span class="au-n">8.</span> Dans les douze derniers mois, combien de fois avez-vous été incapable de vous souvenir de ce qui s'était passé la nuit précédente parce que vous aviez bu ?</legend>
+          <label><input type="radio" name="au8" value="0"> jamais</label>
+          <label><input type="radio" name="au8" value="1"> moins d'une fois par mois</label>
+          <label><input type="radio" name="au8" value="2"> une fois par mois</label>
+          <label><input type="radio" name="au8" value="3"> une fois par semaine</label>
+          <label><input type="radio" name="au8" value="4"> chaque jour ou presque</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q9"><legend><span class="au-n">9.</span> Vous êtes-vous blessé ou avez-vous blessé quelqu'un parce que vous aviez bu ?</legend>
+          <label><input type="radio" name="au9" value="0"> non</label>
+          <label><input type="radio" name="au9" value="2"> oui mais pas dans l'année passée</label>
+          <label><input type="radio" name="au9" value="4"> oui au cours de l'année dernière</label>
+        </fieldset>
+        <fieldset class="au-q" id="au-q10"><legend><span class="au-n">10.</span> Est-ce qu'un parent, un ami, un médecin ou un autre professionnel de santé s'est déjà préoccupé de votre consommation d'alcool et vous a conseillé de la diminuer ?</legend>
+          <label><input type="radio" name="au10" value="0"> non</label>
+          <label><input type="radio" name="au10" value="2"> oui mais pas dans l'année passée</label>
+          <label><input type="radio" name="au10" value="4"> oui au cours de l'année dernière</label>
+        </fieldset>
+        <div class="jeu-btns"><button type="submit" class="btn solid">Voir mon résultat</button><button type="reset" class="btn">Effacer</button></div>
+        <p class="au-err" id="au-err" aria-live="polite"></p>
+      </form>
+      <div class="au-res" id="au-res" tabindex="-1" aria-live="polite" hidden>
+        <p class="jeu-small">Votre score</p><p class="jz-big" id="au-score"></p><p id="au-msg"></p>
+      </div>
+    <p class="byline">Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour faire le point. Rien n'est enregistré ni transmis.</p>
+    <p class="qz-src-al">Questionnaire AUDIT, version française de l'Organisation mondiale de la santé (auditscreen.org). Instrument approuvé par l'OMS, dans le domaine public. Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., &amp; Grant, M. (1993). Seuils d'interprétation : Babor et al. (2001), Organisation mondiale de la santé.</p>
     <h2 id="le-foie">Le foie</h2>
     <p>Le foie joue un rôle central dans la transformation de l'alcool. Une consommation importante et prolongée peut entraîner différentes maladies :</p>
     <ul class="dash">
@@ -847,6 +938,9 @@ figure figcaption a{padding-block:.7rem}
       <li>Sécurité routière. (s. d.). Règlementation de l’alcool au volant. <a href="https://www.securite-routiere.gouv.fr/reglementation-liee-aux-risques/reglementation-de-lalcool-au-volant" target="_blank" rel="noopener">https://www.securite-routiere.gouv.fr/reglementation-liee-aux-risques/reglementation-de-lalcool-au-volant</a></li>
       <li>Vidal. (s. d.). Alcool et médicaments. <a href="https://www.vidal.fr/sante/nutrition/alimentation-problemes-sante/medicaments-alimentation/alcool.html" target="_blank" rel="noopener">https://www.vidal.fr/sante/nutrition/alimentation-problemes-sante/medicaments-alimentation/alcool.html</a></li>
       <li>Zou, X., Durazzo, T. C., &amp; Meyerhoff, D. J. (2018). Regional brain volume changes in alcohol-dependent individuals during short-term and long-term abstinence. Alcoholism: Clinical and Experimental Research, 42(6), 1062-1072. <a href="https://doi.org/10.1111/acer.13757" target="_blank" rel="noopener">https://doi.org/10.1111/acer.13757</a></li>
+      <li>Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., &amp; Grant, M. (1993). Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO collaborative project on early detection of persons with harmful alcohol consumption II. Addiction, 88, 791-804.</li>
+      <li>Babor, T. F., Higgins-Biddle, J. C., Saunders, J. B., &amp; Monteiro, M. G. (2001). AUDIT: The Alcohol Use Disorders Identification Test. Guidelines for use in primary care (2e éd.). Organisation mondiale de la santé. <a href="https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a</a></li>
+      <li>Organisation mondiale de la santé. (s. d.). AUDIT, version française. <a href="https://auditscreen.org/cmsb/uploads/audit-french.pdf" target="_blank" rel="noopener">https://auditscreen.org/cmsb/uploads/audit-french.pdf</a></li>
     </ul>
   </div>
 </section>
@@ -938,6 +1032,19 @@ load();
 var n=1;function upd(){$('jz-n').textContent=n;$('jz-lbl').textContent=n>1?'verres standard':'verre standard';$('jz-res').textContent='environ '+(2*n)+' h';$('jz-sr').textContent=n+(n>1?' verres standard':' verre standard');
 $('jz-warn').textContent=n>=8?"C'est une grande quantité. Si une personne ne réagit plus ou ne se réveille pas : appelez le 15 ou le 18, placez-la en position latérale de sécurité.":''}
 $('jz-p').addEventListener('click',function(){if(n<20){n++;upd()}});$('jz-m').addEventListener('click',function(){if(n>1){n--;upd()}});upd();
+})();
+
+(function(){var f=document.getElementById('audit');if(!f)return;var err=document.getElementById('au-err'),res=document.getElementById('au-res');
+var Z=[[7,"Zone de faible risque (0 à 7). Votre consommation semble rester à faible risque. Aucune consommation n'est sans risque : les repères restent utiles."],
+[15,"Zone de consommation à risque (8 à 15). Votre façon de boire augmente le risque de conséquences pour votre santé. C'est un bon moment pour faire le point et, si vous le souhaitez, réduire."],
+[19,"Zone de consommation nocive (16 à 19). La consommation a peut-être déjà des effets sur votre santé ou votre vie. En parler avec un médecin ou un professionnel en addictologie peut vous aider."],
+[40,"Zone qui justifie une évaluation (20 et plus). Une dépendance est possible : seul un professionnel peut le dire. Parlez-en à un médecin, à un centre en addictologie (CSAPA) ou à Alcool Info Service (0 980 980 930). Ne réduisez pas brutalement sans avis médical."]];
+f.addEventListener('change',function(e){var q=e.target.closest('.au-q');if(q)q.classList.remove('manque');err.textContent=''});
+f.addEventListener('reset',function(){res.hidden=true;err.textContent='';f.querySelectorAll('.manque').forEach(function(q){q.classList.remove('manque')})});
+f.addEventListener('submit',function(e){e.preventDefault();var t=0,miss=[];for(var k=1;k<=10;k++){var c=f.querySelector('input[name="au'+k+'"]:checked');if(!c){miss.push(k);document.getElementById('au-q'+k).classList.add('manque')}else t+=+c.value}
+if(miss.length){res.hidden=true;err.textContent='Répondez à toutes les questions pour voir le résultat (question'+(miss.length>1?'s ':' ')+miss.join(', ')+').';document.getElementById('au-q'+miss[0]).scrollIntoView({behavior:'smooth',block:'center'});return}
+document.getElementById('au-score').textContent=t+' / 40';for(var i=0;i<Z.length;i++)if(t<=Z[i][0]){document.getElementById('au-msg').textContent=Z[i][1];break}
+res.hidden=false;res.focus()});
 })();
 
 </script>

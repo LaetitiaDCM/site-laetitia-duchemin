@@ -5284,7 +5284,7 @@ En cas de doute, demandez conseil à votre pharmacien ou à votre médecin.
 
 À la maison, les doses servies sont souvent plus importantes qu'un verre standard. Versez, puis comparez avec le repère.
 
-[Jeu interactif : remplir un verre de vin, de bière ou de whisky jusqu'à la quantité d'un verre standard, puis servir un verre de vin comme chez soi.]
+[Jeu interactif : remplir un verre de vin, de bière ou de whisky jusqu'à la quantité d'un verre standard, puis servir un verre de vin comme chez soi et le comparer au repère de 10 cl.]
 VérifierVerre suivant
 
 ## Combien de temps pour revenir à zéro ?
@@ -5300,14 +5300,16 @@ Comptez vos verres en verres standard : un grand verre servi à la maison peut e
 Cette estimation est théorique. La durée réelle peut être plus longue. Elle ne permet pas de décider de conduire. Rien n'est enregistré ni transmis.
 Une personne qui a bu ne réagit plus ou ne se réveille pas : appelez le 15 ou le 18, placez-la en position latérale de sécurité.
 
+Prendre rendez-vous
+
 ## À partir de quand parle-t-on d'addiction ?
 
 La quantité compte, mais elle ne dit pas tout. On parle d'addiction, ou de dépendance, quand la consommation échappe au contrôle et se poursuit malgré ses effets négatifs. On peut distinguer plusieurs situations ; les trois dernières s'appuient sur la classification de l'Organisation mondiale de la santé (CIM-11).
 
-- Consommation à moindre risqueDans les repères. Le risque reste présent, il est plus faible.
-- Consommation à risqueLa façon de boire augmente le risque de dommages, pour soi ou pour les autres, sans dommage avéré à ce stade. La CIM-11 ne la classe pas comme un trouble. C'est un bon moment pour faire le point.
-- Usage nocifLa consommation a déjà causé un dommage significatif à la santé physique ou psychique, ou à celle d'autrui.
-- DépendanceAu moins deux de ces trois caractéristiques : une difficulté à contrôler sa consommation ; une priorité croissante donnée à l'alcool sur le reste de la vie ; des signes physiques d'adaptation, comme la tolérance ou le manque. Elles sont habituellement présentes depuis au moins douze mois ; ce délai peut être plus court en cas de consommation continue.
+- Consommation à moindre risque : Dans les repères. Le risque reste présent, il est plus faible.
+- Consommation à risque : La façon de boire augmente le risque de dommages, pour soi ou pour les autres, sans dommage avéré à ce stade. La CIM-11 ne la classe pas comme un trouble. C'est un bon moment pour faire le point.
+- Usage nocif : La consommation a déjà causé un dommage significatif à la santé physique ou psychique, ou à celle d'autrui.
+- Dépendance : Au moins deux de ces trois caractéristiques : une difficulté à contrôler sa consommation ; une priorité croissante donnée à l'alcool sur le reste de la vie ; des signes physiques d'adaptation, comme la tolérance ou le manque. Elles sont habituellement présentes depuis au moins douze mois ; ce délai peut être plus court en cas de consommation continue.
 
 Quelques questions pour réfléchir, qui ne constituent pas un test :
 
@@ -5320,6 +5322,94 @@ Quelques questions pour réfléchir, qui ne constituent pas un test :
 - Que se passe-t-il quand je ne bois pas ?
 
 Seul un professionnel peut poser un diagnostic, en consultation. La page Addictions propose aussi un repère visuel pour situer sa consommation.
+
+## Faire le point : le questionnaire AUDIT
+
+L'AUDIT (Alcohol Use Disorders Identification Test) est un questionnaire de repérage mis au point pour l'Organisation mondiale de la santé. Il porte sur votre consommation des douze derniers mois, et pas seulement des dernières semaines. Un verre standard contient 10 g d'alcool pur (voir les repères).
+
+1. Combien de fois vous arrive-t-il de consommer de l'alcool ?
+
+- jamais (0)
+- une fois par mois ou moins (1)
+- 2 à 4 fois par mois (2)
+- 2 à 3 fois par semaine (3)
+- 4 fois ou plus par semaine (4)
+
+2. Combien de verres standards buvez-vous au cours d'une journée ordinaire où vous buvez de l'alcool ?
+
+- un ou deux (0)
+- trois ou quatre (1)
+- cinq ou six (2)
+- sept à neuf (3)
+- dix ou plus (4)
+
+3. Au cours d'une même occasion, combien de fois vous arrive-t-il de boire six verres standards ou plus ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+4. Dans les douze derniers mois, combien de fois avez-vous observé que vous n'étiez plus capable de vous arrêter de boire après avoir commencé ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+5. Dans les douze derniers mois, combien de fois le fait d'avoir bu de l'alcool vous a-t-il empêché de faire ce qu'on attendait normalement de vous ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+6. Dans les douze derniers mois, combien de fois, après une période de forte consommation, avez-vous dû boire de l'alcool dès le matin pour vous remettre en forme ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+7. Dans les douze derniers mois, combien de fois avez-vous eu un sentiment de culpabilité ou de regret après avoir bu ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+8. Dans les douze derniers mois, combien de fois avez-vous été incapable de vous souvenir de ce qui s'était passé la nuit précédente parce que vous aviez bu ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+9. Vous êtes-vous blessé ou avez-vous blessé quelqu'un parce que vous aviez bu ?
+
+- non (0)
+- oui mais pas dans l'année passée (2)
+- oui au cours de l'année dernière (4)
+
+10. Est-ce qu'un parent, un ami, un médecin ou un autre professionnel de santé s'est déjà préoccupé de votre consommation d'alcool et vous a conseillé de la diminuer ?
+
+- non (0)
+- oui mais pas dans l'année passée (2)
+- oui au cours de l'année dernière (4)
+
+Voir mon résultatEffacer
+
+Votre score
+
+Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour faire le point. Rien n'est enregistré ni transmis.
+
+Questionnaire AUDIT, version française de l'Organisation mondiale de la santé (auditscreen.org). Instrument approuvé par l'OMS, dans le domaine public. Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., & Grant, M. (1993). Seuils d'interprétation : Babor et al. (2001), Organisation mondiale de la santé.
 
 ## Le foie
 
@@ -5379,7 +5469,7 @@ Notre cerveau aime les routines. L'idée est donc de lui proposer d'autres strat
 - appeler une personne de confiance ;
 - nourrir le circuit de la récompense autrement : mouvement, lien, nature, créativité, calme, accomplissement.
 
-[Aperçu de la fiche : trousse de secours en santé mentale, des cases à remplir]
+[Illustration : Aperçu de la fiche : trousse de secours en santé mentale, des cases à remplir]
 
 ### Ma trousse de secours
 
@@ -5399,6 +5489,8 @@ Hallucinations, idées délirantes, confusion ou désorientation, tremblements i
 
 Vous vous inquiétez pour quelqu'un ? Vous pouvez demander de l'aide pour vous. Alcool Info Service répond aux proches, et les centres de soins en addictologie (CSAPA) accueillent aussi l'entourage.
 
+Prendre rendez-vous
+
 ## Mon accompagnement
 
 Je vous accompagne en m'appuyant sur l'entretien motivationnel, à votre rythme et sans jugement, vers un objectif défini ensemble, avec un avis médical en cas de dépendance. Nous travaillons aussi sur ce que la consommation vient apaiser : les émotions difficiles et le vécu traumatique, avec la LI-ICV. Lorsque c'est utile, l'accompagnement se fait en lien avec votre médecin ou une structure spécialisée en addictologie.
@@ -5407,7 +5499,7 @@ Depuis plus de dix ans, j'accompagne différentes addictions, dont l'alcool. Je 
 
 ## Trouver de l'aide
 
-Alcool Info Service : 0 980 980 930, tous les jours de 8 h à 23 h, appel anonyme et non surtaxé. Les CSAPA proposent des consultations confidentielles et gratuites. Pour trouver un CSAPA ou une autre structure près de chez vous, consultez l'annuaire des adresses utiles de Drogues Info Service (https://www.drogues-info-service.fr/Adresses-utiles). En cas de détresse, appelez le 3114 ou le 15.
+Alcool Info Service : 0 980 980 930, tous les jours de 8 h à 23 h, appel anonyme et non surtaxé. Les CSAPA proposent des consultations confidentielles et gratuites. Pour trouver un CSAPA ou une autre structure près de chez vous, consultez l'annuaire des adresses utiles de Drogues Info Service. En cas de détresse, appelez le 3114 ou le 15.
 
 ## Questions fréquentes
 
@@ -5456,6 +5548,9 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Sécurité routière. (s. d.). Règlementation de l’alcool au volant. https://www.securite-routiere.gouv.fr/reglementation-liee-aux-risques/reglementation-de-lalcool-au-volant
 - Vidal. (s. d.). Alcool et médicaments. https://www.vidal.fr/sante/nutrition/alimentation-problemes-sante/medicaments-alimentation/alcool.html
 - Zou, X., Durazzo, T. C., & Meyerhoff, D. J. (2018). Regional brain volume changes in alcohol-dependent individuals during short-term and long-term abstinence. Alcoholism: Clinical and Experimental Research, 42(6), 1062-1072. https://doi.org/10.1111/acer.13757
+- Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., & Grant, M. (1993). Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO collaborative project on early detection of persons with harmful alcohol consumption II. Addiction, 88, 791-804.
+- Babor, T. F., Higgins-Biddle, J. C., Saunders, J. B., & Monteiro, M. G. (2001). AUDIT: The Alcohol Use Disorders Identification Test. Guidelines for use in primary care (2e éd.). Organisation mondiale de la santé. https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a
+- Organisation mondiale de la santé. (s. d.). AUDIT, version française. https://auditscreen.org/cmsb/uploads/audit-french.pdf
 
 Consultation : 1 h, 70 €, en ligne.
 
