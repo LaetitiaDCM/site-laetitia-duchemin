@@ -31,7 +31,7 @@
    "name": "Alcool : comprendre sa consommation et changer",
    "description": "L'alcool peut apaiser tensions et mal-être à court terme. Repères, jeu des verres, effets sur le foie et le cerveau, solutions pour changer sans jugement.",
    "inLanguage": "fr",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-09",
    "about": {
     "@type": "Thing",
     "name": "Trouble de l'usage d'alcool"
@@ -959,7 +959,7 @@ figure figcaption a{padding-block:.7rem}
       <p>Éditrice du site : Laetitia Duchemin, psychologue clinicienne exerçant en libéral, titre professionnel de psychologue, n° ADELI 809305931, n° RPPS 10009112649, SIREN 821 507 720. Directrice de la publication : Laetitia Duchemin. Contact : duchemin.laetitia.psy@gmail.com, 07 59 56 06 00, ou formulaire de contact de ma page de réservation Deiz. Hébergeur du site : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis, +1 888 993 5273. La prise de rendez-vous en ligne est assurée par la plateforme Deiz. Les contenus de ce site (textes, visuels, identité graphique) sont protégés par le droit d'auteur. Ce site n'utilise pas de cookies de suivi ; les coordonnées que vous transmettez par email ou par le formulaire de contact servent uniquement à répondre à votre demande, et vous disposez d'un droit d'accès, de rectification et de suppression en m'écrivant à l'adresse ci-dessus, ainsi que du droit d'introduire une réclamation auprès de la CNIL (cnil.fr). J'exerce dans le respect du Code de déontologie des psychologues ; pour toute question déontologique, vous pouvez saisir la Commission nationale consultative de déontologie des psychologues (CNCDP).</p>
       <p><a href="/mentions-legales/" style="display:inline-block;padding-block:.7rem">Mentions légales complètes</a></p>
     </details>
-    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 1er décembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
+    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 9 décembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
   </div>
 </footer>
 <script>
@@ -1039,11 +1039,12 @@ var Z=[[7,"Zone de faible risque (0 à 7). Votre consommation semble rester à f
 [15,"Zone de consommation à risque (8 à 15). Votre façon de boire augmente le risque de conséquences pour votre santé. C'est un bon moment pour faire le point et, si vous le souhaitez, réduire."],
 [19,"Zone de consommation nocive (16 à 19). La consommation a peut-être déjà des effets sur votre santé ou votre vie. En parler avec un médecin ou un professionnel en addictologie peut vous aider."],
 [40,"Zone qui justifie une évaluation (20 et plus). Une dépendance est possible : seul un professionnel peut le dire. Parlez-en à un médecin, à un centre en addictologie (CSAPA) ou à Alcool Info Service (0 980 980 930). Ne réduisez pas brutalement sans avis médical."]];
-f.addEventListener('change',function(e){var q=e.target.closest('.au-q');if(q)q.classList.remove('manque');err.textContent=''});
+function show(t){document.getElementById('au-score').textContent=t+' / 40';for(var i=0;i<Z.length;i++)if(t<=Z[i][0]){document.getElementById('au-msg').textContent=Z[i][1];break}}
+f.addEventListener('change',function(e){var q=e.target.closest('.au-q');if(q)q.classList.remove('manque');err.textContent='';if(!res.hidden){var t=0;for(var k=1;k<=10;k++){var c=f.querySelector('input[name="au'+k+'"]:checked');if(c)t+=+c.value}show(t)}});
 f.addEventListener('reset',function(){res.hidden=true;err.textContent='';f.querySelectorAll('.manque').forEach(function(q){q.classList.remove('manque')})});
 f.addEventListener('submit',function(e){e.preventDefault();var t=0,miss=[];for(var k=1;k<=10;k++){var c=f.querySelector('input[name="au'+k+'"]:checked');if(!c){miss.push(k);document.getElementById('au-q'+k).classList.add('manque')}else t+=+c.value}
 if(miss.length){res.hidden=true;err.textContent='Répondez à toutes les questions pour voir le résultat (question'+(miss.length>1?'s ':' ')+miss.join(', ')+').';document.getElementById('au-q'+miss[0]).scrollIntoView({behavior:'smooth',block:'center'});return}
-document.getElementById('au-score').textContent=t+' / 40';for(var i=0;i<Z.length;i++)if(t<=Z[i][0]){document.getElementById('au-msg').textContent=Z[i][1];break}
+show(t);
 res.hidden=false;res.focus()});
 })();
 
