@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 18 novembre 2026.
+> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 9 décembre 2026.
 
 ---
 
@@ -11,7 +11,7 @@ Titre : Laetitia Duchemin, psychologue en ligne : trauma et attachement
 
 Psychologue clinicienne intégrative · doctorante à l'UPJV · basée à Amiens
 
-Comprendre ce qui vous bloque.Retrouver de la sécurité.Avancer autrement.
+Comprendre ce qui vous bloque. Retrouver de la sécurité. Avancer autrement.
 
 Trauma complexe · Attachement · LI-ICV · Neuropsychologie
 
@@ -49,19 +49,19 @@ Prendre rendez-vous
 « Le changement n'est pas un chemin unique. »
 
 -
-HistoireComprendre votre vécu
+Histoire : comprendre votre vécu
 
 -
-ComprendreÉclairer ce qui se joue
+Comprendre : éclairer ce qui se joue
 
 -
-RéparerSécuriser, réguler
+Réparer : sécuriser, réguler
 
 -
-IntégrerTransformer et apaiser
+Intégrer : transformer et apaiser
 
 -
-AvancerVers plus de liberté intérieure
+Avancer : vers plus de liberté intérieure
 
 Accompagnements
 
@@ -1824,7 +1824,7 @@ Comprendre ses liens, de l'enfance à l'âge adulte
 
 La théorie de l'attachement, développée par John Bowlby puis complétée par Mary Ainsworth, décrit comment les premiers liens avec les figures qui prennent soin de l'enfant façonnent sa manière de se sentir en sécurité et d'entrer en relation. Ces premières expériences donnent naissance à des styles d'attachement, qui continuent d'influencer nos relations à l'âge adulte.
 
-Prendre rendez-vousQuel est mon style d'attachement ?
+Prendre rendez-vous · Quel est mon style d'attachement ?
 
 ## Qu'est-ce que l'attachement ?
 
@@ -2138,7 +2138,7 @@ Le test du style d'attachement, relation par relation
 
 Nous ne nous attachons pas de la même façon à tout le monde. Ce questionnaire vous propose de regarder vos liens un par un : avec votre mère, votre père, votre partenaire, votre ami·e le plus proche. Choisissez les relations qui vous parlent, puis indiquez pour chaque phrase dans quelle mesure vous êtes en accord ou en désaccord, de 1 (totalement en désaccord) à 7 (totalement en accord).
 
-Faire le testPrendre rendez-vous
+Faire le test · Prendre rendez-vous
 
 ## Le questionnaire
 
@@ -5285,7 +5285,7 @@ En cas de doute, demandez conseil à votre pharmacien ou à votre médecin.
 À la maison, les doses servies sont souvent plus importantes qu'un verre standard. Versez, puis comparez avec le repère.
 
 [Jeu interactif : remplir un verre de vin, de bière ou de whisky jusqu'à la quantité d'un verre standard, puis servir un verre de vin comme chez soi et le comparer au repère de 10 cl.]
-VérifierVerre suivant
+Vérifier · Verre suivant
 
 ## Combien de temps pour revenir à zéro ?
 
@@ -5403,7 +5403,7 @@ L'AUDIT (Alcohol Use Disorders Identification Test) est un questionnaire de rep�
 - oui mais pas dans l'année passée (2)
 - oui au cours de l'année dernière (4)
 
-Voir mon résultatEffacer
+Voir mon résultat · Effacer
 
 Votre score
 
@@ -5762,7 +5762,7 @@ Votre résultat
 
 / 21
 
-MinimeSévère
+De « minime » à « sévère »
 
 Repères habituels : 5 pour une anxiété légère, 10 pour une anxiété modérée, 15 pour une anxiété sévère (Spitzer et al., 2006). À partir de 10, une évaluation en consultation est recommandée. Le GAD-7 a été conçu pour l'anxiété généralisée, et il réagit aussi à d'autres formes d'anxiété (crises d'angoisse, anxiété sociale, stress post-traumatique), d'après une étude de la même équipe (Kroenke et al., 2007).
 
@@ -7287,7 +7287,7 @@ Votre résultat
 
 / 40
 
-Plutôt fragilePlutôt solide
+De « plutôt fragile » à « plutôt solide »
 
 Il n'existe pas de seuil officiel. À titre de repère, dans une étude menée dans 25 pays, le score moyen se situait autour de 29 (Scholz et al., 2002).
 
@@ -7434,7 +7434,7 @@ Votre résultat
 
 / 40
 
-Plutôt fragilePlutôt solide
+De « plutôt fragile » à « plutôt solide »
 
 Il n'existe pas de seuil officiel pour cette échelle : ces repères sont indicatifs. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 
@@ -7478,7 +7478,7 @@ Votre résultat
 
 / 5
 
-Plutôt faiblePlutôt élevée
+De « plutôt faible » à « plutôt élevée »
 
 Repères proposés par Kristin Neff : de 1 à 2,49, plutôt faible ; de 2,5 à 3,5, modérée ; de 3,51 à 5, plutôt élevée. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 
@@ -7730,7 +7730,7 @@ Votre résultat
 
 / 100
 
-Peu présentTrès présent
+De « peu présent » à « très présent »
 
 Repères proposés par Pauline Rose Clance : jusqu'à 40, peu de caractéristiques ; de 41 à 60, modéré ; de 61 à 80, fréquent ; au-delà de 80, intense. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 
