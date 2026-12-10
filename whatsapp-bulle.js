@@ -22,9 +22,11 @@
       ".bulle-whatsapp svg{width:28px;height:28px;fill:currentColor;flex:none}" +
       ".bulle-whatsapp:hover{filter:brightness(1.1)}" +
       ".bulle-whatsapp:focus-visible{outline:3px solid #b8860b;outline-offset:2px}" +
-      ".bulle-whatsapp[hidden]{display:none}";
+      ".bulle-whatsapp[hidden]{display:none}" +
+      "@media print{.bulle-whatsapp{display:none!important}}";
     document.head.appendChild(s);
-    document.body.appendChild(a);
+    /* placée juste avant « Une question ? » dans le DOM : au clavier, elle vient avant, comme à l'écran (à sa gauche) */
+    l.parentNode.insertBefore(a, l);
     bulle = a;
     placer();
     new MutationObserver(placer).observe(l, { attributes: true, attributeFilter: ["aria-expanded", "class", "style"] });
