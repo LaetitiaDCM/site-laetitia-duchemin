@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 52 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 18 novembre 2026.
+> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 9 décembre 2026.
 
 ---
 
@@ -11,7 +11,7 @@ Titre : Laetitia Duchemin, psychologue en ligne : trauma et attachement
 
 Psychologue clinicienne intégrative · doctorante à l'UPJV · basée à Amiens
 
-Comprendre ce qui vous bloque.Retrouver de la sécurité.Avancer autrement.
+Comprendre ce qui vous bloque. Retrouver de la sécurité. Avancer autrement.
 
 Trauma complexe · Attachement · LI-ICV · Neuropsychologie
 
@@ -49,19 +49,19 @@ Prendre rendez-vous
 « Le changement n'est pas un chemin unique. »
 
 -
-HistoireComprendre votre vécu
+Histoire : comprendre votre vécu
 
 -
-ComprendreÉclairer ce qui se joue
+Comprendre : éclairer ce qui se joue
 
 -
-RéparerSécuriser, réguler
+Réparer : sécuriser, réguler
 
 -
-IntégrerTransformer et apaiser
+Intégrer : transformer et apaiser
 
 -
-AvancerVers plus de liberté intérieure
+Avancer : vers plus de liberté intérieure
 
 Accompagnements
 
@@ -1824,7 +1824,7 @@ Comprendre ses liens, de l'enfance à l'âge adulte
 
 La théorie de l'attachement, développée par John Bowlby puis complétée par Mary Ainsworth, décrit comment les premiers liens avec les figures qui prennent soin de l'enfant façonnent sa manière de se sentir en sécurité et d'entrer en relation. Ces premières expériences donnent naissance à des styles d'attachement, qui continuent d'influencer nos relations à l'âge adulte.
 
-Prendre rendez-vousQuel est mon style d'attachement ?
+Prendre rendez-vous · Quel est mon style d'attachement ?
 
 ## Qu'est-ce que l'attachement ?
 
@@ -1863,6 +1863,10 @@ Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figur
 - Craintif : une image fragile de soi comme des autres. On désire la proximité tout en la redoutant, ce qui conduit à des mouvements d'approche et de fuite. Il se rapproche de l'attachement désorganisé.
 
 Aujourd'hui, les chercheurs décrivent plutôt l'attachement adulte selon deux dimensions continues, l'anxiété d'abandon et l'évitement de la proximité : chacun se situe quelque part sur ces deux axes, plutôt que dans une case.
+
+Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette. Déplacez les deux curseurs pour le voir. Si vous avez fait le test « Quel est mon style d'attachement ? », vous pouvez y reporter vos deux scores sur 7.
+
+[Carte interactive : deux curseurs de 1 à 7, évitement de l'intimité et anxiété d'abandon, qui placent un point sur une carte en dégradé allant du style sécure aux styles anxieux, évitant et désorganisé, et indiquent le style le plus proche.]
 
 ## Un style préférentiel, mais pas une étiquette
 
@@ -2134,7 +2138,7 @@ Le test du style d'attachement, relation par relation
 
 Nous ne nous attachons pas de la même façon à tout le monde. Ce questionnaire vous propose de regarder vos liens un par un : avec votre mère, votre père, votre partenaire, votre ami·e le plus proche. Choisissez les relations qui vous parlent, puis indiquez pour chaque phrase dans quelle mesure vous êtes en accord ou en désaccord, de 1 (totalement en désaccord) à 7 (totalement en accord).
 
-Faire le testPrendre rendez-vous
+Faire le test · Prendre rendez-vous
 
 ## Le questionnaire
 
@@ -5034,11 +5038,11 @@ Prendre rendez-vous
 
 ## Avec ou sans substance
 
-- Les addictions aux substances : alcool, tabac, cannabis, médicaments, autres drogues.
+- Les addictions aux substances : alcool (voir la page alcool), tabac, cannabis, médicaments, autres drogues.
 
 - Les addictions comportementales : jeux d'argent, jeux vidéo, écrans, achats, travail, sport…
 
-- Les troubles du comportement alimentaire, qui relèvent à la fois du comportement et de l'alimentation.
+- Les troubles du comportement alimentaire, souvent rapprochés des addictions comportementales.
 
 - La pornographie et les comportements sexuels compulsifs (voir plus bas).
 
@@ -5077,6 +5081,12 @@ EAu moins cinq des neuf critères suivants :
 FCertains de ces éléments durent depuis plus d'un mois ou se répètent sur une longue période.
 
 Ces critères sont un repère historique, utile pour comprendre ce que les addictions ont en commun, avec ou sans substance : ils ne constituent pas une grille diagnostique officielle. La classification de l'Organisation mondiale de la santé (CIM-11) décrit les troubles liés à l'usage de substances et, du côté des comportements, deux troubles : le trouble du jeu d'argent et le trouble du jeu vidéo. Le trouble du comportement sexuel compulsif y est classé à part, parmi les troubles du contrôle des impulsions (voir pornographie et comportements sexuels compulsifs). Le diagnostic se fait en consultation.
+
+## Où en êtes-vous ?
+
+S'interroger sur une perte de contrôle est un bon indicateur que l'on devrait en discuter avec un professionnel de santé. L'association Généralistes et Addictions Hauts-de-France propose l'Addicto'repère, un support visuel pour réfléchir à une consommation ou à un comportement et en parler. Il ne pose pas de diagnostic.
+
+Voir l'affiche Addicto'repère (PDF, site de l'association) : https://gahdf.fr/wp-content/uploads/2025/09/AddictoRepere-Affiche-A4.pdf
 
 ## Une stratégie de régulation
 
@@ -5146,7 +5156,7 @@ Depuis plus de dix ans, j'accompagne différentes addictions : alcool, tabac, m�
 
 ## Quand consulter
 
-Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute anonymes et gratuites existent : Alcool Info Service (0 980 980 930), Drogues Info Service (0 800 23 13 13), Joueurs Info Service (09 74 75 13 13), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
+Lorsque la consommation ou le comportement prend une place qui vous inquiète, vous ou vos proches, ou lorsque vous avez essayé de réduire sans y parvenir. Des lignes d'écoute peuvent vous répondre : Alcool Info Service (0 980 980 930, anonyme et non surtaxé), Drogues Info Service (0 800 23 13 13, anonyme et gratuit), Joueurs Info Service (09 74 75 13 13, anonyme et non surtaxé), Tabac Info Service (39 89). En cas de détresse, appelez le 3114 (24 h/24) ou le 15.
 
 ## Questions fréquentes
 
@@ -5195,6 +5205,358 @@ Consultation : 1 h, 70 €, en ligne.
 Réserver en ligne
 
 ---
+
+URL : https://laetitia-duchemin-psychologue.fr/alcool/
+Titre : Alcool : comprendre sa consommation et changer — L. Duchemin
+
+# Alcool
+
+Comprendre ce que l'alcool apaise, pour changer à votre rythme
+
+Prendre rendez-vous
+
+Boire pour fêter, pour se détendre, pour dormir, pour tenir : l'alcool prend des places très différentes d'une personne à l'autre. Boire de l'alcool ne signifie pas être dépendant, et aucune consommation n'est sans risque. Cette page vous aide à faire le point, sans jugement.
+
+## Quand l'alcool vient apaiser
+
+L'alcool peut apaiser à court terme un état de souffrance, de mal-être ou de tensions. Après une journée chargée, face à l'anxiété, à la solitude, à un souvenir douloureux, l'alcool semble apporter une réponse rapide.
+
+En France, l'alcool est fortement associé aux moments de fête, de partage et de détente. Le vin rouge a même longtemps été présenté comme bon pour la santé, notamment avec le « French paradox ». C'est une idée reçue : les études solides ne montrent aucun effet protecteur, et un effet néfaste est observé dès les faibles consommations, de l'ordre d'un verre par jour.
+
+En clinique, j'associe le trouble de l'usage d'alcool au trouble de la régulation émotionnelle, sans les confondre. L'activation du circuit de la récompense en est le point de liaison : quand la régulation des émotions dysfonctionne, l'alcool active ce circuit et diminue la tension.
+
+### Le circuit de la récompense
+
+Les consommations répétées modifient progressivement le fonctionnement des circuits du cerveau liés à la récompense et à la motivation, ainsi qu'à l'apprentissage, à la mémoire et au contrôle des comportements. Les neurobiologistes George Koob et Nora Volkow décrivent l'apparition, dans l'addiction, d'un état émotionnel négatif (mal-être, anxiété, irritabilité) quand le produit n'est plus accessible. La consommation sert alors à le soulager, et le cerveau apprend ce raccourci.
+
+[Illustration : la boucle du soulagement par l'alcool : 1, la tension monte ; 2, je bois ; 3, soulagement de courte durée ; 4, la tension revient, parfois plus forte.]
+
+La boucle du soulagement par l'alcool.
+- La tension monte : stress, émotions difficiles, surcharge, agitation.
+- Je bois : pour me détendre, faire redescendre la pression, me couper des émotions.
+- Soulagement de courte durée : détente, apaisement, relâchement, pendant quelques heures.
+- La tension revient, parfois plus forte, souvent avec plus d'anxiété, de fatigue ou de culpabilité, et le cycle recommence.
+
+### Le « pompier » : une part qui protège
+
+Dans le modèle IFS (les parts de soi), l'addiction peut être comprise comme l'action d'une part défensive appelée « pompier ». Elle intervient en urgence quand une émotion douloureuse déborde, pour éteindre l'incendie au plus vite. Elle cherche à vous soulager, peu importe les conséquences. La reconnaître permet de comprendre ce qu'elle protège, puis de lui proposer, peu à peu, d'autres façons de faire.
+
+[Illustration : un pompier inquiet, avec une réserve de vin dans le dos, arrose de vin un orage d'émotions. Titre : le pompier de l'alcool.]
+
+Le pompier de l'alcool : une part qui cherche à éteindre l'incendie émotionnel.
+
+## Quand il en faut davantage
+
+Avec le temps, une tolérance de l'organisme peut s'installer : il faut boire des quantités plus importantes pour ressentir les mêmes effets. « Tenir l'alcool » ne signifie donc pas en être protégé. La tolérance est un signal à écouter ; à elle seule, elle ne suffit pas à poser un diagnostic de dépendance.
+
+## Les repères
+
+Un verre standard contient 10 g d'alcool pur. Servis aux doses des bars, ces trois verres en contiennent environ la même quantité :
+
+- Bière à 5°, 25 cl : 1
+- Vin à 12°, 10 cl : 1
+- Alcool à 40° (whisky par exemple), 3 cl : 1
+
+Les grands contenants représentent plusieurs verres :
+
+- Bière forte à 10°, canette de 50 cl : 4
+- Vin à 12°, bouteille de 75 cl : 7
+
+Pour les adultes, les repères sont les suivants : pas plus de 2 verres standard par jour, pas plus de 10 par semaine, et au moins 2 jours sans alcool dans la semaine. Moins vous buvez, mieux c'est pour votre santé.
+
+Après 65 ans, les repères sont plus bas : pas plus d'un verre par jour en cas de consommation quotidienne, avec des jours sans alcool ; en cas de consommation occasionnelle, pas plus de 2 verres par occasion ni de 7 par semaine.
+
+Pendant la grossesse et l'allaitement, c'est zéro alcool. Pendant l'enfance, l'adolescence et toute la croissance, le plus sûr est de ne pas boire. Au volant, avec certains médicaments ou certaines maladies, le plus sûr est aussi de ne pas boire : parlez-en à votre médecin. L'alcool augmente le risque de cancers.
+
+## Alcool et médicaments
+
+Pour certains médicaments, même une consommation occasionnelle compte. Quelques exemples :
+
+- Somnifères, anxiolytiques, antalgiques opioïdes (codéine, tramadol) : la somnolence augmente et la vigilance baisse.
+- Antidiabétiques et insuline : le risque d'hypoglycémie augmente.
+- Anticoagulants de type antivitamine K : une forte consommation occasionnelle augmente le risque d'hémorragie.
+- Paracétamol : chez les personnes qui boivent beaucoup régulièrement, il devient plus vite toxique pour le foie.
+- La pilule : des vomissements peu après la prise l'empêchent d'agir, et l'ivresse peut faire oublier un comprimé.
+
+En cas de doute, demandez conseil à votre pharmacien ou à votre médecin.
+
+## Jeu : remplissez le verre
+
+À la maison, les doses servies sont souvent plus importantes qu'un verre standard. Versez, puis comparez avec le repère.
+
+[Jeu interactif : remplir un verre de vin, de bière ou de whisky jusqu'à la quantité d'un verre standard, puis servir un verre de vin comme chez soi et le comparer au repère de 10 cl.]
+Vérifier · Verre suivant
+
+## Combien de temps pour revenir à zéro ?
+
+Comptez vos verres en verres standard : un grand verre servi à la maison peut en représenter deux ou davantage. Cette estimation ne convient ni aux mineurs ni pendant la grossesse.
+
+[Outil interactif : nombre de verres standard ; résultat : retour à zéro environ 2 h par verre après le dernier verre, parfois plus.]
+
+- À jeun : l'alcool passe plus vite dans le sang. Le maximum est atteint environ 30 à 45 minutes après avoir bu.
+- Au cours d'un repas : le maximum est plus tardif et moins élevé, environ 1 h à 1 h 30 après. Cela ne permet pas de compter sur un retour à zéro plus rapide.
+- Élimination : en moyenne 0,10 à 0,15 g par litre de sang et par heure, soit environ 1 h 30 à 2 h par verre. Elle varie d'une personne à l'autre, et elle est plus lente chez la femme. Café, douche ou astuces ne l'accélèrent pas.
+
+Cette estimation est théorique. La durée réelle peut être plus longue. Elle ne permet pas de décider de conduire. Rien n'est enregistré ni transmis.
+Une personne qui a bu ne réagit plus ou ne se réveille pas : appelez le 15 ou le 18, placez-la en position latérale de sécurité.
+
+Prendre rendez-vous
+
+## À partir de quand parle-t-on d'addiction ?
+
+La quantité compte, mais elle ne dit pas tout. On parle d'addiction, ou de dépendance, quand la consommation échappe au contrôle et se poursuit malgré ses effets négatifs. On peut distinguer plusieurs situations ; les trois dernières s'appuient sur la classification de l'Organisation mondiale de la santé (CIM-11).
+
+- Consommation à moindre risque : Dans les repères. Le risque reste présent, il est plus faible.
+- Consommation à risque : La façon de boire augmente le risque de dommages, pour soi ou pour les autres, sans dommage avéré à ce stade. La CIM-11 ne la classe pas comme un trouble. C'est un bon moment pour faire le point.
+- Usage nocif : La consommation a déjà causé un dommage significatif à la santé physique ou psychique, ou à celle d'autrui.
+- Dépendance : Au moins deux de ces trois caractéristiques : une difficulté à contrôler sa consommation ; une priorité croissante donnée à l'alcool sur le reste de la vie ; des signes physiques d'adaptation, comme la tolérance ou le manque. Elles sont habituellement présentes depuis au moins douze mois ; ce délai peut être plus court en cas de consommation continue.
+
+Quelques questions pour réfléchir, qui ne constituent pas un test :
+
+- Quel est mon rapport à l'alcool ?
+- Est-ce que je me sens libre de consommer, ou submergé par un besoin ?
+- Qu'est-ce que l'alcool vient apaiser chez moi ?
+- M'arrive-t-il de boire plus, ou plus longtemps, que prévu ?
+- Ai-je essayé de réduire sans y parvenir ?
+- L'alcool a-t-il des effets sur mon sommeil, ma santé, mes relations, mon travail ?
+- Que se passe-t-il quand je ne bois pas ?
+
+Seul un professionnel peut poser un diagnostic, en consultation. La page Addictions propose aussi un repère visuel pour situer sa consommation.
+
+## Faire le point : le questionnaire AUDIT
+
+L'AUDIT (Alcohol Use Disorders Identification Test) est un questionnaire de repérage mis au point pour l'Organisation mondiale de la santé. Il porte sur votre consommation des douze derniers mois, et pas seulement des dernières semaines. Un verre standard contient 10 g d'alcool pur (voir les repères).
+
+1. Combien de fois vous arrive-t-il de consommer de l'alcool ?
+
+- jamais (0)
+- une fois par mois ou moins (1)
+- 2 à 4 fois par mois (2)
+- 2 à 3 fois par semaine (3)
+- 4 fois ou plus par semaine (4)
+
+2. Combien de verres standards buvez-vous au cours d'une journée ordinaire où vous buvez de l'alcool ?
+
+- un ou deux (0)
+- trois ou quatre (1)
+- cinq ou six (2)
+- sept à neuf (3)
+- dix ou plus (4)
+
+3. Au cours d'une même occasion, combien de fois vous arrive-t-il de boire six verres standards ou plus ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+4. Dans les douze derniers mois, combien de fois avez-vous observé que vous n'étiez plus capable de vous arrêter de boire après avoir commencé ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+5. Dans les douze derniers mois, combien de fois le fait d'avoir bu de l'alcool vous a-t-il empêché de faire ce qu'on attendait normalement de vous ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+6. Dans les douze derniers mois, combien de fois, après une période de forte consommation, avez-vous dû boire de l'alcool dès le matin pour vous remettre en forme ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+7. Dans les douze derniers mois, combien de fois avez-vous eu un sentiment de culpabilité ou de regret après avoir bu ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+8. Dans les douze derniers mois, combien de fois avez-vous été incapable de vous souvenir de ce qui s'était passé la nuit précédente parce que vous aviez bu ?
+
+- jamais (0)
+- moins d'une fois par mois (1)
+- une fois par mois (2)
+- une fois par semaine (3)
+- chaque jour ou presque (4)
+
+9. Vous êtes-vous blessé ou avez-vous blessé quelqu'un parce que vous aviez bu ?
+
+- non (0)
+- oui mais pas dans l'année passée (2)
+- oui au cours de l'année dernière (4)
+
+10. Est-ce qu'un parent, un ami, un médecin ou un autre professionnel de santé s'est déjà préoccupé de votre consommation d'alcool et vous a conseillé de la diminuer ?
+
+- non (0)
+- oui mais pas dans l'année passée (2)
+- oui au cours de l'année dernière (4)
+
+Voir mon résultat · Effacer
+
+Votre score
+
+Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour faire le point. Rien n'est enregistré ni transmis.
+
+Questionnaire AUDIT, version française de l'Organisation mondiale de la santé (auditscreen.org). Instrument approuvé par l'OMS, dans le domaine public. Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., & Grant, M. (1993). Seuils d'interprétation : Babor et al. (2001), Organisation mondiale de la santé.
+
+## Le foie
+
+Le foie joue un rôle central dans la transformation de l'alcool. Une consommation importante et prolongée peut entraîner différentes maladies :
+
+- La stéatose : de la graisse s'accumule dans le foie. Ce stade est le moins grave et il peut être réversible.
+- L'hépatite alcoolique : une inflammation du foie, qui peut être bénigne comme mettre la vie en danger.
+- La fibrose : du tissu cicatriciel se forme.
+- La cirrhose : une atteinte grave et irréversible, qui augmente le risque de cancer du foie.
+
+Ces atteintes ne touchent pas tout le monde de la même façon et ne se suivent pas chez chaque personne. Arrêter l'alcool est au cœur du traitement : parlez-en à votre médecin, qui peut vérifier l'état de votre foie. Une jaunisse ou de la fièvre doivent vous amener à consulter un médecin ou les urgences.
+
+[Illustration : quatre foies : foie sain ; stéatose, qui peut être réversible ; fibrose ; cirrhose, irréversible. Encadré : l'hépatite peut survenir à différents stades.]
+
+Du foie sain à la cirrhose.
+- Foie sain : fonctions préservées, aspect lisse.
+- Stéatose : accumulation de graisse, foie plus gros ; peut être réversible.
+- Fibrose : tissu cicatriciel, fonction diminuée.
+- Cirrhose : foie très abîmé, fonctions fortement réduites ; irréversible.
+- Hépatite : inflammation du foie, qui peut survenir à différents stades.
+
+Prendre rendez-vous
+
+## Le cerveau
+
+L'alcool est neurotoxique, qu'il soit consommé en une fois ou de façon chronique. La mémoire, l'attention et les fonctions exécutives (organiser, décider, se freiner) peuvent être touchées. Lors d'une consommation chronique, des pertes de neurones, présumées irréversibles, ont été décrites, surtout dans le cortex préfrontal, l'hypothalamus et le cervelet ; leur ampleur reste discutée.
+
+Le cerveau garde aussi des capacités de récupération. Chez des personnes dépendantes engagées dans des soins, le volume de plusieurs régions du cerveau a augmenté pendant l'abstinence. Une partie des troubles peut s'améliorer après la réduction ou l'arrêt, d'autres peuvent persister.
+
+Chez les adolescents, dont le cerveau est encore en maturation, une consommation importante ou répétée est associée à des modifications des régions impliquées dans le contrôle, la mémoire et la régulation des émotions.
+
+[Illustration : un neurone en bon état et un neurone abîmé, puis un cerveau situant le cortex préfrontal, l'hypothalamus, l'hippocampe et le cervelet.]
+
+Neurone en bon état, neurone abîmé, et les régions du cerveau impliquées.
+- Neurone abîmé : moins de communication entre les neurones, myéline altérée, connexions moins efficaces.
+- Cortex préfrontal : planification, prise de décision, régulation des émotions, inhibition des impulsions.
+- Hypothalamus : régulation du stress, des émotions et des fonctions vitales (sommeil, faim).
+- Hippocampe : mémoire, apprentissages, contextualisation des expériences.
+- Cervelet : coordination des mouvements, équilibre, régulation émotionnelle et cognitive.
+
+### Alerte : le syndrome de Gayet-Wernicke et Korsakoff
+Une carence en vitamine B1, que la consommation d'alcool peut favoriser, peut provoquer l'encéphalopathie de Wernicke : perte d'équilibre, marche instable, troubles des mouvements des yeux, confusion, somnolence.
+C'est une urgence médicale : appelez le 15.
+Sans traitement, environ 80 % des personnes atteintes développent un syndrome de Korsakoff, avec une perte sévère de la mémoire des événements récents, qui peut persister malgré les soins.
+
+## Changer à votre rythme
+
+Vous pouvez choisir de réduire ou d'arrêter, et être partagé à ce sujet est normal. Les psychologues James Prochaska et Carlo DiClemente ont décrit le changement comme un cycle : ne pas encore y penser, hésiter, se préparer, agir, puis maintenir le changement. Les retours en arrière ne sont pas des échecs : ils font partie du processus et renseignent sur ce qui a fragilisé.
+
+Si vous buvez régulièrement ou beaucoup, voyez un médecin avant de réduire fortement ou d'arrêter (voir arrêter en sécurité).
+
+Notre cerveau aime les routines. L'idée est donc de lui proposer d'autres stratégies pour répondre à la tension, qu'il pourra peu à peu adopter :
+
+- repérer les moments, les lieux et les émotions où l'envie monte ;
+- observer l'envie comme une vague qui monte puis redescend (voir surfer sur l'envie) ;
+- retarder le premier verre, respirer par le nez en allongeant l'expiration ;
+- appeler une personne de confiance ;
+- nourrir le circuit de la récompense autrement : mouvement, lien, nature, créativité, calme, accomplissement.
+
+[Illustration : Aperçu de la fiche : trousse de secours en santé mentale, des cases à remplir]
+
+### Ma trousse de secours
+
+Rassemblez ce qui vous fait du bien : souvenirs, personnes, lieux, ce qui apaise vos sens, et votre propre liste d'activités qui font du bien. Dans les moments difficiles, relisez-la et choisissez un élément sur lequel vous appuyer.
+
+Télécharger la fiche (PDF)
+
+Prendre rendez-vous
+
+## Arrêter en sécurité
+
+Si vous buvez régulièrement ou beaucoup, un arrêt brutal ou une forte diminution peut provoquer un syndrome de sevrage : anxiété, irritabilité, insomnie, sueurs, tremblements, palpitations, nausées. Faites le point avec un médecin avant d'arrêter : le sevrage peut se préparer et se dérouler à domicile ou à l'hôpital. Si vous avez déjà eu un delirium tremens, cet avis médical est indispensable avant de commencer.
+
+Hallucinations, idées délirantes, confusion ou désorientation, tremblements intenses, troubles de l'équilibre, convulsions : appelez le 15 ou le 112 sans attendre. Le delirium tremens peut être mortel.
+
+## Pour les proches
+
+Vous vous inquiétez pour quelqu'un ? Vous pouvez demander de l'aide pour vous. Alcool Info Service répond aux proches, et les centres de soins en addictologie (CSAPA) accueillent aussi l'entourage.
+
+Prendre rendez-vous
+
+## Mon accompagnement
+
+Je vous accompagne en m'appuyant sur l'entretien motivationnel, à votre rythme et sans jugement, vers un objectif défini ensemble, avec un avis médical en cas de dépendance. Nous travaillons aussi sur ce que la consommation vient apaiser : les émotions difficiles et le vécu traumatique, avec la LI-ICV. Lorsque c'est utile, l'accompagnement se fait en lien avec votre médecin ou une structure spécialisée en addictologie.
+
+Depuis plus de dix ans, j'accompagne différentes addictions, dont l'alcool. Je me suis formée en alcoologie-addictologie (AREAT, 2024 et 2025) et je participe depuis 2023 au projet DOSAJ, un projet de prévention primaire de l'addiction à l'alcool auprès des jeunes de 15 à 25 ans (voir aussi la page Addictions).
+
+## Trouver de l'aide
+
+Alcool Info Service : 0 980 980 930, tous les jours de 8 h à 23 h, appel anonyme et non surtaxé. Les CSAPA proposent des consultations confidentielles et gratuites. Pour trouver un CSAPA ou une autre structure près de chez vous, consultez l'annuaire des adresses utiles de Drogues Info Service. En cas de détresse, appelez le 3114 ou le 15.
+
+## Questions fréquentes
+
+-
+### Faut-il forcément arrêter complètement ?
+Cela dépend de votre situation. En cas de dépendance, l'arrêt est généralement conseillé. S'il n'est pas possible ou pas envisagé, réduire est un objectif possible, avec un suivi médical.
+
+-
+### Je bois seulement le week-end : suis-je concerné ?
+Les repères portent sur la journée et sur la semaine. Dépasser 2 verres standard dans une journée sort des repères, même sans boire les autres jours.
+
+-
+### J'ai honte d'en parler. Comment faire ?
+La honte est légitime et compréhensible. Elle abîme l'estime de soi, nourrit le cercle de l'addiction et isole. C'est pourquoi il est important d'en parler : à une personne de confiance, à un professionnel de santé, ou à des pairs-aidants, d'anciens consommateurs qui ont traversé cette expérience, dans les groupes d'entraide (Alcooliques anonymes, Vie Libre, La Croix Bleue, Les Amis de la santé…). Vous n'êtes pas seul, et à plusieurs, on agit mieux.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Agence nationale de sécurité du médicament. (s. d.). Pilule contraceptive. https://ansm.sante.fr/dossiers-thematiques/pilule-contraceptive
+- Alcool Info Service. (s. d.). Alcool et fête : quels sont les risques ? https://www.alcool-info-service.fr/sinformer-et-evaluer-sa-consommation/alcool-et-fetes/alcool-et-fete-quels-sont-les-risques
+- Alcool Info Service. (s. d.). Alcool : quelles sont les aides pour l’entourage ? https://www.alcool-info-service.fr/aider-un-proche/comment-vous-faire-aider/alcool-quelles-sont-les-aides-pour-lentourage
+- Alcool Info Service. (s. d.). Rejoindre un groupe d’entraide : un bon moyen de partager vos difficultés. https://www.alcool-info-service.fr/agir-sur-sa-consommation/ou-trouver-de-laide/rejoindre-un-groupe-dentraide-un-bon-moyen-de-partager
+- Alcool Info Service. (s. d.). Les CSAPA sont là pour vous aider. https://www.alcool-info-service.fr/agir-sur-sa-consommation/ou-trouver-de-laide/les-csapa-sont-la-pour-vous-aider
+- Alcool Info Service. (s. d.). Les repères de consommation (infographie). https://www.alcool-info-service.fr/sites/default/files/2024-12/Alcool_Infographie_reperes.pdf
+- Alcool Info Service. (s. d.). Nous appeler. https://www.alcool-info-service.fr/nous-appeler
+- Alcool Info Service. (2024, 14 juin). Sevrage : ce qu’il faut savoir pour mieux vous préparer. https://www.alcool-info-service.fr/agir-sur-sa-consommation/comment-arreter-de-boire/sevrage-ce-quil-faut-savoir-pour-mieux-vous
+- Alcool Info Service. (s. d.). Questions les plus fréquentes. https://www.alcool-info-service.fr/questions-les-plus-frequentes
+- Assurance Maladie. (s. d.). Alcool : définition et repères de consommation. https://www.ameli.fr/assure/sante/themes/alcool-sante/definition-reperes-consommation
+- Assurance Maladie. (s. d.). Arrêter sa consommation d’alcool en cas de dépendance ou de difficultés avec l’alcool. https://www.ameli.fr/assure/sante/themes/alcool-sante/arreter-consommation-cas-dependance
+- Assurance Maladie. (s. d.). Cirrhose du foie : définition et causes. https://www.ameli.fr/assure/sante/themes/cirrhose-foie/cirrhose-foie-definition-causes
+- Assurance Maladie. (s. d.). Maladies liées à l’alcool et alcoolodépendance. https://www.ameli.fr/assure/sante/themes/alcool-sante/maladies-liees-alcool
+- Huang, J. (2025). Syndrome de Wernicke-Korsakoff. Manuel MSD. https://www.msdmanuals.com/fr/accueil/troubles-du-cerveau-de-la-moelle-épinière-et-des-nerfs/dysfonctionnement-cérébral/syndrome-de-wernicke-korsakoff
+- Inserm. (2021). Réduction des dommages associés à la consommation d’alcool (expertise collective, résumé). https://www.inserm.fr/wp-content/uploads/2021-06/inserm-expertisecollective-alcool2021-resume.pdf
+- Inserm. (2001). Alcool : effets sur la santé (expertise collective). Les éditions Inserm. https://hal-lara.archives-ouvertes.fr/hal-01570661/file/INSERM_alcool_effets_sur_sante_2001.pdf
+- Inserm. (s. d.). Alcool & santé. https://www.inserm.fr/dossier/alcool-sante/
+- Jackson, W. (2025). Hépatopathie alcoolique. Manuel Merck. https://www.merckmanuals.com/fr-ca/accueil/troubles-du-foie-et-de-la-vésicule-biliaire/hépatopathie-alcoolique/hépatopathie-alcoolique
+- Koob, G. F., & Volkow, N. D. (2016). Neurobiology of addiction: A neurocircuitry analysis. The Lancet Psychiatry, 3(8), 760-773. https://doi.org/10.1016/S2215-0366(16)00104-8
+- Miller, W. R., & Rollnick, S. (2024). L’entretien motivationnel : aider la personne à engager et réaliser le changement (3e éd., D. Lécallier & P. Michaud, trad.). InterÉditions.
+- Organisation mondiale de la santé. (2022). CIM-11 : Classification internationale des maladies, 11e révision. https://icd.who.int/
+- Prochaska, J. O., DiClemente, C. C., & Norcross, J. C. (1992). In search of how people change: Applications to addictive behaviors. American Psychologist, 47(9), 1102-1114. https://doi.org/10.1037/0003-066X.47.9.1102
+- Santé.fr. (s. d.). Les repères de consommation : qu’est-ce que c’est ? À quoi ça sert ? https://www.sante.fr/les-reperes-de-consommation-quest-ce-que-cest-quoi-ca-sert
+- Schwartz, R. C. (2021). No bad parts: Healing trauma and restoring wholeness with the Internal Family Systems model. Sounds True.
+- Schwartz, R. C., & Sweezy, M. (2019). Internal Family Systems therapy (2e éd.). Guilford Press.
+- Sécurité routière. (s. d.). Alcool et conduite (dépliant). https://www.securite-routiere.gouv.fr/sites/default/files/2026-10/nv_depliant_alcool-conduite-exe_bd_0.pdf
+- Sécurité routière. (s. d.). Règlementation de l’alcool au volant. https://www.securite-routiere.gouv.fr/reglementation-liee-aux-risques/reglementation-de-lalcool-au-volant
+- Vidal. (s. d.). Alcool et médicaments. https://www.vidal.fr/sante/nutrition/alimentation-problemes-sante/medicaments-alimentation/alcool.html
+- Zou, X., Durazzo, T. C., & Meyerhoff, D. J. (2018). Regional brain volume changes in alcohol-dependent individuals during short-term and long-term abstinence. Alcoholism: Clinical and Experimental Research, 42(6), 1062-1072. https://doi.org/10.1111/acer.13757
+- Saunders, J. B., Aasland, O. G., Babor, T. F., de la Fuente, J. R., & Grant, M. (1993). Development of the Alcohol Use Disorders Identification Test (AUDIT): WHO collaborative project on early detection of persons with harmful alcohol consumption II. Addiction, 88, 791-804.
+- Babor, T. F., Higgins-Biddle, J. C., Saunders, J. B., & Monteiro, M. G. (2001). AUDIT: The Alcohol Use Disorders Identification Test. Guidelines for use in primary care (2e éd.). Organisation mondiale de la santé. https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a
+- Organisation mondiale de la santé. (s. d.). AUDIT, version française. https://auditscreen.org/cmsb/uploads/audit-french.pdf
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+----
 
 URL : https://laetitia-duchemin-psychologue.fr/pornographie-comportements-sexuels-compulsifs/
 Titre : Pornographie et comportements sexuels compulsifs
@@ -5400,7 +5762,7 @@ Votre résultat
 
 / 21
 
-MinimeSévère
+De « minime » à « sévère »
 
 Repères habituels : 5 pour une anxiété légère, 10 pour une anxiété modérée, 15 pour une anxiété sévère (Spitzer et al., 2006). À partir de 10, une évaluation en consultation est recommandée. Le GAD-7 a été conçu pour l'anxiété généralisée, et il réagit aussi à d'autres formes d'anxiété (crises d'angoisse, anxiété sociale, stress post-traumatique), d'après une étude de la même équipe (Kroenke et al., 2007).
 
@@ -6925,7 +7287,7 @@ Votre résultat
 
 / 40
 
-Plutôt fragilePlutôt solide
+De « plutôt fragile » à « plutôt solide »
 
 Il n'existe pas de seuil officiel. À titre de repère, dans une étude menée dans 25 pays, le score moyen se situait autour de 29 (Scholz et al., 2002).
 
@@ -7072,7 +7434,7 @@ Votre résultat
 
 / 40
 
-Plutôt fragilePlutôt solide
+De « plutôt fragile » à « plutôt solide »
 
 Il n'existe pas de seuil officiel pour cette échelle : ces repères sont indicatifs. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 
@@ -7116,7 +7478,7 @@ Votre résultat
 
 / 5
 
-Plutôt faiblePlutôt élevée
+De « plutôt faible » à « plutôt élevée »
 
 Repères proposés par Kristin Neff : de 1 à 2,49, plutôt faible ; de 2,5 à 3,5, modérée ; de 3,51 à 5, plutôt élevée. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 
@@ -7368,7 +7730,7 @@ Votre résultat
 
 / 100
 
-Peu présentTrès présent
+De « peu présent » à « très présent »
 
 Repères proposés par Pauline Rose Clance : jusqu'à 40, peu de caractéristiques ; de 41 à 60, modéré ; de 61 à 80, fréquent ; au-delà de 80, intense. Ce questionnaire donne des observations, et non un résultat officiel : il n'a pas été interprété par un professionnel. Ses résultats sont indicatifs, pour commencer à mieux vous connaître.
 

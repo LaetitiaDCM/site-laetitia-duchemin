@@ -348,6 +348,15 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .inst-steps{margin:8px 0 0;padding-left:20px;font-size:.88rem;color:var(--ink)}
 .inst-steps li{margin-bottom:4px}
 .inst .x{border:0;background:none;color:var(--muted);font-size:1.3rem;cursor:pointer;align-self:flex-start;padding:0 2px;min-width:44px;min-height:44px}
+.tr-card{display:flex;align-items:center;gap:14px;text-align:left;width:100%;border:1px solid var(--gold);background:var(--surface);color:var(--ink);border-radius:16px;padding:14px 16px;cursor:pointer}
+.tr-card>span:last-child{display:flex;flex-direction:column;gap:2px}.tr-card b{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.15}.tr-card>span>span{font-size:.84rem;color:var(--muted)}
+.tr-bloc{display:flex;flex-direction:column;gap:8px}.tr-bloc h2{font-size:1.4rem}.tr-bloc .help{margin:0;font-size:.88rem;color:var(--muted)}
+.tr-row{display:flex;gap:8px;align-items:center}.tr-row input,.tr-row textarea{flex:1;min-width:0;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;min-height:46px}
+.tr-row textarea{resize:none;overflow:hidden}.tr-row .x{flex:0 0 44px;height:44px;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--muted)}
+.tr-pers{display:flex;flex-direction:column;gap:6px}.tr-pers+.tr-pers{margin-top:6px}.tr-call{min-height:44px;padding:9px 16px;color:var(--ink)}.tr-call[hidden]{display:none}
+.tr-add{align-self:flex-start;min-height:44px}
+.tr-bloc .confirm{scroll-margin-bottom:170px}
+@media print{#printArea.trp{font-size:9pt}#printArea.trp header{margin-bottom:4pt}#printArea.trp p{margin:4pt 0 0}#printArea.trp p.urgp{margin-top:18pt}#printArea.trp li{overflow-wrap:anywhere}#printArea.trp ul{margin:0;padding-left:14pt}#printArea.trp .blank{border-bottom:.6pt solid #cfc4ae;height:14pt;margin:0}#printArea.trp h2.pt{margin:8pt 0 2pt;break-after:avoid}}
 #printArea{display:none}
 @media print{
   @page{size:A4 landscape;margin:12mm}
@@ -695,6 +704,7 @@ function vAccueil(){
    '<div class="top"><img src="img/logo.webp" alt="" width="40" height="40"><div><div class="n">Laetitia Duchemin</div><div class="r">Psychologue clinicienne intégrative</div></div></div>'+
    '<div class="hello"><h1 class="h1">'+hello()+'</h1><p>'+esc(d.charAt(0).toUpperCase()+d.slice(1))+'</p></div>'+
    installHTML()+'<button type="button" class="calm" data-tab="sos">'+RINGS+'<h2>Besoin de vous apaiser maintenant ?</h2><p>Trois outils pour faire baisser l’intensité, et les numéros d’urgence.</p><span class="go">Y aller</span></button>'+
+   '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
    (window.AVENT?AVENT.html():'')+
    secH('Écouter','ecouter')+'<ul class="rail">'+DATA.tracks.map(trackCard).join('')+'</ul>'+
    secH('Mon carnet','carnet',last?'Mes pages':'')+'<div class="rail tools">'+TOOLS.map(function(o){return toolCard(o,1)}).join('')+'</div>'+
@@ -739,20 +749,73 @@ function vCarnet(){
   var c=load(), fk=state.fk||'', es=c.entries.filter(function(e){return !fk||(e.kind||'beck')===fk});
   var kinds=['beck','decl','som','pos'].filter(function(k){return c.entries.some(function(e){return (e.kind||'beck')===k})});
   var nb=c.entries.filter(function(e){return !e.ex}).length;
-  return '<section class="view"><div class="nb-cover"><img src="/logo-260.webp" alt="" width="170" height="170"><p class="lab">Laetitia Duchemin · psychologue</p><h1>Mon carnet</h1><p>'+(nb?nb+' page'+(nb>1?'s':'')+' écrite'+(nb>1?'s':'')+'. ':'')+'Quatre outils à remplir pas à pas, à votre rythme.</p></div>'+
+  return '<section class="view"><div class="nb-cover"><img src="/logo-260.webp" alt="" width="170" height="170"><p class="lab">Laetitia Duchemin · psychologue</p><h1>Mon carnet</h1><p>'+(nb?nb+' page'+(nb>1?'s':'')+' écrite'+(nb>1?'s':'')+'. ':'')+'Votre trousse de secours et quatre outils à remplir pas à pas, à votre rythme.</p></div>'+
+   '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
    secH('Une nouvelle page')+'<div class="tabs4">'+TOOLS.map(function(o){return '<button type="button" class="divider" data-new="'+o.k+'"><span class="ong o-'+o.k+'">'+esc({beck:'Situation',decl:'Déclencheurs',som:'Sommeil',pos:'Moments positifs'}[o.k])+'</span><b>'+esc(o.t)+'</b><span class="d">'+esc(o.d)+'</span><span class="plus">+ Écrire</span></button>'}).join('')+'</div>'+
    '<div class="private">'+ICON_LOCK+'<span>Vos notes restent sur ce téléphone. Rien n’est envoyé automatiquement, ni à moi ni à personne. Vous choisissez ce que vous imprimez ou m’envoyez avant un rendez-vous.</span></div>'+
    (c.entries.length?secH('Mes pages')+(kinds.length>1?'<div class="chips" role="group" aria-label="Filtrer mes pages"><button type="button" class="chip" data-fk="" aria-pressed="'+(!fk)+'">Tout</button>'+kinds.map(function(k){return '<button type="button" class="chip" data-fk="'+k+'" aria-pressed="'+(fk===k)+'">'+esc(KLAB[k])+'</button>'}).join('')+'</div>':'')+
      '<ul class="pages">'+es.map(entryRow).join('')+'</ul><button type="button" class="btn" data-print="all">Imprimer le carnet (tableau)</button>':'<p class="empty">Votre carnet est vide. Vos pages apparaîtront ici.</p>')+
-   (c.entries.length?(state.confirm==='all'?confirmHTML('Effacer tout le carnet ? Cette action est définitive.','wipe'):'<button type="button" class="linkbtn" data-ask="all" style="align-self:center">Effacer tout le carnet</button>'):'')+
+   ((c.entries.length||trFilled())?(state.confirm==='all'?confirmHTML('Effacer tout le carnet'+(trFilled()?', ma trousse de secours comprise':'')+' ? Cette action est définitive.','wipe'):'<button type="button" class="linkbtn" data-ask="all" style="align-self:center">Effacer tout le carnet</button>'):'')+
   '</section>';
 }
 function posDate(e){try{return new Date((e.jourP||e.date.slice(0,10))+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'long'})}catch(x){return fmtDate(e.date)}}
+
+/* ---------- trousse de secours : une seule page, gardée sur l'appareil ---------- */
+var TR_R=[
+ {k:'souvenirs',t:'Mes souvenirs',h:'Un souvenir agréable : les couleurs, les sons, les sensations.',a:'un souvenir'},
+ {k:'personnes',t:'Mes personnes soutenantes',h:'Une personne de confiance peut vous aider à vous réguler.',a:'une personne'},
+ {k:'lieux',t:'Mes lieux',h:'Un lieu où vous vous sentez bien, réel ou imaginé.',a:'un lieu'},
+ {k:'odeurs',t:'Mes odeurs',h:'Un parfum, une huile, une tisane…',a:'une odeur'},
+ {k:'sons',t:'Mes sons',h:'Un style de musique, l’ASMR, les bruits de la nature, les bruits blancs, une voix familière…',a:'un son'},
+ {k:'textures',t:'Mes textures',h:'Une couverture douce, un tissu, une pierre…',a:'une texture'},
+ {k:'objets',t:'Mes images ou objets',h:'Une photo, un dessin, un objet qui compte pour vous.',a:'une image ou un objet'},
+ {k:'activites',t:'Mes activités agréables',h:'Même courte, une activité agréable aide à changer d’état.',a:'une activité'}
+];
+function trData(){var c=load(); if(!c.trousse) c.trousse={}; TR_R.forEach(function(r){if(!c.trousse[r.k]||!c.trousse[r.k].length) c.trousse[r.k]=[r.k==='personnes'?{n:'',t:''}:'']}); return c.trousse}
+function trItems(r){var t=load().trousse||{}; return (t[r.k]||[]).map(function(x){return r.k==='personnes'?[x.n,x.t].map(function(v){return (v||'').trim()}).filter(Boolean).join(' · '):(x||'').trim()}).filter(Boolean)}
+function trFilled(){return TR_R.some(function(r){return trItems(r).length})}
+function trTel(v){var n=(String(v||'').split(/[\/,;]|\bou\b/i).filter(function(x){return /\d\D*\d/.test(x)})[0]||'').trim(), q=n.split(/\s[-–]\s/); if(q[0].replace(/\D/g,'').length>=10) n=q[0]; if(n.charAt(0)==='+') n=n.replace('(0)',''); n=n.replace(/[^\d+]/g,''); return n.length>=2?n:''}
+function trRow(r,x,i,nb){
+  var del=nb>1?'<button type="button" class="x" data-trdel="'+r.k+'" data-i="'+i+'" aria-label="Retirer la ligne '+(i+1)+', '+r.t+'">×</button>':'';
+  if(r.k!=='personnes') return '<div class="tr-row"><textarea rows="1" data-trk="'+r.k+'" data-i="'+i+'" aria-label="'+r.t+', ligne '+(i+1)+'">'+esc(x)+'</textarea>'+del+'</div>';
+  var tel=trTel(x.t);
+  return '<div class="tr-pers"><div class="tr-row"><input type="text" data-trk="personnes" data-i="'+i+'" data-p="n" value="'+esc(x.n)+'" placeholder="Prénom" aria-label="Prénom, personne '+(i+1)+'">'+del+'</div>'+
+    '<div class="tr-row"><input type="tel" data-trk="personnes" data-i="'+i+'" data-p="t" value="'+esc(x.t)+'" placeholder="Téléphone" aria-label="Téléphone, personne '+(i+1)+'"><a class="btn tr-call" data-call="'+i+'"'+(tel?' href="tel:'+tel+'"':' hidden')+'>Appeler</a></div></div>';
+}
+function trAsk(k,i){return state.confirm==='trdel:'+k+':'+i?confirmHTML('Effacer cette ligne ?','trrow'):''}
+function trDrop(k,i){trData()[k].splice(i,1); save(); state.confirm=null; render(); var b=main.querySelector('[data-tradd="'+k+'"]'); if(b) b.focus({preventScroll:true})}
+function vTrousse(){
+  var d=trData();
+  return '<section class="view"><button type="button" class="back" data-back="1">← Retour</button>'+
+   '<h1 class="h1">Ma trousse de secours</h1><p class="lead">Ce qui vous fait du bien, à retrouver quand vous en avez besoin. Ajoutez autant de lignes que vous le souhaitez.</p>'+
+   '<div class="private">'+ICON_LOCK+'<span>Votre trousse s’enregistre sur ce téléphone au fil de l’écriture. Rien n’est envoyé automatiquement.</span></div>'+
+   TR_R.map(function(r){return '<div class="tr-bloc" id="tr-'+r.k+'"><h2>'+r.t+'</h2><p class="help">'+r.h+'</p>'+d[r.k].map(function(x,i){return trRow(r,x,i,d[r.k].length)+trAsk(r.k,i)}).join('')+'<button type="button" class="linkbtn tr-add" data-tradd="'+r.k+'">+ Ajouter '+r.a+'</button></div>'}).join('')+
+   '<div class="urg"><p class="lab">En cas d’urgence</p><dl><dt>3114</dt><dd>Prévention du suicide, 24 h/24, gratuit</dd><dt>15</dt><dd>SAMU, urgence médicale</dd><dt>112</dt><dd>Urgences, depuis toute l’Europe</dd></dl></div>'+
+   '<div class="stack"><button type="button" class="btn solid" data-trprint="1">Imprimer ou enregistrer en PDF</button><button type="button" class="btn" data-trshare="1">Envoyer à ma psychologue</button>'+rdvBtn()+
+   '<button type="button" class="linkbtn" data-copy="trousse" style="align-self:center">Copier le texte</button></div>'+
+   (state.confirm==='trousse'?confirmHTML('Effacer toute la trousse ?','trwipe'):'<button type="button" class="linkbtn" data-ask="trousse" style="align-self:center">Effacer ma trousse</button>')+
+  '</section>';
+}
+function trGrow(){main.querySelectorAll('.tr-row textarea').forEach(function(t){t.style.height='auto'; t.style.height=(t.scrollHeight+2)+'px'})}
+function trText(){return ['Ma trousse de secours',''].concat(TR_R.map(function(r){var v=trItems(r); return v.length?r.t+' :\n- '+v.join('\n- ')+'\n':''}).filter(Boolean)).join('\n')}
+function trPrint(){
+  var p=$('#printArea'); if(!p){p=document.createElement('div');p.id='printArea';document.body.appendChild(p)}
+  p.className='trp';
+  var st=document.getElementById('tqPage'); if(st) st.remove();
+  st=document.createElement('style'); st.id='tqPage'; st.textContent='@page{size:A4 portrait;margin:12mm}'; document.body.appendChild(st);
+  p.innerHTML='<header><h1>Ma trousse de secours</h1></header>'+TR_R.map(function(r){var v=trItems(r); return '<h2 class="pt">'+r.t+'</h2>'+(v.length?'<ul>'+v.map(function(x){return '<li>'+esc(x).replace(/\n/g,'<br>')+'</li>'}).join('')+'</ul>':'<p class="blank"></p><p class="blank"></p>')}).join('')+
+   '<p class="urgp"><b>En cas d’urgence :</b> 3114 (prévention du suicide) · 15 (SAMU) · 112</p><footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
+  var done=function(){var x=document.getElementById('tqPage'); if(x) x.remove(); p.className=''; window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  try{window.print()}catch(e){}
+}
+addEventListener('resize',function(){if(state.tab==='trousse') trGrow()});
 
 function vSOS(){
   var items=DATA.sos.map(function(id){return itemHTML(byId[id])}).join('');
   return '<section class="view"><button type="button" class="back" data-tab="accueil">← Accueil</button>'+
    '<h1 class="h1">Revenir au calme</h1><p class="lead">Choisissez l’outil qui vous parle. Vous pouvez vous arrêter à tout moment.</p>'+
+   '<button type="button" class="btn" data-tab="trousse">Ma trousse de secours</button>'+
    '<ul class="list">'+items+'</ul>'+
    '<div class="urg"><p class="lab">En cas d’urgence</p><dl>'+
      '<dt>3114</dt><dd>Prévention du suicide, 24 h/24, gratuit</dd>'+
@@ -925,22 +988,49 @@ function entryText(e){
 
 /* ---------- rendu ---------- */
 var history=[];
+/* Bouton retour du téléphone ou du navigateur : chaque écran ouvert ajoute une entrée à l'historique, « retour » revient au précédent. */
+var navN=0, navLast='', navP=null, navBusy=false;
+function navSnap(){return {ld:1,n:navN,p:navP,tab:state.tab,fiche:state.fiche,entry:state.entry,tq:state.tq||null,kind:state.kind||null,stack:history.slice()}}
+function navPut(s,push){try{window.history[push?'pushState':'replaceState'](s,''); return true}catch(e){return false}}
+function navSync(){var s=navSnap(), j=JSON.stringify(s); if(j!==navLast&&navPut(s)) navLast=j}
+function navPush(){var s=navSnap(); s.y=window.scrollY; navPut(s); s=navSnap(); s.n=navN+1; s.p=state.tab; if(navPut(s,true)){navN++; navP=s.p; navLast=''}}
+/* bouton de l'appli : un second appui avant la fin du retour est ignoré */
+function navBack(){if(navBusy) return; navBusy=true; setTimeout(function(){navBusy=false},600); window.history.back()}
+function navKey(s){return [s.tab,s.tab==='fiche'?s.fiche:'',s.tab==='entry'?s.entry:'',s.tab==='test'?s.tq:''].join('|')}
+try{window.history.scrollRestoration='manual'; var s0=window.history.state; if(s0&&s0.ld){navN=s0.n; navP=s0.p}}catch(e){}
+addEventListener('popstate',function(ev){
+  var s=ev.state; if(!s||!s.ld) return;
+  var dl=document.querySelector('dialog.av-dlg'); if(dl&&dl.open) dl.close();
+  clearTimeout(tqTimer);
+  if(state.tab==='step'&&state.draft) readStep();
+  var back=s.n<=navN, same=navKey(s)===navKey(navSnap()); navN=s.n; navP=s.p;
+  /* écran qui n'existe plus (formulaire quitté ou enregistré, page effacée) ou identique à l'écran affiché : on passe au suivant */
+  var gone=(s.tab==='step'&&(!state.draft||state.draft.kind!==s.kind))||(s.tab==='entry'&&!load().entries.some(function(x){return x.id===s.entry}));
+  if((gone||same)&&s.n>0){ if(back) window.history.back(); else window.history.forward(); return }
+  if(s.tab==='test'&&(state.tq!==s.tq||!state.ts)){state.ts='intro'; state.ti=0; state.ta=[]; state.rels=[]; state.tsaved=false}
+  state.tab=gone?'carnet':s.tab; state.fiche=s.fiche; state.entry=s.entry; if(s.tab==='test') state.tq=s.tq; if(s.tab==='step'&&!gone) state.kind=s.kind;
+  history=s.stack.slice(); state.confirm=null; navLast=''; navBusy=false; render(); window.scrollTo(0,s.y||0);
+  var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1'); h.focus({preventScroll:true})}
+});
 function render(){
   var t=state.tab, html;
   if(t==='sos') html=vSOS(); else if(t==='outils') html=vOutils(); else if(t==='fiche') html=vFiche();
   else if(t==='ecouter') html=vEcouter(); else if(t==='carnet') html=vCarnet(); else if(t==='step') html=vStep();
-  else if(t==='entry') html=vEntry(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
+  else if(t==='entry') html=vEntry(); else if(t==='trousse') html=vTrousse(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
   main.innerHTML=html;
   phShow();
+  if(t==='trousse') trGrow();
   if(t==='outils') renderRes();
   if(t==='ecouter') syncPlayer();
   syncMini();
-  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',tests:'tests',test:'tests'}[t];
+  navSync();
+  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',tests:'tests',test:'tests'}[t];
   document.querySelectorAll('.tabs [data-tab]').forEach(function(b){b.setAttribute('aria-current',b.dataset.tab===tabFor?'page':'false')});
 }
-function go(tab){if(state.tab!==tab) history.push(state.tab); state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
+function go(tab){if(state.tab!==tab){navPush(); history.push(state.tab)} state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
 
 function readStep(){
+  if(!state.draft) return;
   posCommit();
   main.querySelectorAll('textarea[data-k]').forEach(function(t){state.draft[t.dataset.k]=t.value});
   main.querySelectorAll('input[data-r]').forEach(function(r){state.draft[r.dataset.r]=+r.value});
@@ -1004,6 +1094,7 @@ function posNewDay(){if(state.tab!=='step'||state.kind!=='pos'||!state.posToday|
 document.addEventListener('visibilitychange',function(){if(!document.hidden) posNewDay()});
 window.addEventListener('focus',posNewDay);
 window.addEventListener('storage',function(ev){if(ev.key!==KEY) return; mem=null;
+  if(state.tab==='trousse'){state.confirm=null; render();return}
   if(state.tab==='step'&&state.kind==='pos'&&state.draft){var day=state.draft.jourP, st=state.step, id=state.editId, e=load().entries.filter(function(x){return x.id===id})[0]; posOpen(e&&e.jourP?e.jourP:day); state.step=st; if(st===0) posFill(); else phRefresh()}});
 function posAuto(){
   var d=state.draft; if(state.kind!=='pos'||!d||!d.jourP) return;
@@ -1063,14 +1154,14 @@ aud.addEventListener('play',mediaSession);
 document.addEventListener('click',function(ev){
   var el=ev.target.closest('button,a'); if(!el||el.tagName==='A') return;
   var d=el.dataset;
-  if(d.tab){ if(state.tab==='step') readStep(); go(d.tab); return; }
+  if(d.tab){ if(state.tab==='step') readStep(); if(el.classList.contains('back')&&navN>0&&navP===d.tab){navBack();return} go(d.tab); return; }
   if(d.install&&deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.then(function(){deferredInstall=null;render()});return}
   if(d.insthide){try{localStorage.setItem('ld-inst-hide','1')}catch(x){} render();return}
   if(d.goB){state.b=[d.goB];state.f=[];state.q='';go('outils');return}
   if(d.b||d.f){var key=d.b?'b':'f',v=d.b||d.f,on=state[key][0]===v; state[key]=on?[]:[v]; main.querySelectorAll('[data-'+key+']').forEach(function(c){c.setAttribute('aria-pressed',!on&&c.dataset[key]===v)}); renderRes(); return}
   if(d.reset){state.b=[];state.f=[];state.q='';render();return}
   if(d.fiche){state.fiche=d.fiche;go('fiche');return}
-  if(d.back){var prev=history.pop()||'accueil'; state.tab=prev; render(); return}
+  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||(from==='trousse'?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse') window.scrollTo(0,0); return}
   if(d.mini){ if(d.mini==='open'){go('ecouter');return}
     if(d.mini==='pp'){ if(aud.paused){var pm=aud.play(); if(pm&&pm.catch)pm.catch(function(){})} else aud.pause(); return}
     if(d.mini==='close'){aud.pause(); try{aud.currentTime=0}catch(x){} aud.removeAttribute('src'); aud.load(); syncMini(); return} }
@@ -1089,11 +1180,17 @@ document.addEventListener('click',function(ev){
   if(d.edit){readStep();state.step=+d.edit;render();scrollActive();return}
   if(d.phdel){var op=state.draft.photo; delete state.draft.photo; posAuto(); phDel(op); phRefresh(true); return}
   if(d.next){readStep(); if(!filled(S()[state.step].k,state.draft)) return; state.step++;render();scrollActive();return}
-  if(d.quit){readStep();go('carnet');return}
+  if(d.quit){if(!state.draft) return; readStep(); state.draft=null; if(navN>0&&navP==='carnet') navBack(); else go('carnet'); return}
   if(d.save){readStep(); if(!filled(S()[S().length-1].k,state.draft)) return; var c=load(), e;
     if(state.editId){var old=c.entries.filter(function(x){return x.id===state.editId})[0]; e=Object.assign({},state.draft,{id:state.editId,date:old?old.date:new Date().toISOString()}); delete e.ex; c.entries=c.entries.map(function(x){return x.id===state.editId?e:x}); state.editId=null;}
     else {e=Object.assign({id:'e'+Date.now(),date:new Date().toISOString()},state.draft); c.entries.unshift(e);} save(); try{sessionStorage.removeItem('ld-draft-'+state.kind)}catch(x){} state.draft=null; state.entry=e.id; state.tab='entry'; history=['carnet']; render(); toast('Page enregistrée sur ce téléphone'); return}
   if(d.entry){state.entry=d.entry;go('entry');return}
+  if(d.tradd){state.confirm=null; var tr=trData(); tr[d.tradd].push(d.tradd==='personnes'?{n:'',t:''}:''); save(); render(); var f=main.querySelectorAll('[data-trk="'+d.tradd+'"]'); var n=f[f.length-(d.tradd==='personnes'?2:1)]; if(n) n.focus(); return}
+  if(d.trdel){var x=trData()[d.trdel][+d.i], plein=d.trdel==='personnes'?!!((x.n||'')+(x.t||'')).trim():!!(x||'').trim(); if(!plein){trDrop(d.trdel,+d.i);return} state.confirm='trdel:'+d.trdel+':'+d.i; render(); var no=main.querySelector('.confirm [data-cancel]'); if(no){no.focus({preventScroll:true}); no.closest('.confirm').scrollIntoView({block:'nearest'})} return}
+  if(d['do']==='trrow'){var q=(state.confirm||'').split(':'); if(q[0]==='trdel') trDrop(q[1],+q[2]); return}
+  if(d.trprint){trPrint();return}
+  if(d.trshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Ma trousse de secours')+'&body='+encodeURIComponent(trText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
+  if(d['do']==='trwipe'){delete load().trousse; save(); state.confirm=null; render(); toast('Trousse effacée'); return}
   if(tqClick(d,el)) return;
   if(d.ask){state.confirm=d.ask;render();return}
   if(d.cancel){state.confirm=null;render();return}
@@ -1103,7 +1200,7 @@ document.addEventListener('click',function(ev){
   if(d.print){var all=load().entries, list=d.print==='all'?all.filter(function(x){return !x.ex}):all.filter(function(x){return x.id===d.print}); if(!list.length) list=all; printEntries(list); return}
   if(d.share){var e3=load().entries.filter(function(x){return x.id===d.share})[0], t3=entryText(e3);
     var a=document.createElement('a');a.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Mon carnet avant notre rendez-vous')+'&body='+encodeURIComponent(t3);a.click();toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
-  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=entryText(e2);
+  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=d.copy==='trousse'?trText():entryText(e2);
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('Copié')},function(){fallbackCopy(txt)})} else fallbackCopy(txt); return}
 });
 var PSY_MAIL='duchemin.laetitia.psy@gmail.com';
@@ -1140,6 +1237,7 @@ document.addEventListener('focusout',function(ev){var t=ev.target; if(t.dataset&
 document.addEventListener('input',function(ev){
   var t=ev.target;
   if(t.id==='q'){state.q=t.value;renderRes();return}
+  if(t.dataset.trk){var tr=trData(), i=+t.dataset.i; if(t.dataset.p){tr.personnes[i][t.dataset.p]=t.value; if(t.dataset.p==='t'){var a=main.querySelector('[data-call="'+i+'"]'), n=trTel(t.value); a.hidden=!n; if(n) a.href='tel:'+n; else a.removeAttribute('href')}} else {tr[t.dataset.trk][i]=t.value; trGrow()} save(); return}
   if(t.dataset.k&&state.tab==='step'){updNext();}
   if(t.dataset.t==='jourP'&&state.draft){posDate2(t.value); return}
   if(t.dataset.t&&state.draft){state.draft[t.dataset.t]=t.value; updNext(); return}
@@ -1156,7 +1254,7 @@ var start=(location.hash||'').replace('#','');
 var fh=start.match(/^fiche=(.+)$/); if(fh&&byId[fh[1]]){state.fiche=fh[1];state.tab='fiche'}
 if(window.AVENT){AVENT.onchange=function(){if(state.tab==='accueil'||state.tab==='outils')render()}}
 addEventListener('click',function(ev){var el=ev.target.closest('[data-av-fiche],[data-av-sos],[data-av-play]');if(!el)return;ev.preventDefault();var dl=document.querySelector('dialog.av-dlg');if(dl&&dl.open)dl.close();if(el.dataset.avSos){go('sos');return}if(el.dataset.avPlay){go('ecouter');playId(el.dataset.avPlay);return}state.fiche=el.dataset.avFiche;go('fiche')});
-if(['outils','ecouter','carnet','sos','tests'].indexOf(start)>-1) state.tab=start;
+if(['outils','ecouter','carnet','sos','tests','trousse'].indexOf(start)>-1) state.tab=start;
 render();
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('/appli/sw.js',{scope:'/appli/'}).catch(function(){})}catch(e){}}
 })();
