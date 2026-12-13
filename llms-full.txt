@@ -7482,7 +7482,7 @@ La confiance ne se vit pas de la même façon partout : on peut se sentir à l'a
 
 Outil interactif · 12 lignes · environ 5 minutes. Pour chaque ligne, on règle un curseur selon à quel point on se sent à l'aise et capable dans ce domaine aujourd'hui, de 0 (au centre de la roue) à 10 (au bord). Il n'y a ni bonne ni mauvaise forme. On peut laisser une ligne vide. Ce n'est pas un questionnaire validé, et il n'y a pas de score : c'est un support de réflexion. Les réponses restent sur l'appareil : rien n'est enregistré ni envoyé.
 
-Image du corps : Prendre soin de soi · Ma santé et ma forme · Ce que mon corps me permet de faire
+Image du corps : Prendre soin de moi · Ma santé et ma forme · Ce que mon corps me permet de faire
 Image de soi : Mon amour de soi · Mes qualités · Mes émotions
 Relations aux autres : Ma vie affective / amoureuse · Ma famille, mes amis, mon entourage · M'affirmer et poser mes limites
 Mon quotidien : Mon travail ou mes études · Mon rythme et mes habitudes · Mes plaisirs et mes loisirs
