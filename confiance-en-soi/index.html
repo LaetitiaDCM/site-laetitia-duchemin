@@ -691,7 +691,7 @@ figure figcaption a{padding-block:.7rem}
 .rw input.rw-unset{opacity:.5}
 .rw input:focus-visible{outline:3px solid var(--gold-soft,#ecd096);outline-offset:2px}
 .rw-ends{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);margin-top:-.4rem}
-.rw-clear{background:none;border:0;padding:.5rem 0;font:inherit;font-size:.9rem;color:var(--link);text-decoration:underline;cursor:pointer;min-height:44px}
+.rw-clear{background:none;border:0;padding:.5rem .4rem .5rem 0;min-width:44px;font:inherit;font-size:.9rem;color:var(--link);text-decoration:underline;cursor:pointer;min-height:44px}
 .rw-res{margin-top:1rem;padding:1rem 1.1rem;border:1px solid var(--gold);border-radius:14px;background:var(--bg);outline:none}
 .rw-res h4{font-family:var(--serif);font-weight:500;font-size:1.25rem;color:var(--heading);margin:.2rem 0 .3rem}
 .rw-res ul{margin:.2rem 0 .8rem;padding-left:1.2rem}
@@ -875,8 +875,7 @@ function names(a){return a.map(function(x){return '<li>'+x.l+' ('+x.v+')</li>'})
 function summary(list){
   if(list.length<3){res.hidden=true;res.innerHTML='';return}
   var hi=list.filter(function(x){return x.v>=7}),lo=list.filter(function(x){return x.v<=4}).sort(function(a,b){return a.v-b.v}).slice(0,3);
-  if(!hi.length){var m=Math.max.apply(null,list.map(function(x){return x.v}));hi=list.filter(function(x){return x.v===m}).slice(0,3)}
-  var h='<h4>Où je me sens déjà en appui</h4><ul>'+names(hi.slice(0,4))+'</ul>';
+  var h=hi.length?'<h4>Où je me sens déjà en appui</h4><ul>'+names(hi.slice(0,4))+'</ul>':'';
   if(lo.length)h+='<h4>Où j’aimerais peut-être essayer un petit pas</h4><ul>'+names(lo)+'</ul>';
   h+='<p class="qz-note">Ce sont des repères pour réfléchir, pas un diagnostic. Quel petit pas, même minuscule, aimeriez-vous essayer, et dans quel domaine ? Si vous le souhaitez, vous pouvez en parler en séance.</p>';
   res.innerHTML=h;res.hidden=false;
