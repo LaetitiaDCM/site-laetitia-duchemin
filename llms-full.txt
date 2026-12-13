@@ -3840,7 +3840,7 @@ Le thalamus reçoit les informations des sens (ce que l’on voit, entend, sent,
 
 Une hypothèse : une situation stressante, menaçante ou dangereuse génère davantage de perceptions et de signaux qu’une situation habituelle. On peut se représenter le thalamus comme une toute petite porte devant laquelle trop d’informations se présentent en même temps. Cet excès de stimuli de menace le saturerait dès l’entrée, puis déborderait sur le reste du cerveau.
 
-Par ailleurs, on considère que des anomalies du fonctionnement du thalamus pourraient contribuer à un dérèglement du filtrage des informations sensorielles (Yoshii, 2021).
+Le rôle du thalamus dans le trouble de stress post-traumatique reste encore peu étudié (Yoshii, 2021).
 
 ## L’amygdale : évaluer ce qui compte
 
@@ -3858,7 +3858,7 @@ Cela aide à comprendre pourquoi il peut être si difficile de « se raisonner �
 
 Les chercheurs distinguent la mémoire explicite, celle des souvenirs que l’on peut rappeler et raconter, qui s’appuie notamment sur l’hippocampe, et la mémoire implicite, qui garde des savoir-faire et des réactions sans souvenir conscient de leur origine (Squire, 2004).
 
-Dans le modèle de Brewin, l’hippocampe est moins efficace lors d’un trauma : il situe mal les éléments traumatiques dans le temps. Faute de repère de date, le corps et l’amygdale gardent l’impression que l’information n’a pas été traitée et qu’elle est toujours d’actualité (Brewin, 2014).
+Dans le modèle de Brewin, le souvenir situé de l’événement, qui s’appuie sur l’hippocampe, est fragilisé lors d’un trauma : il manque de repère dans le temps (Brewin, 2014). Mon interprétation : faute de repère de date, le corps et l’amygdale gardent l’impression que l’information n’a pas été traitée et qu’elle est toujours d’actualité.
 
 Prendre rendez-vous
 
