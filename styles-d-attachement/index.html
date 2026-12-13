@@ -30,7 +30,7 @@
    "name": "Styles d'attachement et théorie de l'attachement — L. Duchemin",
    "description": "Styles et types d'attachement (sécure, anxieux, évitant, désorganisé) : d'où ils viennent, leurs effets à l'âge adulte et l'accompagnement en ligne.",
    "inLanguage": "fr",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-13",
    "about": {
     "@type": "Thing",
     "name": "Styles d'attachement"
@@ -427,16 +427,25 @@ figure figcaption a{padding-block:.7rem}
 .toc a{display:block;padding-block:.7rem;line-height:1.35}
 .refs-list a{overflow-wrap:anywhere}
 @media (max-width:360px){.brand{gap:.6rem}.brand .mark{width:34px}.brand b{font-size:.84rem;letter-spacing:.08em}.brand small{font-size:.78rem;letter-spacing:.02em}.menu-btn{padding:.45rem .8rem}} /* en-tête à 320 px (02/11/2026) */
-.carte-att{margin:1.4rem 0 2rem;padding:1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
-.carte-att svg{display:block;width:100%;max-width:420px;height:auto;margin:0 auto}
-.carte-att .ca-t{font-family:var(--serif);font-size:17px;font-weight:500;fill:var(--heading)}
-.carte-att .ca-s{font-size:14px;fill:var(--muted)}
-#ca-dot{fill:#993556;stroke:#fff;stroke-width:3;transition:cx .15s,cy .15s}
-.ca-row{display:grid;grid-template-columns:1fr auto;gap:.2rem .8rem;align-items:center;margin:.7rem 0}
-.ca-row label{font-size:.95rem;color:var(--ink)}
-.ca-row output{font-weight:500;color:var(--heading);text-align:right}
-.ca-row input{grid-column:1/-1;width:100%;min-height:44px;accent-color:#d9a648}
-.ca-out{text-align:center;margin:.6rem 0 0;min-height:3em;color:var(--ink)}
+.reperes{list-style:none;padding:0;margin:1.2rem 0 1.6rem;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.reperes>li{padding:1rem 1.15rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.reperes .rp-t{font-family:var(--serif);font-size:1.3rem;color:var(--heading);margin:0 0 .4rem}
+.reperes dl{margin:0}.reperes dt{font-weight:500;color:var(--ink);margin-top:.6rem}.reperes dd{margin:.15rem 0 0;color:var(--muted)}
+.parts-fig{margin:1.4rem 0 1.8rem;padding:1.1rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.parts-fig .pf-grid{display:grid;gap:1.4rem 1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.parts-fig svg{display:block;width:100%;height:auto;max-width:340px;margin:0 auto}
+.parts-fig .pf-h{font-family:var(--serif);font-size:1.3rem;color:var(--heading);margin:0 0 .5rem;line-height:1.25;max-width:340px;margin-inline:auto}
+.parts-fig .pf-l{font-size:16px;fill:var(--ink)}
+.parts-fig .pf-tr{stroke:var(--line);stroke-width:8;stroke-linecap:round}
+.parts-fig .pf-k{fill:var(--surface);stroke-width:3}
+.parts-fig .pf-img{display:block}
+.parts-fig .pf-img img{width:100%;height:auto;display:block;border-radius:12px}
+.parts-fig .pf-leg{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.parts-fig .pf-leg li{display:flex;gap:.6rem;align-items:baseline;color:var(--ink)}
+.parts-fig .pf-leg i{flex:none;width:12px;height:12px;border-radius:50%;transform:translateY(1px)}
+.parts-fig .pf-leg b{font-weight:500;color:var(--heading)}
+.parts-fig .pf-sub{margin:1.3rem 0 1rem;color:var(--ink)}
+.parts-fig figcaption{margin:1rem 0 0;font-size:.95rem;color:var(--muted);text-align:center}
 </style>
 <style id="nav-dd">
 .nav .nav-top{display:flex;gap:1rem;align-items:center;list-style:none;margin:0;padding:0}
@@ -599,6 +608,7 @@ figure figcaption a{padding-block:.7rem}
       <li><a href="#les-styles-d-attachement">Les styles d'attachement</a></li>
       <li><a href="#a-l-age-adulte">Les styles d'attachement à l'âge adulte</a></li>
       <li><a href="#un-style-preferentiel">Un style préférentiel, mais pas une étiquette</a></li>
+      <li><a href="#strategies-de-protection-crittenden">Une autre lecture : les stratégies de protection selon Patricia Crittenden</a></li>
       <li><a href="#style-insecure-ou-trouble">Style insécure ou trouble de l'attachement : ce que c'est, ce que ce n'est pas</a></li>
       <li><a href="#manifestations-a-l-age-adulte">Comment ça se manifeste à l'âge adulte</a></li>
       <li><a href="#pourquoi-repete-t-on-les-memes-schemas">Pourquoi répète-t-on les mêmes schémas en amour ?</a></li>
@@ -609,6 +619,8 @@ figure figcaption a{padding-block:.7rem}
     </ol></details></nav>
     <h2 id="qu-est-ce-que-l-attachement">Qu'est-ce que l'attachement ?</h2>
     <p>L'attachement est un besoin fondamental : dès la naissance, le bébé cherche la proximité d'une personne qui le protège et le réconforte, sa figure d'attachement. Lorsque cette personne répond de façon suffisamment fiable, elle devient une base de sécurité, à partir de laquelle l'enfant ose explorer le monde, et un refuge, vers lequel il revient quand il a peur. De ces expériences répétées, l'enfant tire des représentations de lui-même (« je mérite qu'on prenne soin de moi ») et des autres (« on peut compter sur eux »), que Bowlby appelait les modèles internes opérants. Ce sont eux qui continuent d'influencer nos relations à l'âge adulte.</p>
+    <p>La psychologue Patricia Crittenden insiste sur la fonction première de ce lien : se protéger. L'attachement sert à obtenir protection et réconfort quand il y a un danger. Vu ainsi, chaque style est d'abord une stratégie de protection, adaptée à ce que l'enfant a vécu (voir <a href="#strategies-de-protection-crittenden">les stratégies de protection</a>).</p>
+    <p>Le mot « attachement » reste celui de la théorie en usage. On peut aussi parler d'un système de protection relationnelle : le système d'attachement s'active face à un stress relationnel et met en œuvre des stratégies apprises lors d'expériences semblables.</p>
     <h2 id="les-styles-d-attachement">Les styles d'attachement</h2>
     <p>On distingue généralement quatre styles, que l'on appelle aussi types d'attachement : sécure, anxieux, évitant et désorganisé.</p>
     <h3>L'attachement sécure</h3>
@@ -619,6 +631,14 @@ figure figcaption a{padding-block:.7rem}
     <p>Lorsque les besoins de réconfort ont souvent été repoussés, l'enfant apprend à ne plus les montrer. À l'âge adulte, cela peut se traduire par une grande autonomie, une difficulté à exprimer ses émotions ou à demander de l'aide, et un malaise face à la proximité. Voir la page <a href="/attachement-evitant/">attachement évitant</a>.</p>
     <h3>L'attachement désorganisé</h3>
     <p>Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figure censée protéger est aussi source de peur. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. À l'âge adulte, cela peut se traduire par des relations vécues comme chaotiques, une alternance entre besoin de l'autre et fuite, et des difficultés à réguler ses émotions. Ce style est souvent associé au trauma complexe. Voir la page <a href="/attachement-desorganise/">attachement désorganisé</a>.</p>
+    <h3 id="reperes-figure-enfant">Repères : la figure d'attachement, l'enfant, ce qu'il en retient</h3>
+    <ul class="reperes">
+      <li><p class="rp-t">Sécure</p><dl><dt>La figure d'attachement</dt><dd>Attentive aux besoins et aux signaux ; répond de façon rapide, prévisible, chaleureuse et cohérente.</dd><dt>L'enfant</dt><dd>S'appuie sur elle pour explorer ; proteste à la séparation, s'apaise vite à son retour, puis reprend ses découvertes.</dd><dt>Ce qu'il retient de l'autre</dt><dd>Disponible.</dd></dl></li>
+      <li><p class="rp-t">Anxieux</p><dl><dt>La figure d'attachement</dt><dd>Inconstante : tantôt inquiète, tantôt peu attentive ; proche de façon imprévisible.</dd><dt>L'enfant</dt><dd>Reste vigilant et explore peu ; proteste fort à la séparation et a du mal à s'apaiser au retour.</dd><dt>Ce qu'il retient de l'autre</dt><dd>Inconstante.</dd></dl></li>
+      <li><p class="rp-t">Évitant</p><dl><dt>La figure d'attachement</dt><dd>Peu disponible pour les besoins de réconfort ; décourage l'expression des émotions difficiles ; évite le contact physique.</dd><dt>L'enfant</dt><dd>Apprend à ne plus montrer sa détresse ; semble autonome très tôt ; à la séparation, se tourne vers les jeux plutôt que vers le parent.</dd><dt>Ce qu'il retient de l'autre</dt><dd>Peu disponible, voire rejetante.</dd></dl></li>
+      <li><p class="rp-t">Désorganisé</p><dl><dt>La figure d'attachement</dt><dd>Contradictoire ; effrayante ou elle-même effrayée.</dd><dt>L'enfant</dt><dd>Pas de stratégie cohérente : approche et fuite mêlées.</dd><dt>Ce qu'il retient de l'autre</dt><dd>Incohérente, parfois dangereuse.</dd></dl></li>
+    </ul>
+    <p>Ces repères décrivent des tendances observées chez le jeune enfant, pas des portraits de parents.</p>
     <h2 id="a-l-age-adulte">Les styles d'attachement à l'âge adulte</h2>
     <p>À la fin des années 1980, les chercheurs Cindy Hazan et Phillip Shaver ont montré que ces styles se retrouvent dans les relations amoureuses adultes. Kim Bartholomew et Leonard Horowitz les ont ensuite décrits selon deux axes : l'image que l'on a de soi (« je mérite d'être aimé ») et l'image que l'on a des autres (« on peut compter sur eux »). Ils distinguent quatre styles :</p>
     <ul class="dash">
@@ -651,32 +671,28 @@ figure figcaption a{padding-block:.7rem}
 <text x="419" y="450" text-anchor="middle" class="q-d">distance aux émotions</text>
 </svg></figure>
     <p>Aujourd'hui, les chercheurs décrivent plutôt l'attachement adulte selon deux dimensions continues, l'anxiété d'abandon et l'évitement de la proximité : chacun se situe quelque part sur ces deux axes, plutôt que dans une case.</p>
-    <p>Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette. Déplacez les deux curseurs pour le voir. Si vous avez fait le test <a href="/test-style-d-attachement/">« Quel est mon style d'attachement ? »</a>, vous pouvez y reporter vos deux scores sur 7.</p>
-    <div class="carte-att" id="carte-continuum">
-      <svg viewBox="0 0 340 340" role="img" aria-labelledby="ca-out">
-        <defs>
-          <linearGradient id="ca-gx" x1="0" x2="1"><stop offset="0" stop-color="#5DCAA5" stop-opacity=".4"/><stop offset="1" stop-color="#7F77DD" stop-opacity=".4"/></linearGradient>
-          <linearGradient id="ca-gy" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#D85A30" stop-opacity=".4"/></linearGradient>
-        </defs>
-        <rect x="30" y="10" width="300" height="300" rx="14" fill="url(#ca-gx)"/>
-        <rect x="30" y="10" width="300" height="300" rx="14" fill="url(#ca-gy)"/>
-        <text x="85" y="288" class="ca-t" text-anchor="middle">Sécure</text>
-        <text x="275" y="288" class="ca-t" text-anchor="middle">Évitant</text>
-        <text x="275" y="303" class="ca-s" text-anchor="middle">(détaché)</text>
-        <text x="85" y="40" class="ca-t" text-anchor="middle">Anxieux</text>
-        <text x="85" y="55" class="ca-s" text-anchor="middle">(préoccupé)</text>
-        <text x="275" y="40" class="ca-t" text-anchor="middle">Désorganisé</text>
-        <text x="275" y="55" class="ca-s" text-anchor="middle">(craintif)</text>
-        <text x="180" y="332" class="ca-s" text-anchor="middle">Évitement de l'intimité →</text>
-        <text x="14" y="160" class="ca-s" text-anchor="middle" transform="rotate(-90 14 160)">Anxiété d'abandon →</text>
-        <circle id="ca-dot" cx="80" cy="260" r="11"/>
-      </svg>
-      <div class="ca-row"><label for="ca-av">Évitement de l'intimité</label><input type="range" id="ca-av" min="1" max="7" step="0.1" value="2"><output id="ca-avv" for="ca-av">2,0 / 7</output></div>
-      <div class="ca-row"><label for="ca-ax">Anxiété d'abandon</label><input type="range" id="ca-ax" min="1" max="7" step="0.1" value="2"><output id="ca-axv" for="ca-ax">2,0 / 7</output></div>
-      <p class="ca-out" id="ca-out" aria-live="polite"></p>
-    </div>
+    <p>Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette.</p>
     <h2 id="un-style-preferentiel">Un style préférentiel, mais pas une étiquette</h2>
     <p>Les conceptions actuelles de la théorie de l'attachement insistent sur un point : nous avons souvent un style d'attachement préférentiel, mais aussi des styles différents selon les personnes que nous côtoyons et selon l'environnement : on peut se sentir en sécurité avec un ami et beaucoup plus insécure dans une relation amoureuse ou au travail. Ce ne sont pas des étiquettes figées, mais des tendances qui continuent d'influencer les relations à l'âge adulte, sans les déterminer.</p>
+    <p>On peut se représenter ces styles comme des curseurs plutôt que des cases : chacun porte une part sécure, une part anxieuse, une part évitante, parfois une part désorganisée, plus ou moins présentes selon les relations et les moments de la vie.</p>
+    <p>Ces curseurs ne sont pas réglés de la même façon selon la personne en face : avec un ami, la part sécure peut dominer ; avec un partenaire, la part anxieuse ou évitante. En clinique, on peut les rapprocher des parts décrites par le modèle <a href="/ifs/">IFS</a>, qui s'activent plus ou moins fort selon le mode relationnel. C'est une lecture clinique, pas un résultat de recherche : plutôt qu'un style unique ou un continuum, un jeu de curseurs qui module nos stratégies de protection relationnelle selon la relation.</p>
+    <figure class="parts-fig">
+      <a class="pf-img" href="/styles-d-attachement/parts-attachement.webp" target="_blank" rel="noopener" aria-label="Agrandir l'illustration : les quatre parts de l'attachement."><img src="/styles-d-attachement/parts-attachement-760.webp" srcset="/styles-d-attachement/parts-attachement-760.webp 760w, /styles-d-attachement/parts-attachement.webp 1536w" sizes="(max-width: 900px) 100vw, 820px" width="760" height="507" alt="Illustration à l'aquarelle : une silhouette dont le corps est partagé en quatre parts. Part sécure, en vert, un arbre au soleil : confiance, sécurité et connexion. Part anxieuse, en orange, une lanterne : besoin de proximité, peur du rejet. Part évitante, en bleu, une montagne : recherche d'autonomie, mise à distance. Part désorganisée, en violet, un ciel d'orage : réponses contradictoires, confusion." loading="lazy"></a>
+      <ul class="pf-leg"><li><i style="background:#1D9E75"></i><span><b>Part sécure</b> : confiance, sécurité et connexion</span></li><li><i style="background:#C8891E"></i><span><b>Part anxieuse</b> : besoin de proximité, peur du rejet</span></li><li><i style="background:#3F6FD1"></i><span><b>Part évitante</b> : recherche d'autonomie, mise à distance</span></li><li><i style="background:#8A5CC7"></i><span><b>Part désorganisée</b> : réponses contradictoires, confusion</span></li></ul>
+      <p class="pf-sub">Selon la relation, ces parts ne s'activent pas avec la même intensité :</p>
+      <div class="pf-rels" role="img" aria-label="Schéma, exemple fictif : les mêmes quatre parts (sécure, anxieuse, évitante, désorganisée) se règlent différemment selon la relation. Avec une amie proche : part sécure très présente, part anxieuse discrète, part évitante discrète, part désorganisée presque absente. Avec un·e partenaire : part sécure discrète, part anxieuse très présente, part évitante discrète, part désorganisée discrète. Au travail, avec un supérieur : part sécure discrète, part anxieuse discrète, part évitante très présente, part désorganisée presque absente."><div class="pf-grid"><div class="pf-rel"><p class="pf-h">Avec une amie proche</p><svg viewBox="0 0 260 162" aria-hidden="true" focusable="false"><text x="0" y="22" class="pf-l">Part sécure</text><line x1="8" y1="36" x2="252" y2="36" class="pf-tr"/><line x1="8" y1="36" x2="208" y2="36" stroke="#1D9E75" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="208" cy="36" r="9" class="pf-k" stroke="#1D9E75"/><text x="0" y="60" class="pf-l">Part anxieuse</text><line x1="8" y1="74" x2="252" y2="74" class="pf-tr"/><line x1="8" y1="74" x2="52" y2="74" stroke="#C8891E" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="52" cy="74" r="9" class="pf-k" stroke="#C8891E"/><text x="0" y="98" class="pf-l">Part évitante</text><line x1="8" y1="112" x2="252" y2="112" class="pf-tr"/><line x1="8" y1="112" x2="62" y2="112" stroke="#3F6FD1" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="62" cy="112" r="9" class="pf-k" stroke="#3F6FD1"/><text x="0" y="136" class="pf-l">Part désorganisée</text><line x1="8" y1="150" x2="252" y2="150" class="pf-tr"/><line x1="8" y1="150" x2="23" y2="150" stroke="#8A5CC7" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="23" cy="150" r="9" class="pf-k" stroke="#8A5CC7"/></svg></div><div class="pf-rel"><p class="pf-h">Avec un·e partenaire</p><svg viewBox="0 0 260 162" aria-hidden="true" focusable="false"><text x="0" y="22" class="pf-l">Part sécure</text><line x1="8" y1="36" x2="252" y2="36" class="pf-tr"/><line x1="8" y1="36" x2="101" y2="36" stroke="#1D9E75" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="101" cy="36" r="9" class="pf-k" stroke="#1D9E75"/><text x="0" y="60" class="pf-l">Part anxieuse</text><line x1="8" y1="74" x2="252" y2="74" class="pf-tr"/><line x1="8" y1="74" x2="193" y2="74" stroke="#C8891E" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="193" cy="74" r="9" class="pf-k" stroke="#C8891E"/><text x="0" y="98" class="pf-l">Part évitante</text><line x1="8" y1="112" x2="252" y2="112" class="pf-tr"/><line x1="8" y1="112" x2="91" y2="112" stroke="#3F6FD1" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="91" cy="112" r="9" class="pf-k" stroke="#3F6FD1"/><text x="0" y="136" class="pf-l">Part désorganisée</text><line x1="8" y1="150" x2="252" y2="150" class="pf-tr"/><line x1="8" y1="150" x2="86" y2="150" stroke="#8A5CC7" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="86" cy="150" r="9" class="pf-k" stroke="#8A5CC7"/></svg></div><div class="pf-rel"><p class="pf-h">Au travail, avec un supérieur</p><svg viewBox="0 0 260 162" aria-hidden="true" focusable="false"><text x="0" y="22" class="pf-l">Part sécure</text><line x1="8" y1="36" x2="252" y2="36" class="pf-tr"/><line x1="8" y1="36" x2="96" y2="36" stroke="#1D9E75" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="96" cy="36" r="9" class="pf-k" stroke="#1D9E75"/><text x="0" y="60" class="pf-l">Part anxieuse</text><line x1="8" y1="74" x2="252" y2="74" class="pf-tr"/><line x1="8" y1="74" x2="76" y2="74" stroke="#C8891E" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="76" cy="74" r="9" class="pf-k" stroke="#C8891E"/><text x="0" y="98" class="pf-l">Part évitante</text><line x1="8" y1="112" x2="252" y2="112" class="pf-tr"/><line x1="8" y1="112" x2="203" y2="112" stroke="#3F6FD1" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="203" cy="112" r="9" class="pf-k" stroke="#3F6FD1"/><text x="0" y="136" class="pf-l">Part désorganisée</text><line x1="8" y1="150" x2="252" y2="150" class="pf-tr"/><line x1="8" y1="150" x2="32" y2="150" stroke="#8A5CC7" stroke-width="8" stroke-linecap="round" opacity=".55"/><circle cx="32" cy="150" r="9" class="pf-k" stroke="#8A5CC7"/></svg></div></div></div>
+      <figcaption>Exemple fictif, pour illustrer : ce schéma n'est pas une mesure.</figcaption>
+    </figure>
+    <p>Les questionnaires ne mesurent pas ces parts, mais certains, comme l'ECR-RS, permettent de regarder son attachement relation par relation : mère, père, partenaire, ami·e. Le <a href="/test-style-d-attachement/">test du style d'attachement</a> en donne une indication pour chacune.</p>
+    <div class="btns"><a class="btn solid" href="https://rdv.deiz.fr/laetitia-duchemin-psychologue" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    <h2 id="strategies-de-protection-crittenden">Une autre lecture : les stratégies de protection selon Patricia Crittenden</h2>
+    <p>Patricia Crittenden a travaillé avec Mary Ainsworth, puis a proposé le modèle dynamique-maturationnel de l'attachement. Pour elle, l'enfant apprend à utiliser deux sortes d'informations pour se protéger : ce qu'il ressent dans son corps et ses émotions, et ce qu'il comprend de l'enchaînement des causes et des effets (« si je fais ceci, il se passe cela »).</p>
+    <ul class="dash">
+      <li><strong>Stratégie B (sécure)</strong> : pensées et émotions ont la même valeur pour se protéger ; l'enfant apprend à les relier.</li>
+      <li><strong>Stratégie A (proche de l'évitant)</strong> : l'enfant s'appuie sur ce qui est prévisible et met de côté ses émotions, surtout la détresse, qui ne lui apportait pas de réconfort.</li>
+      <li><strong>Stratégie C (proche de l'anxieux)</strong> : l'enfant amplifie ses émotions (tristesse, peur, colère, besoin) pour garder l'attention d'un parent imprévisible, et accorde peu de valeur aux enchaînements de causes et d'effets.</li>
+    </ul>
+    <p>Dans ce modèle, il n'y a pas de catégorie désorganisée : on décrit des stratégies A, B et C, et leurs combinaisons. Ces stratégies se complexifient avec l'âge, au fil des grandes étapes : l'entrée à l'école, les amitiés, la puberté, la vie adulte. Ce ne sont pas des diagnostics : ce sont des façons de s'être protégé·e, qui ont eu leur raison d'être, et qui peuvent évoluer.</p>
     <h2 id="style-insecure-ou-trouble">Style insécure ou trouble de l'attachement : ce que c'est, ce que ce n'est pas</h2>
     <p>Avoir un style d'attachement insécure n'est pas une maladie : c'est une façon de s'adapter, apprise dans l'enfance, qui a eu sa raison d'être. Les « troubles de l'attachement », au sens médical, désignent autre chose : des diagnostics posés chez l'enfant ayant vécu des carences graves de soins, comme le trouble réactionnel de l'attachement.</p>
     <h2 id="manifestations-a-l-age-adulte">Comment ça se manifeste à l'âge adulte</h2>
@@ -728,6 +744,7 @@ figure figcaption a{padding-block:.7rem}
     <p>Un schéma ne disparaît pas d'un coup, mais il peut perdre de sa force. Le reconnaître quand il s'active, le nommer (« voilà mon schéma d'abandon qui se réveille »), distinguer hier et aujourd'hui, puis répondre au besoin qui se trouve derrière : chaque fois, la carte intérieure se met un peu à jour (voir la <a href="/peur-de-l-abandon/">peur de l’abandon</a> et l'outil <a href="/peur-de-l-abandon/#un-outil-hier-ou-aujourd-hui">« Hier ou aujourd'hui ? »</a>). Des relations fiables et prévisibles, dont la relation thérapeutique, permettent aussi de vivre peu à peu une autre expérience du lien (voir <a href="/relation-saine/">une relation saine</a>).</p>
     <h2 id="attachement-et-trauma-complexe">Attachement et trauma complexe</h2>
     <p>Le <a href="/stress-post-traumatique-trauma-complexe/">trauma complexe</a> est souvent associé à un style d'attachement insécure, lorsqu'il trouve son origine dans la relation avec les figures qui prennent soin de l'enfant.</p>
+    <p>On parle alors de traumatisme d'attachement : la personne qui devait protéger l'enfant a failli à ce rôle de façon grave et durable, par des violences ou, très souvent, par la négligence. Il est souvent lié à l'attachement désorganisé, sans se confondre avec lui (voir l'<a href="/attachement-desorganise/#desorganisation-experience-vecue-et-traumatisme-d-attachement">attachement désorganisé</a> et le <a href="/stress-post-traumatique-trauma-complexe/">trauma complexe</a>).</p>
     <h2 id="mon-accompagnement">Mon accompagnement</h2>
     <p>Beaucoup de personnes consultent pour ce qu'elles appellent des problèmes relationnels : des relations amoureuses douloureuses qui se répètent, un sentiment de rejet, un attachement émotionnel qui fait souffrir, des difficultés familiales (voir les <a href="/difficultes-relationnelles/">difficultés relationnelles</a>). J'accompagne en séances individuelles les difficultés liées à l'attachement avec la <a href="/li-icv/">LI-ICV</a>. C'est un travail profond, qui peut prendre du temps, pour faire évoluer les croyances, les représentations et les perceptions d'une personne.</p>
     <div class="btns"><a class="btn solid" href="https://rdv.deiz.fr/laetitia-duchemin-psychologue" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
@@ -756,6 +773,11 @@ figure figcaption a{padding-block:.7rem}
       <li>Mason, O., Platts, H., &amp; Tyson, M. (2005). Early maladaptive schemas and adult attachment in a UK clinical population. Psychology and Psychotherapy: Theory, Research and Practice, 78(4), 549-564. <a href="https://doi.org/10.1348/147608305x41371" target="_blank" rel="noopener">https://doi.org/10.1348/147608305x41371</a></li>
       <li>Bosmans, G., Braet, C., &amp; Van Vlierberghe, L. (2010). Attachment and symptoms of psychopathology: Early maladaptive schemas as a cognitive link? <em>Clinical Psychology &amp; Psychotherapy</em>, 17(5), 374-385. <a href="https://doi.org/10.1002/cpp.667" target="_blank" rel="noopener">https://doi.org/10.1002/cpp.667</a></li>
       <li>Karantzas, G. C., Younan, R., &amp; Pilkington, P. D. (2023). The associations between early maladaptive schemas and adult attachment styles: A meta-analysis. <em>Clinical Psychology: Science and Practice</em>, 30(1), 1-20. <a href="https://doi.org/10.1037/cps0000108" target="_blank" rel="noopener">https://doi.org/10.1037/cps0000108</a></li>
+      <li>Main, M., &amp; Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status: Is frightened and/or frightening parental behavior the linking mechanism? In M. T. Greenberg, D. Cicchetti, &amp; E. M. Cummings (dir.), <em>Attachment in the Preschool Years: Theory, Research, and Intervention</em> (p. 161-182). Chicago : University of Chicago Press.</li>
+      <li>Fraley, R. C., Heffernan, M. E., Vicary, A. M., &amp; Brumbaugh, C. C. (2011). The Experiences in Close Relationships-Relationship Structures questionnaire: A method for assessing attachment orientations across relationships. <em>Psychological Assessment</em>, 23(3), 615-625. <a href="https://doi.org/10.1037/a0022898" target="_blank" rel="noopener">https://doi.org/10.1037/a0022898</a></li>
+      <li>Crittenden, P. M. (2016). <em>Raising Parents: Attachment, Representation, and Treatment</em> (2e éd.). Abingdon : Routledge.</li>
+      <li>Baim, C. (2025). Introduction to the dynamic-maturational model of attachment and adaptation: A function-based approach to understanding developmental psychopathology. <em>Revista de Psicoterapia</em>, 36(130), 63-72. <a href="https://doi.org/10.5944/rdp.v36i130.44131" target="_blank" rel="noopener">https://doi.org/10.5944/rdp.v36i130.44131</a></li>
+      <li>Farina, B., Liotti, M., &amp; Imperatori, C. (2019). The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. <em>Frontiers in Psychology</em>, 10, 933. <a href="https://doi.org/10.3389/fpsyg.2019.00933" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2019.00933</a></li>
     </ul>
   </div>
 </section>
@@ -774,7 +796,7 @@ figure figcaption a{padding-block:.7rem}
       <p>Éditrice du site : Laetitia Duchemin, psychologue clinicienne exerçant en libéral, titre professionnel de psychologue, n° ADELI 809305931, n° RPPS 10009112649, SIREN 821 507 720. Directrice de la publication : Laetitia Duchemin. Contact : duchemin.laetitia.psy@gmail.com, 07 59 56 06 00, ou formulaire de contact de ma page de réservation Deiz. Hébergeur du site : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis, +1 888 993 5273. La prise de rendez-vous en ligne est assurée par la plateforme Deiz. Les contenus de ce site (textes, visuels, identité graphique) sont protégés par le droit d'auteur. Ce site n'utilise pas de cookies de suivi ; les coordonnées que vous transmettez par email ou par le formulaire de contact servent uniquement à répondre à votre demande, et vous disposez d'un droit d'accès, de rectification et de suppression en m'écrivant à l'adresse ci-dessus, ainsi que du droit d'introduire une réclamation auprès de la CNIL (cnil.fr). J'exerce dans le respect du Code de déontologie des psychologues ; pour toute question déontologique, vous pouvez saisir la Commission nationale consultative de déontologie des psychologues (CNCDP).</p>
       <p><a href="/mentions-legales/" style="display:inline-block;padding-block:.7rem">Mentions légales complètes</a></p>
     </details>
-    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 1er décembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
+    <div>© <span id="yr">2026</span> Laetitia Duchemin · Dernière mise à jour : 13 décembre 2026 · Référencement : <a href="https://mkz-consulting.fr/" rel="nofollow" style="display:inline-block;vertical-align:middle;padding:15px;margin:-15px"><img src="/mkz-logo.svg" alt="MKZ" width="32" height="14" style="display:block;height:14px;width:auto"></a></div>
   </div>
 </footer>
 <script>
@@ -784,17 +806,6 @@ figure figcaption a{padding-block:.7rem}
   n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
-</script>
-<script>
-(function(){var av=document.getElementById('ca-av');if(!av)return;var ax=document.getElementById('ca-ax'),dot=document.getElementById('ca-dot'),out=document.getElementById('ca-out');
-var ST=[['sec','sécure','/attachement-secure/'],['anx','anxieux','/attachement-anxieux/'],['evi','évitant','/attachement-evitant/'],['des','désorganisé','/attachement-desorganise/']];
-function f(v){return v.toFixed(1).replace('.',',')+'\u00a0/\u00a07'}
-function upd(){var V=(+av.value-1)/6,A=(+ax.value-1)/6;dot.setAttribute('cx',62+V*236);dot.setAttribute('cy',255-A*170);
-document.getElementById('ca-avv').textContent=f(+av.value);document.getElementById('ca-axv').textContent=f(+ax.value);
-var w={sec:(1-A)*(1-V),anx:A*(1-V),evi:(1-A)*V,des:A*V};var o=ST.slice().sort(function(x,y){return w[y[0]]-w[x[0]]});
-out.innerHTML='';out.appendChild(document.createTextNode('Plutôt du côté du style '));var a=document.createElement('a');a.href=o[0][2];a.textContent=o[0][1];out.appendChild(a);
-if(w[o[0][0]]-w[o[1][0]]<0.08){out.appendChild(document.createTextNode(', avec une part du style '));var b=document.createElement('a');b.href=o[1][2];b.textContent=o[1][1];out.appendChild(b);out.appendChild(document.createTextNode(' : la frontière n\u2019est pas nette.'))}else out.appendChild(document.createTextNode('.'))}
-av.addEventListener('input',upd);ax.addEventListener('input',upd);upd()})();
 </script>
 <script id="nav-dd-js">
 (function(){
