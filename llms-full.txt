@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 9 décembre 2026.
+> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 13 décembre 2026.
 
 ---
 
@@ -1830,6 +1830,10 @@ Prendre rendez-vous · Quel est mon style d'attachement ?
 
 L'attachement est un besoin fondamental : dès la naissance, le bébé cherche la proximité d'une personne qui le protège et le réconforte, sa figure d'attachement. Lorsque cette personne répond de façon suffisamment fiable, elle devient une base de sécurité, à partir de laquelle l'enfant ose explorer le monde, et un refuge, vers lequel il revient quand il a peur. De ces expériences répétées, l'enfant tire des représentations de lui-même (« je mérite qu'on prenne soin de moi ») et des autres (« on peut compter sur eux »), que Bowlby appelait les modèles internes opérants. Ce sont eux qui continuent d'influencer nos relations à l'âge adulte.
 
+La psychologue Patricia Crittenden insiste sur la fonction première de ce lien : se protéger. L'attachement sert à obtenir protection et réconfort quand il y a un danger. Vu ainsi, chaque style est d'abord une stratégie de protection, adaptée à ce que l'enfant a vécu (voir les stratégies de protection).
+
+Le mot « attachement » reste celui de la théorie en usage. On peut aussi parler d'un système de protection relationnelle : le système d'attachement s'active face à un stress relationnel et met en œuvre des stratégies apprises lors d'expériences semblables.
+
 ## Les styles d'attachement
 
 On distingue généralement quatre styles, que l'on appelle aussi types d'attachement : sécure, anxieux, évitant et désorganisé.
@@ -1850,6 +1854,66 @@ Lorsque les besoins de réconfort ont souvent été repoussés, l'enfant apprend
 
 Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figure censée protéger est aussi source de peur. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. À l'âge adulte, cela peut se traduire par des relations vécues comme chaotiques, une alternance entre besoin de l'autre et fuite, et des difficultés à réguler ses émotions. Ce style est souvent associé au trauma complexe. Voir la page attachement désorganisé.
 
+### Repères : la figure d'attachement, l'enfant, ce qu'il en retient
+
+Sécure
+
+La figure d'attachement
+
+Attentive aux besoins et aux signaux ; répond de façon rapide, prévisible, chaleureuse et cohérente.
+
+L'enfant
+
+S'appuie sur elle pour explorer ; proteste à la séparation, s'apaise vite à son retour, puis reprend ses découvertes.
+
+Ce qu'il retient de l'autre
+
+Disponible.
+
+Anxieux
+
+La figure d'attachement
+
+Inconstante : tantôt inquiète, tantôt peu attentive ; proche de façon imprévisible.
+
+L'enfant
+
+Reste vigilant et explore peu ; proteste fort à la séparation et a du mal à s'apaiser au retour.
+
+Ce qu'il retient de l'autre
+
+Inconstante.
+
+Évitant
+
+La figure d'attachement
+
+Peu disponible pour les besoins de réconfort ; décourage l'expression des émotions difficiles ; évite le contact physique.
+
+L'enfant
+
+Apprend à ne plus montrer sa détresse ; semble autonome très tôt ; à la séparation, se tourne vers les jeux plutôt que vers le parent.
+
+Ce qu'il retient de l'autre
+
+Peu disponible, voire rejetante.
+
+Désorganisé
+
+La figure d'attachement
+
+Contradictoire ; effrayante ou elle-même effrayée.
+
+L'enfant
+
+Pas de stratégie cohérente : approche et fuite mêlées.
+
+Ce qu'il retient de l'autre
+
+Incohérente, parfois dangereuse.
+
+Ces repères décrivent des tendances observées chez le jeune enfant, pas des portraits de parents.
+
 ## Les styles d'attachement à l'âge adulte
 
 À la fin des années 1980, les chercheurs Cindy Hazan et Phillip Shaver ont montré que ces styles se retrouvent dans les relations amoureuses adultes. Kim Bartholomew et Leonard Horowitz les ont ensuite décrits selon deux axes : l'image que l'on a de soi (« je mérite d'être aimé ») et l'image que l'on a des autres (« on peut compter sur eux »). Ils distinguent quatre styles :
@@ -1864,13 +1928,50 @@ Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figur
 
 Aujourd'hui, les chercheurs décrivent plutôt l'attachement adulte selon deux dimensions continues, l'anxiété d'abandon et l'évitement de la proximité : chacun se situe quelque part sur ces deux axes, plutôt que dans une case.
 
-Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette. Déplacez les deux curseurs pour le voir. Si vous avez fait le test « Quel est mon style d'attachement ? », vous pouvez y reporter vos deux scores sur 7.
-
-[Carte interactive : deux curseurs de 1 à 7, évitement de l'intimité et anxiété d'abandon, qui placent un point sur une carte en dégradé allant du style sécure aux styles anxieux, évitant et désorganisé, et indiquent le style le plus proche.]
+Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette.
 
 ## Un style préférentiel, mais pas une étiquette
 
 Les conceptions actuelles de la théorie de l'attachement insistent sur un point : nous avons souvent un style d'attachement préférentiel, mais aussi des styles différents selon les personnes que nous côtoyons et selon l'environnement : on peut se sentir en sécurité avec un ami et beaucoup plus insécure dans une relation amoureuse ou au travail. Ce ne sont pas des étiquettes figées, mais des tendances qui continuent d'influencer les relations à l'âge adulte, sans les déterminer.
+
+On peut se représenter ces styles comme des curseurs plutôt que des cases : chacun porte une part sécure, une part anxieuse, une part évitante, parfois une part désorganisée, plus ou moins présentes selon les relations et les moments de la vie.
+
+Ces curseurs ne sont pas réglés de la même façon selon la personne en face : avec un ami, la part sécure peut dominer ; avec un partenaire, la part anxieuse ou évitante. En clinique, on peut les rapprocher des parts décrites par le modèle IFS, qui s'activent plus ou moins fort selon le mode relationnel. C'est une lecture clinique, pas un résultat de recherche : plutôt qu'un style unique ou un continuum, un jeu de curseurs qui module nos stratégies de protection relationnelle selon la relation.
+
+[Illustration à l'aquarelle : une silhouette dont le corps est partagé en quatre parts. Part sécure, en vert, un arbre au soleil : confiance, sécurité et connexion. Part anxieuse, en orange, une lanterne : besoin de proximité, peur du rejet. Part évitante, en bleu, une montagne : recherche d'autonomie, mise à distance. Part désorganisée, en violet, un ciel d'orage : réponses contradictoires, confusion.]
+
+- Part sécure : confiance, sécurité et connexion
+
+- Part anxieuse : besoin de proximité, peur du rejet
+
+- Part évitante : recherche d'autonomie, mise à distance
+
+- Part désorganisée : réponses contradictoires, confusion
+
+Selon la relation, ces parts ne s'activent pas avec la même intensité :
+
+[Schéma, exemple fictif : les mêmes quatre parts (sécure, anxieuse, évitante, désorganisée) se règlent différemment selon la relation. Avec une amie proche : part sécure très présente, part anxieuse discrète, part évitante discrète, part désorganisée presque absente. Avec un·e partenaire : part sécure discrète, part anxieuse très présente, part évitante discrète, part désorganisée discrète. Au travail, avec un supérieur : part sécure discrète, part anxieuse discrète, part évitante très présente, part désorganisée presque absente.]
+
+
+
+
+Exemple fictif, pour illustrer : ce schéma n'est pas une mesure.
+
+Les questionnaires ne mesurent pas ces parts, mais certains, comme l'ECR-RS, permettent de regarder son attachement relation par relation : mère, père, partenaire, ami·e (Fraley et coll., 2011). Le test du style d'attachement en donne une indication pour chacune.
+
+Prendre rendez-vous
+
+## Une autre lecture : les stratégies de protection selon Patricia Crittenden
+
+Patricia Crittenden a travaillé avec Mary Ainsworth, puis a proposé le modèle dynamique-maturationnel de l'attachement. Pour elle, l'enfant apprend à utiliser deux sortes d'informations pour se protéger : ce qu'il ressent dans son corps et ses émotions, et ce qu'il comprend de l'enchaînement des causes et des effets (« si je fais ceci, il se passe cela »).
+
+- Stratégie B (sécure) : pensées et émotions ont la même valeur pour se protéger ; l'enfant apprend à les relier.
+
+- Stratégie A (proche de l'évitant) : l'enfant s'appuie sur ce qui est prévisible et met de côté ses émotions, surtout la détresse, qui ne lui apportait pas de réconfort.
+
+- Stratégie C (proche de l'anxieux) : l'enfant amplifie ses émotions (tristesse, peur, colère, besoin) pour garder l'attention d'un parent imprévisible, et accorde peu de valeur aux enchaînements de causes et d'effets.
+
+Dans ce modèle, il n'y a pas de catégorie désorganisée : on décrit des stratégies A, B et C, et leurs combinaisons. Ces stratégies se complexifient avec l'âge, au fil des grandes étapes : l'entrée à l'école, les amitiés, la puberté, la vie adulte. Ce ne sont pas des diagnostics : ce sont des façons de s'être protégé·e, qui ont eu leur raison d'être, et qui peuvent évoluer.
 
 ## Style insécure ou trouble de l'attachement : ce que c'est, ce que ce n'est pas
 
@@ -1958,6 +2059,8 @@ Un schéma ne disparaît pas d'un coup, mais il peut perdre de sa force. Le reco
 
 Le trauma complexe est souvent associé à un style d'attachement insécure, lorsqu'il trouve son origine dans la relation avec les figures qui prennent soin de l'enfant.
 
+On parle alors de traumatisme d'attachement : la personne qui devait protéger l'enfant a failli à ce rôle de façon grave et durable, par des violences ou, très souvent, par la négligence. Il est souvent lié à l'attachement désorganisé, sans se confondre avec lui (voir l'attachement désorganisé et le trauma complexe).
+
 ## Mon accompagnement
 
 Beaucoup de personnes consultent pour ce qu'elles appellent des problèmes relationnels : des relations amoureuses douloureuses qui se répètent, un sentiment de rejet, un attachement émotionnel qui fait souffrir, des difficultés familiales (voir les difficultés relationnelles). J'accompagne en séances individuelles les difficultés liées à l'attachement avec la LI-ICV. C'est un travail profond, qui peut prendre du temps, pour faire évoluer les croyances, les représentations et les perceptions d'une personne.
@@ -2027,6 +2130,16 @@ Dès l'enfance, à partir des milliers d'échanges avec les personnes qui prenne
 - Bosmans, G., Braet, C., & Van Vlierberghe, L. (2010). Attachment and symptoms of psychopathology: Early maladaptive schemas as a cognitive link? Clinical Psychology & Psychotherapy, 17(5), 374-385. https://doi.org/10.1002/cpp.667
 
 - Karantzas, G. C., Younan, R., & Pilkington, P. D. (2023). The associations between early maladaptive schemas and adult attachment styles: A meta-analysis. Clinical Psychology: Science and Practice, 30(1), 1-20. https://doi.org/10.1037/cps0000108
+
+- Main, M., & Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status: Is frightened and/or frightening parental behavior the linking mechanism? In M. T. Greenberg, D. Cicchetti, & E. M. Cummings (dir.), Attachment in the Preschool Years: Theory, Research, and Intervention (p. 161-182). Chicago : University of Chicago Press.
+
+- Fraley, R. C., Heffernan, M. E., Vicary, A. M., & Brumbaugh, C. C. (2011). The Experiences in Close Relationships-Relationship Structures questionnaire: A method for assessing attachment orientations across relationships. Psychological Assessment, 23(3), 615-625. https://doi.org/10.1037/a0022898
+
+- Crittenden, P. M. (2016). Raising Parents: Attachment, Representation, and Treatment (2e éd.). Abingdon : Routledge.
+
+- Baim, C. (2025). Introduction to the dynamic-maturational model of attachment and adaptation: A function-based approach to understanding developmental psychopathology. Revista de Psicoterapia, 36(130), 63-72. https://doi.org/10.5944/rdp.v36i130.44131
+
+- Farina, B., Liotti, M., & Imperatori, C. (2019). The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Frontiers in Psychology, 10, 933. https://doi.org/10.3389/fpsyg.2019.00933
 
 Consultation : 1 h, 70 €, en ligne.
 
@@ -2556,7 +2669,7 @@ Titre : Attachement désorganisé : comprendre et retrouver de la sécurité
 
 Quand la figure qui protège est aussi source de peur
 
-L'attachement désorganisé a été décrit par Mary Main et Judith Solomon. Il apparaît lorsque la figure censée protéger l'enfant est aussi source de peur, ou elle-même effrayée. Comme pour les autres styles, on parle de style principal. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. C'est l'un des styles d'attachement insécures ; à l'âge adulte, il se rapproche du style craintif.
+L'attachement désorganisé a été décrit par Mary Main et Judith Solomon. Il apparaît lorsque la figure censée protéger l'enfant est aussi source de peur, ou elle-même effrayée. Comme pour les autres styles, on parle de style principal. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. C'est l'un des styles d'attachement insécures ; à l'âge adulte, il se rapproche du style craintif. Il est souvent lié à ce que l'on appelle le traumatisme d'attachement, sans se confondre avec lui, et peut naître d'autres expériences vécues dans la relation : il s'observe aussi dans des familles qui vivent un stress prolongé.
 
 Prendre rendez-vous
 
@@ -2570,9 +2683,27 @@ Face à un danger, un enfant cherche naturellement la proximité de la personne 
 
 Dans les deux cas, la figure qui devrait rassurer devient source d'inquiétude. L'enfant peut alors montrer des comportements contradictoires : s'approcher en détournant le regard, se figer, aller vers le parent puis s'en éloigner.
 
+Deux élans s'activent alors en même temps et se contredisent : l'attachement, qui pousse à se rapprocher du parent, et la défense, qui pousse à s'en éloigner. Le parent est à la fois la source de la peur et ce qui devrait l'apaiser.
+
+### Repères : ce qui se joue entre le parent et l'enfant
+
+Du côté du parent
+
+Des réponses contradictoires ou incohérentes face aux besoins et aux signaux de l'enfant ; parfois une attitude figée, intrusive ou effrayante, ou des rôles qui s'inversent.
+
+Du côté de l'enfant
+
+Pas de stratégie cohérente pour obtenir du réconfort : des mouvements d'approche et de fuite mêlés ; aux retrouvailles, des comportements désorientés, comme pleurer sans vouloir s'approcher, ou s'approcher en détournant le regard.
+
+Ce que l'enfant en retient
+
+Une image de la figure d'attachement incohérente, parfois dangereuse.
+
 ### Une histoire qui se transmet, sans faute
 
 La plupart de ces parents ne veulent pas faire peur. Ils ont souvent été eux-mêmes des enfants effrayés, et portent une histoire qui n'a pas trouvé d'apaisement. Ce qui se transmet n'est pas une intention, mais une peur qui circule d'une génération à l'autre. Comprendre ce mécanisme aide à sortir de la culpabilité, et c'est aussi ce qui permet d'interrompre la transmission.
+
+Chez l'adulte, l'entretien d'attachement adulte (Adult Attachment Interview) repère un état d'esprit « non résolu » face à une perte ou à un trauma. Chez un parent, cet état est associé à la désorganisation de l'attachement de son enfant.
 
 ## Ce que l'enfant met en place pour s'adapter
 
@@ -2583,6 +2714,8 @@ Mary Main et Jude Cassidy ont observé que, vers l'âge de six ans, certains de 
 - En contrôlant la relation : imposer, diriger, parfois avec dureté, pour ne plus être pris au dépourvu.
 
 Ces stratégies ont permis de traverser une situation impossible. À l'âge adulte, on les retrouve parfois dans un grand besoin de tout maîtriser, ou de prendre soin de tout le monde en s'oubliant soi-même.
+
+La psychologue Patricia Crittenden, qui a travaillé avec Mary Ainsworth, propose une autre lecture : son modèle dynamique-maturationnel ne retient pas de catégorie désorganisée. Il décrit des stratégies A, B et C, et leurs combinaisons, que l'enfant organise pour se protéger du danger, même lorsqu'elles sont complexes (voir les stratégies de protection sur la page Styles d'attachement).
 
 ## Comment il se manifeste à l'âge adulte
 
@@ -2630,9 +2763,15 @@ Les recherches montrent que le style craintif, dont il se rapproche à l'âge ad
 
 Ces schémas peuvent s'activer tour à tour, parfois très vite : la proximité réveille la méfiance, la distance réveille l'abandon. Ce sont des tendances, pas des étiquettes : chaque histoire est singulière. Les reconnaître, sans se juger, aide à comprendre que ces réactions ont un sens, et qu'elles peuvent s'apaiser pas à pas, dans des relations stables (voir l'outil approche et fuite).
 
-## Un lien étroit avec le trauma
+## Désorganisation, expérience vécue et traumatisme d'attachement
 
-L'attachement désorganisé est souvent associé au trauma complexe, lorsque les expériences difficiles ont eu lieu tôt, dans la relation même avec les figures d'attachement. Le psychiatre Giovanni Liotti a montré ses liens avec la dissociation. Il ne s'agit pas d'une faiblesse, mais d'une adaptation à une situation impossible.
+Le psychiatre Benedetto Farina et ses collègues parlent de traumatisme d'attachement lorsque la personne qui devrait protéger l'enfant faillit à ce rôle de façon grave et durable. Cela peut passer par des violences, mais aussi, et très souvent, par la négligence : un parent qui n'est plus en mesure de prendre soin. Ces auteurs rappellent que la négligence semble être la forme de maltraitance la plus souvent signalée.
+
+Les deux notions sont liées, sans être identiques. L'attachement désorganisé désigne d'abord un ensemble de comportements d'un enfant envers un parent, observés dans une situation de laboratoire, la Situation étrange de Mary Ainsworth : ce n'est pas un diagnostic. Le traumatisme d'attachement désigne l'expérience vécue dans la relation. La désorganisation est plus fréquente chez les enfants maltraités, mais elle ne signifie pas forcément qu'il y a eu maltraitance : elle peut aussi apparaître auprès d'un parent vulnérable et effrayé.
+
+La désorganisation naît de l'expérience vécue dans la relation, et le trauma n'en est pas la seule voie : elle s'observe aussi dans des familles qui vivent un stress prolongé. Une méta-analyse montre que les enfants exposés à des risques élevés, maltraitance comprise, présentent plus souvent un attachement désorganisé que ceux de familles à faible risque, et que l'accumulation de risques socioéconomiques semble avoir sur la désorganisation un impact comparable à celui de la maltraitance (Cyr et coll., 2010). Le comportement effrayant du parent peut jouer un rôle important, mais il ne semble pas être le seul facteur en cause (van IJzendoorn et coll., 1999).
+
+Lorsque cette expérience a été grave et prolongée, elle rend plus vulnérable au trauma complexe et à la dissociation. Le psychiatre Giovanni Liotti a montré ces liens. Il ne s'agit pas d'une faiblesse, mais d'une adaptation à une situation impossible.
 
 Lorsque ni la fuite ni le rapprochement ne sont possibles, le système nerveux n'a plus qu'une issue : se figer, ou se couper de ce qui se passe. Cette réponse d'immobilisation explique pourquoi, à l'âge adulte, certaines situations relationnelles peuvent provoquer un vide, un engourdissement ou une impression d'être « à côté » de soi (voir la dissociation).
 
@@ -2678,6 +2817,10 @@ Les termes se recoupent selon les auteurs. Dans le langage clinique, on parle pa
 
 -
 
+### Attachement désorganisé et traumatisme d'attachement, est-ce la même chose ?
+
+Pas tout à fait. L'attachement désorganisé décrit des comportements de l'enfant envers un parent ; le traumatisme d'attachement désigne une expérience vécue, lorsque la personne qui devait protéger a gravement et durablement failli à ce rôle. Le traumatisme d'attachement peut conduire à une désorganisation, mais celle-ci peut aussi naître d'autres expériences vécues dans la relation, comme un parent submergé par la peur ; elle s'observe aussi dans des familles qui vivent un stress prolongé, sans maltraitance.
+
 ### Peut-on s'en rétablir ?
 
 Ce style peut évoluer. Le travail est souvent plus long, mais des relations sécurisantes et un accompagnement adapté permettent de construire plus de stabilité.
@@ -2694,7 +2837,7 @@ Non. Il peut aussi apparaître lorsque le parent est lui-même submergé par la 
 
 Souvent, ils étaient eux-mêmes effrayés, et portaient une histoire qui ne s'était pas apaisée. Reconnaître l'impact de ce que l'on a vécu peut aller de pair avec la compréhension de leur propre histoire, sans que l'un efface l'autre.
 
-Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : novembre 2026.
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
 
 ## Sources
 
@@ -2721,6 +2864,18 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Bosmans, G., Braet, C., & Van Vlierberghe, L. (2010). Attachment and symptoms of psychopathology: Early maladaptive schemas as a cognitive link? Clinical Psychology & Psychotherapy, 17(5), 374-385. https://doi.org/10.1002/cpp.667
 
 - Karantzas, G. C., Younan, R., & Pilkington, P. D. (2023). The associations between early maladaptive schemas and adult attachment styles: A meta-analysis. Clinical Psychology: Science and Practice, 30(1), 1-20. https://doi.org/10.1037/cps0000108
+
+- Farina, B., Liotti, M., & Imperatori, C. (2019). The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Frontiers in Psychology, 10, 933. https://doi.org/10.3389/fpsyg.2019.00933
+
+- Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment: A Psychological Study of the Strange Situation. Hillsdale : Erlbaum.
+
+- Cyr, C., Euser, E. M., Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2010). Attachment security and disorganization in maltreating and high-risk families: A series of meta-analyses. Development and Psychopathology, 22(1), 87-108. https://doi.org/10.1017/S0954579409990289
+
+- van IJzendoorn, M. H., Schuengel, C., & Bakermans-Kranenburg, M. J. (1999). Disorganized attachment in early childhood: Meta-analysis of precursors, concomitants, and sequelae. Development and Psychopathology, 11(2), 225-249. https://doi.org/10.1017/S0954579499002035
+
+- Crittenden, P. M. (2016). Raising Parents: Attachment, Representation, and Treatment (2e éd.). Abingdon : Routledge.
+
+- Baim, C. (2025). Introduction to the dynamic-maturational model of attachment and adaptation: A function-based approach to understanding developmental psychopathology. Revista de Psicoterapia, 36(130), 63-72. https://doi.org/10.5944/rdp.v36i130.44131
 
 Consultation : 1 h, 70 €, en ligne.
 
