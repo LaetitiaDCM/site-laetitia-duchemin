@@ -7420,7 +7420,7 @@ On peut avoir confiance en ses compétences professionnelles et une estime de so
 
 ## D'où vient la confiance en soi
 
-Le psychologue Albert Bandura a identifié quatre sources principales de la confiance en soi : les expériences de réussite, l'observation d'autres personnes qui réussissent, les encouragements reçus d'une personne crédible, et la manière dont on interprète ses propres sensations corporelles.
+Le psychologue Albert Bandura a identifié quatre sources principales du sentiment d'efficacité personnelle, c'est-à-dire de la confiance en sa capacité d'agir : les expériences de réussite, l'observation d'autres personnes qui réussissent, les encouragements reçus d'une personne crédible, et la manière dont on interprète ses propres sensations corporelles.
 
 ## Un questionnaire : le sentiment d'efficacité personnelle
 
@@ -7475,6 +7475,19 @@ Un outil simple pour la nourrir au quotidien : notez chaque jour cinq choses pos
 Une page à remplir chaque jour, du lundi au dimanche.
 
 Télécharger l'affiche (PDF)
+
+## Faire le point avec la roue « Image de moi »
+
+La confiance ne se vit pas de la même façon partout : on peut se sentir à l'aise dans son travail et plus fragile dans ses relations, ou à l'aise avec ses émotions et tendu·e avec son corps. Cette roue propose un portrait d'ensemble, domaine par domaine.
+
+Outil interactif · 12 lignes · environ 5 minutes. Pour chaque ligne, on règle un curseur selon à quel point on se sent à l'aise et capable dans ce domaine aujourd'hui, de 0 (au centre de la roue) à 10 (au bord). Il n'y a ni bonne ni mauvaise forme. On peut laisser une ligne vide. Ce n'est pas un questionnaire validé, et il n'y a pas de score : c'est un support de réflexion. Les réponses restent sur l'appareil : rien n'est enregistré ni envoyé.
+
+Image du corps : Prendre soin de soi · Ma santé et ma forme · Ce que mon corps me permet de faire
+Image de soi : Mon amour de soi · Mes qualités · Mes émotions
+Relations aux autres : Ma vie affective / amoureuse · Ma famille, mes amis, mon entourage · M'affirmer et poser mes limites
+Mon quotidien : Mon travail ou mes études · Mon rythme et mes habitudes · Mes plaisirs et mes loisirs
+
+La roue à imprimer : la même roue sur une page à remplir au crayon, avec deux questions : où je me sens déjà en appui, et quel petit pas j'aimerais essayer. Affiche PDF : https://laetitia-duchemin-psychologue.fr/documents/affiche-image-de-moi.pdf
 
 ## Affirmer ses limites
 
