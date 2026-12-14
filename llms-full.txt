@@ -3834,13 +3834,11 @@ Une revue des recherches en neuro-imagerie sur la maltraitance et la négligence
 
 Nous nous arrêtons ici sur quatre régions souvent citées.
 
-## Le thalamus : la porte d’entrée des sensations
+## Le thalamus : la gare de tri des sensations
 
-Le thalamus reçoit les informations des sens (ce que l’on voit, entend, sent, ressent dans le corps) et les transmet aux autres régions du cerveau, dont l’amygdale.
+Le thalamus reçoit les informations des sens (ce que l’on voit, entend, sent, ressent dans le corps) et les transmet aux autres régions du cerveau, dont l’amygdale. C’est le fonctionnement habituel : les informations arrivent, puis sont relayées là où elles seront traitées.
 
-Une hypothèse : une situation stressante, menaçante ou dangereuse génère davantage de perceptions et de signaux qu’une situation habituelle. On peut se représenter le thalamus comme une toute petite porte devant laquelle trop d’informations se présentent en même temps. Cet excès de stimuli de menace le saturerait dès l’entrée, puis déborderait sur le reste du cerveau.
-
-Le rôle du thalamus dans le trouble de stress post-traumatique reste encore peu étudié (Yoshii, 2021).
+Pour s’en faire une image, on peut le comparer à une gare de tri : les informations arrivent par de nombreuses voies et sont aiguillées vers les régions qui vont les traiter. Une situation stressante, menaçante ou dangereuse fait affluer bien plus de perceptions et de signaux qu’une situation habituelle : c’est comme si trop de convois arrivaient en même temps dans la gare de tri, et que le trop-plein se répandait ensuite dans le reste du cerveau. Ce n’est qu’une image, qui aide à comprendre pourquoi l’on peut se sentir submergé.
 
 ## L’amygdale : évaluer ce qui compte
 
@@ -3910,7 +3908,6 @@ Non. Ce qui compte, ce n’est pas de retrouver chaque détail, mais que ce qui 
 
 - Teicher, M. H., & Samson, J. A. (2016). Annual Research Review: Enduring neurobiological effects of childhood abuse and neglect. Journal of Child Psychology and Psychiatry, 57(3), 241-266. https://doi.org/10.1111/jcpp.12507
 
-- Yoshii, T. (2021). The role of the thalamus in post-traumatic stress disorder. International Journal of Molecular Sciences, 22(4), 1730. https://doi.org/10.3390/ijms22041730
 
 Consultation : 1 h, 70 €, en ligne.
 
