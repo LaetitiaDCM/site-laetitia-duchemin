@@ -23,6 +23,10 @@
       ".bulle-whatsapp:hover{filter:brightness(1.1)}" +
       ".bulle-whatsapp:focus-visible{outline:3px solid #b8860b;outline-offset:2px}" +
       ".bulle-whatsapp[hidden]{display:none}" +
+      /* effacée au-dessus d'une vidéo ou de la roue ; réapparaît au focus clavier */
+      ".bulle-whatsapp{transition:opacity .2s}" +
+      ".bulle-whatsapp.bulle-efface:not(:focus-visible){opacity:0;pointer-events:none}" +
+      "@media (prefers-reduced-motion:reduce){.bulle-whatsapp{transition:none}}" +
       "@media print{.bulle-whatsapp{display:none!important}}";
     document.head.appendChild(s);
     /* placée juste avant « Une question ? » dans le DOM : au clavier, elle vient avant, comme à l'écran (à sa gauche) */
@@ -31,6 +35,8 @@
     placer();
     new MutationObserver(placer).observe(l, { attributes: true, attributeFilter: ["aria-expanded", "class", "style"] });
     window.addEventListener("resize", placer);
+    window.addEventListener("scroll", effacer, { passive: true });
+    window.addEventListener("load", effacer);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(placer);
   }
   function placer() {
@@ -44,6 +50,17 @@
     bulle.style.boxShadow = cs.boxShadow;
     bulle.style.bottom = cs.bottom;
     bulle.style.right = parseFloat(cs.right) + l.getBoundingClientRect().width + 12 + "px";
+    effacer();
+  }
+  /* La bulle ne doit pas couvrir les commandes d'une vidéo ni les curseurs de la roue « Image de moi » */
+  function effacer() {
+    if (!bulle) return;
+    var b = bulle.getBoundingClientRect();
+    var gene = [].some.call(document.querySelectorAll("video, .rw-rows"), function (z) {
+      var r = z.getBoundingClientRect();
+      return r.width > 0 && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top;
+    });
+    bulle.classList.toggle("bulle-efface", gene);
   }
   function demarrer() {
     creer();
