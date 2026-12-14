@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 9 décembre 2026.
+> Version complète de llms.txt : texte principal des 53 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 13 décembre 2026.
 
 ---
 
@@ -1146,7 +1146,7 @@ La LI-ICV s'articule avec les autres approches que j'utilise.
 
 ## Ce que l'on peut ressentir après une séance
 
-L'intégration se poursuit souvent dans les jours qui suivent : comme pour n'importe quelle nouvelle information, elle se fait en grande partie pendant le sommeil. Il est normal de se sentir fatigué après les premières séances d'ICV. On peut aussi se sentir plus sensible, faire des rêves, puis ressentir un apaisement, un sentiment de continuité, l'impression que le passé est « plus loin ».
+L'intégration se poursuit souvent dans les 48 heures qui suivent : comme pour n'importe quelle nouvelle information, elle se fait en grande partie pendant le sommeil. Il est normal de se sentir fatigué après les premières séances d'ICV. On peut aussi se sentir plus sensible, faire des rêves, puis ressentir un apaisement, un sentiment de continuité, l'impression que le passé est « plus loin ».
 
 Une thérapie peut aussi déclencher des moments de souffrance entre les séances : nous ouvrons parfois des sujets douloureux, qui demandent une séance de plus. Il arrive enfin que des souvenirs oubliés refassent surface ; nous les ajoutons alors au plan de thérapie, qui est co-construit avec vous. Nous reparlons de tout cela à la séance suivante. En cas de souffrance importante entre deux séances, il est possible de me contacter : il ne faut pas rester seul. En cas d'urgence, appelez le 15 ou le 3114.
 
@@ -1830,6 +1830,10 @@ Prendre rendez-vous · Quel est mon style d'attachement ?
 
 L'attachement est un besoin fondamental : dès la naissance, le bébé cherche la proximité d'une personne qui le protège et le réconforte, sa figure d'attachement. Lorsque cette personne répond de façon suffisamment fiable, elle devient une base de sécurité, à partir de laquelle l'enfant ose explorer le monde, et un refuge, vers lequel il revient quand il a peur. De ces expériences répétées, l'enfant tire des représentations de lui-même (« je mérite qu'on prenne soin de moi ») et des autres (« on peut compter sur eux »), que Bowlby appelait les modèles internes opérants. Ce sont eux qui continuent d'influencer nos relations à l'âge adulte.
 
+La psychologue Patricia Crittenden insiste sur la fonction première de ce lien : se protéger. L'attachement sert à obtenir protection et réconfort quand il y a un danger. Vu ainsi, chaque style est d'abord une stratégie de protection, adaptée à ce que l'enfant a vécu (voir les stratégies de protection).
+
+Le mot « attachement » reste celui de la théorie en usage. On peut aussi parler d'un système de protection relationnelle : le système d'attachement s'active face à un stress relationnel et met en œuvre des stratégies apprises lors d'expériences semblables.
+
 ## Les styles d'attachement
 
 On distingue généralement quatre styles, que l'on appelle aussi types d'attachement : sécure, anxieux, évitant et désorganisé.
@@ -1850,6 +1854,66 @@ Lorsque les besoins de réconfort ont souvent été repoussés, l'enfant apprend
 
 Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figure censée protéger est aussi source de peur. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. À l'âge adulte, cela peut se traduire par des relations vécues comme chaotiques, une alternance entre besoin de l'autre et fuite, et des difficultés à réguler ses émotions. Ce style est souvent associé au trauma complexe. Voir la page attachement désorganisé.
 
+### Repères : la figure d'attachement, l'enfant, ce qu'il en retient
+
+Sécure
+
+La figure d'attachement
+
+Attentive aux besoins et aux signaux ; répond de façon rapide, prévisible, chaleureuse et cohérente.
+
+L'enfant
+
+S'appuie sur elle pour explorer ; proteste à la séparation, s'apaise vite à son retour, puis reprend ses découvertes.
+
+Ce qu'il retient de l'autre
+
+Disponible.
+
+Anxieux
+
+La figure d'attachement
+
+Inconstante : tantôt inquiète, tantôt peu attentive ; proche de façon imprévisible.
+
+L'enfant
+
+Reste vigilant et explore peu ; proteste fort à la séparation et a du mal à s'apaiser au retour.
+
+Ce qu'il retient de l'autre
+
+Inconstante.
+
+Évitant
+
+La figure d'attachement
+
+Peu disponible pour les besoins de réconfort ; décourage l'expression des émotions difficiles ; évite le contact physique.
+
+L'enfant
+
+Apprend à ne plus montrer sa détresse ; semble autonome très tôt ; à la séparation, se tourne vers les jeux plutôt que vers le parent.
+
+Ce qu'il retient de l'autre
+
+Peu disponible, voire rejetante.
+
+Désorganisé
+
+La figure d'attachement
+
+Contradictoire ; effrayante ou elle-même effrayée.
+
+L'enfant
+
+Pas de stratégie cohérente : approche et fuite mêlées.
+
+Ce qu'il retient de l'autre
+
+Incohérente, parfois dangereuse.
+
+Ces repères décrivent des tendances observées chez le jeune enfant, pas des portraits de parents.
+
 ## Les styles d'attachement à l'âge adulte
 
 À la fin des années 1980, les chercheurs Cindy Hazan et Phillip Shaver ont montré que ces styles se retrouvent dans les relations amoureuses adultes. Kim Bartholomew et Leonard Horowitz les ont ensuite décrits selon deux axes : l'image que l'on a de soi (« je mérite d'être aimé ») et l'image que l'on a des autres (« on peut compter sur eux »). Ils distinguent quatre styles :
@@ -1864,13 +1928,50 @@ Décrit plus tard par Mary Main et Judith Solomon, il apparaît lorsque la figur
 
 Aujourd'hui, les chercheurs décrivent plutôt l'attachement adulte selon deux dimensions continues, l'anxiété d'abandon et l'évitement de la proximité : chacun se situe quelque part sur ces deux axes, plutôt que dans une case.
 
-Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette. Déplacez les deux curseurs pour le voir. Si vous avez fait le test « Quel est mon style d'attachement ? », vous pouvez y reporter vos deux scores sur 7.
-
-[Carte interactive : deux curseurs de 1 à 7, évitement de l'intimité et anxiété d'abandon, qui placent un point sur une carte en dégradé allant du style sécure aux styles anxieux, évitant et désorganisé, et indiquent le style le plus proche.]
+Les quatre styles ne sont donc pas des cases séparées : on glisse de l'un à l'autre, sans frontière nette.
 
 ## Un style préférentiel, mais pas une étiquette
 
 Les conceptions actuelles de la théorie de l'attachement insistent sur un point : nous avons souvent un style d'attachement préférentiel, mais aussi des styles différents selon les personnes que nous côtoyons et selon l'environnement : on peut se sentir en sécurité avec un ami et beaucoup plus insécure dans une relation amoureuse ou au travail. Ce ne sont pas des étiquettes figées, mais des tendances qui continuent d'influencer les relations à l'âge adulte, sans les déterminer.
+
+On peut se représenter ces styles comme des curseurs plutôt que des cases : chacun porte une part sécure, une part anxieuse, une part évitante, parfois une part désorganisée, plus ou moins présentes selon les relations et les moments de la vie.
+
+Ces curseurs ne sont pas réglés de la même façon selon la personne en face : avec un ami, la part sécure peut dominer ; avec un partenaire, la part anxieuse ou évitante. En clinique, on peut les rapprocher des parts décrites par le modèle IFS, qui s'activent plus ou moins fort selon le mode relationnel. C'est une lecture clinique, pas un résultat de recherche : plutôt qu'un style unique ou un continuum, un jeu de curseurs qui module nos stratégies de protection relationnelle selon la relation.
+
+[Illustration à l'aquarelle : une silhouette dont le corps est partagé en quatre parts. Part sécure, en vert, un arbre au soleil : confiance, sécurité et connexion. Part anxieuse, en orange, une lanterne : besoin de proximité, peur du rejet. Part évitante, en bleu, une montagne : recherche d'autonomie, mise à distance. Part désorganisée, en violet, un ciel d'orage : réponses contradictoires, confusion.]
+
+- Part sécure : confiance, sécurité et connexion
+
+- Part anxieuse : besoin de proximité, peur du rejet
+
+- Part évitante : recherche d'autonomie, mise à distance
+
+- Part désorganisée : réponses contradictoires, confusion
+
+Selon la relation, ces parts ne s'activent pas avec la même intensité :
+
+[Schéma, exemple fictif : les mêmes quatre parts (sécure, anxieuse, évitante, désorganisée) se règlent différemment selon la relation. Avec une amie proche : part sécure très présente, part anxieuse discrète, part évitante discrète, part désorganisée presque absente. Avec un·e partenaire : part sécure discrète, part anxieuse très présente, part évitante discrète, part désorganisée discrète. Au travail, avec un supérieur : part sécure discrète, part anxieuse discrète, part évitante très présente, part désorganisée presque absente.]
+
+
+
+
+Exemple fictif, pour illustrer : ce schéma n'est pas une mesure.
+
+Les questionnaires ne mesurent pas ces parts, mais certains, comme l'ECR-RS, permettent de regarder son attachement relation par relation : mère, père, partenaire, ami·e (Fraley et coll., 2011). Le test du style d'attachement en donne une indication pour chacune.
+
+Prendre rendez-vous
+
+## Une autre lecture : les stratégies de protection selon Patricia Crittenden
+
+Patricia Crittenden a travaillé avec Mary Ainsworth, puis a proposé le modèle dynamique-maturationnel de l'attachement. Pour elle, l'enfant apprend à utiliser deux sortes d'informations pour se protéger : ce qu'il ressent dans son corps et ses émotions, et ce qu'il comprend de l'enchaînement des causes et des effets (« si je fais ceci, il se passe cela »).
+
+- Stratégie B (sécure) : pensées et émotions ont la même valeur pour se protéger ; l'enfant apprend à les relier.
+
+- Stratégie A (proche de l'évitant) : l'enfant s'appuie sur ce qui est prévisible et met de côté ses émotions, surtout la détresse, qui ne lui apportait pas de réconfort.
+
+- Stratégie C (proche de l'anxieux) : l'enfant amplifie ses émotions (tristesse, peur, colère, besoin) pour garder l'attention d'un parent imprévisible, et accorde peu de valeur aux enchaînements de causes et d'effets.
+
+Dans ce modèle, il n'y a pas de catégorie désorganisée : on décrit des stratégies A, B et C, et leurs combinaisons. Ces stratégies se complexifient avec l'âge, au fil des grandes étapes : l'entrée à l'école, les amitiés, la puberté, la vie adulte. Ce ne sont pas des diagnostics : ce sont des façons de s'être protégé·e, qui ont eu leur raison d'être, et qui peuvent évoluer.
 
 ## Style insécure ou trouble de l'attachement : ce que c'est, ce que ce n'est pas
 
@@ -1958,6 +2059,8 @@ Un schéma ne disparaît pas d'un coup, mais il peut perdre de sa force. Le reco
 
 Le trauma complexe est souvent associé à un style d'attachement insécure, lorsqu'il trouve son origine dans la relation avec les figures qui prennent soin de l'enfant.
 
+On parle alors de traumatisme d'attachement : la personne qui devait protéger l'enfant a failli à ce rôle de façon grave et durable, par des violences ou, très souvent, par la négligence. Il est souvent lié à l'attachement désorganisé, sans se confondre avec lui (voir l'attachement désorganisé et le trauma complexe).
+
 ## Mon accompagnement
 
 Beaucoup de personnes consultent pour ce qu'elles appellent des problèmes relationnels : des relations amoureuses douloureuses qui se répètent, un sentiment de rejet, un attachement émotionnel qui fait souffrir, des difficultés familiales (voir les difficultés relationnelles). J'accompagne en séances individuelles les difficultés liées à l'attachement avec la LI-ICV. C'est un travail profond, qui peut prendre du temps, pour faire évoluer les croyances, les représentations et les perceptions d'une personne.
@@ -2027,6 +2130,16 @@ Dès l'enfance, à partir des milliers d'échanges avec les personnes qui prenne
 - Bosmans, G., Braet, C., & Van Vlierberghe, L. (2010). Attachment and symptoms of psychopathology: Early maladaptive schemas as a cognitive link? Clinical Psychology & Psychotherapy, 17(5), 374-385. https://doi.org/10.1002/cpp.667
 
 - Karantzas, G. C., Younan, R., & Pilkington, P. D. (2023). The associations between early maladaptive schemas and adult attachment styles: A meta-analysis. Clinical Psychology: Science and Practice, 30(1), 1-20. https://doi.org/10.1037/cps0000108
+
+- Main, M., & Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status: Is frightened and/or frightening parental behavior the linking mechanism? In M. T. Greenberg, D. Cicchetti, & E. M. Cummings (dir.), Attachment in the Preschool Years: Theory, Research, and Intervention (p. 161-182). Chicago : University of Chicago Press.
+
+- Fraley, R. C., Heffernan, M. E., Vicary, A. M., & Brumbaugh, C. C. (2011). The Experiences in Close Relationships-Relationship Structures questionnaire: A method for assessing attachment orientations across relationships. Psychological Assessment, 23(3), 615-625. https://doi.org/10.1037/a0022898
+
+- Crittenden, P. M. (2016). Raising Parents: Attachment, Representation, and Treatment (2e éd.). Abingdon : Routledge.
+
+- Baim, C. (2025). Introduction to the dynamic-maturational model of attachment and adaptation: A function-based approach to understanding developmental psychopathology. Revista de Psicoterapia, 36(130), 63-72. https://doi.org/10.5944/rdp.v36i130.44131
+
+- Farina, B., Liotti, M., & Imperatori, C. (2019). The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Frontiers in Psychology, 10, 933. https://doi.org/10.3389/fpsyg.2019.00933
 
 Consultation : 1 h, 70 €, en ligne.
 
@@ -2556,7 +2669,7 @@ Titre : Attachement désorganisé : comprendre et retrouver de la sécurité
 
 Quand la figure qui protège est aussi source de peur
 
-L'attachement désorganisé a été décrit par Mary Main et Judith Solomon. Il apparaît lorsque la figure censée protéger l'enfant est aussi source de peur, ou elle-même effrayée. Comme pour les autres styles, on parle de style principal. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. C'est l'un des styles d'attachement insécures ; à l'âge adulte, il se rapproche du style craintif.
+L'attachement désorganisé a été décrit par Mary Main et Judith Solomon. Il apparaît lorsque la figure censée protéger l'enfant est aussi source de peur, ou elle-même effrayée. Comme pour les autres styles, on parle de style principal. L'enfant se trouve face à un dilemme sans solution : se rapprocher de ce qui l'effraie. C'est l'un des styles d'attachement insécures ; à l'âge adulte, il se rapproche du style craintif. Il est souvent lié à ce que l'on appelle le traumatisme d'attachement, sans se confondre avec lui, et peut naître d'autres expériences vécues dans la relation : il s'observe aussi dans des familles qui vivent un stress prolongé.
 
 Prendre rendez-vous
 
@@ -2570,9 +2683,27 @@ Face à un danger, un enfant cherche naturellement la proximité de la personne 
 
 Dans les deux cas, la figure qui devrait rassurer devient source d'inquiétude. L'enfant peut alors montrer des comportements contradictoires : s'approcher en détournant le regard, se figer, aller vers le parent puis s'en éloigner.
 
+Deux élans s'activent alors en même temps et se contredisent : l'attachement, qui pousse à se rapprocher du parent, et la défense, qui pousse à s'en éloigner. Le parent est à la fois la source de la peur et ce qui devrait l'apaiser.
+
+### Repères : ce qui se joue entre le parent et l'enfant
+
+Du côté du parent
+
+Des réponses contradictoires ou incohérentes face aux besoins et aux signaux de l'enfant ; parfois une attitude figée, intrusive ou effrayante, ou des rôles qui s'inversent.
+
+Du côté de l'enfant
+
+Pas de stratégie cohérente pour obtenir du réconfort : des mouvements d'approche et de fuite mêlés ; aux retrouvailles, des comportements désorientés, comme pleurer sans vouloir s'approcher, ou s'approcher en détournant le regard.
+
+Ce que l'enfant en retient
+
+Une image de la figure d'attachement incohérente, parfois dangereuse.
+
 ### Une histoire qui se transmet, sans faute
 
 La plupart de ces parents ne veulent pas faire peur. Ils ont souvent été eux-mêmes des enfants effrayés, et portent une histoire qui n'a pas trouvé d'apaisement. Ce qui se transmet n'est pas une intention, mais une peur qui circule d'une génération à l'autre. Comprendre ce mécanisme aide à sortir de la culpabilité, et c'est aussi ce qui permet d'interrompre la transmission.
+
+Chez l'adulte, l'entretien d'attachement adulte (Adult Attachment Interview) repère un état d'esprit « non résolu » face à une perte ou à un trauma. Chez un parent, cet état est associé à la désorganisation de l'attachement de son enfant.
 
 ## Ce que l'enfant met en place pour s'adapter
 
@@ -2583,6 +2714,8 @@ Mary Main et Jude Cassidy ont observé que, vers l'âge de six ans, certains de 
 - En contrôlant la relation : imposer, diriger, parfois avec dureté, pour ne plus être pris au dépourvu.
 
 Ces stratégies ont permis de traverser une situation impossible. À l'âge adulte, on les retrouve parfois dans un grand besoin de tout maîtriser, ou de prendre soin de tout le monde en s'oubliant soi-même.
+
+La psychologue Patricia Crittenden, qui a travaillé avec Mary Ainsworth, propose une autre lecture : son modèle dynamique-maturationnel ne retient pas de catégorie désorganisée. Il décrit des stratégies A, B et C, et leurs combinaisons, que l'enfant organise pour se protéger du danger, même lorsqu'elles sont complexes (voir les stratégies de protection sur la page Styles d'attachement).
 
 ## Comment il se manifeste à l'âge adulte
 
@@ -2630,9 +2763,15 @@ Les recherches montrent que le style craintif, dont il se rapproche à l'âge ad
 
 Ces schémas peuvent s'activer tour à tour, parfois très vite : la proximité réveille la méfiance, la distance réveille l'abandon. Ce sont des tendances, pas des étiquettes : chaque histoire est singulière. Les reconnaître, sans se juger, aide à comprendre que ces réactions ont un sens, et qu'elles peuvent s'apaiser pas à pas, dans des relations stables (voir l'outil approche et fuite).
 
-## Un lien étroit avec le trauma
+## Désorganisation, expérience vécue et traumatisme d'attachement
 
-L'attachement désorganisé est souvent associé au trauma complexe, lorsque les expériences difficiles ont eu lieu tôt, dans la relation même avec les figures d'attachement. Le psychiatre Giovanni Liotti a montré ses liens avec la dissociation. Il ne s'agit pas d'une faiblesse, mais d'une adaptation à une situation impossible.
+Le psychiatre Benedetto Farina et ses collègues parlent de traumatisme d'attachement lorsque la personne qui devrait protéger l'enfant faillit à ce rôle de façon grave et durable. Cela peut passer par des violences, mais aussi, et très souvent, par la négligence : un parent qui n'est plus en mesure de prendre soin. Ces auteurs rappellent que la négligence semble être la forme de maltraitance la plus souvent signalée.
+
+Les deux notions sont liées, sans être identiques. L'attachement désorganisé désigne d'abord un ensemble de comportements d'un enfant envers un parent, observés dans une situation de laboratoire, la Situation étrange de Mary Ainsworth : ce n'est pas un diagnostic. Le traumatisme d'attachement désigne l'expérience vécue dans la relation. La désorganisation est plus fréquente chez les enfants maltraités, mais elle ne signifie pas forcément qu'il y a eu maltraitance : elle peut aussi apparaître auprès d'un parent vulnérable et effrayé.
+
+La désorganisation naît de l'expérience vécue dans la relation, et le trauma n'en est pas la seule voie : elle s'observe aussi dans des familles qui vivent un stress prolongé. Une méta-analyse montre que les enfants exposés à des risques élevés, maltraitance comprise, présentent plus souvent un attachement désorganisé que ceux de familles à faible risque, et que l'accumulation de risques socioéconomiques semble avoir sur la désorganisation un impact comparable à celui de la maltraitance (Cyr et coll., 2010). Le comportement effrayant du parent peut jouer un rôle important, mais il ne semble pas être le seul facteur en cause (van IJzendoorn et coll., 1999).
+
+Lorsque cette expérience a été grave et prolongée, elle rend plus vulnérable au trauma complexe et à la dissociation. Le psychiatre Giovanni Liotti a montré ces liens. Il ne s'agit pas d'une faiblesse, mais d'une adaptation à une situation impossible.
 
 Lorsque ni la fuite ni le rapprochement ne sont possibles, le système nerveux n'a plus qu'une issue : se figer, ou se couper de ce qui se passe. Cette réponse d'immobilisation explique pourquoi, à l'âge adulte, certaines situations relationnelles peuvent provoquer un vide, un engourdissement ou une impression d'être « à côté » de soi (voir la dissociation).
 
@@ -2678,6 +2817,10 @@ Les termes se recoupent selon les auteurs. Dans le langage clinique, on parle pa
 
 -
 
+### Attachement désorganisé et traumatisme d'attachement, est-ce la même chose ?
+
+Pas tout à fait. L'attachement désorganisé décrit des comportements de l'enfant envers un parent ; le traumatisme d'attachement désigne une expérience vécue, lorsque la personne qui devait protéger a gravement et durablement failli à ce rôle. Le traumatisme d'attachement peut conduire à une désorganisation, mais celle-ci peut aussi naître d'autres expériences vécues dans la relation, comme un parent submergé par la peur ; elle s'observe aussi dans des familles qui vivent un stress prolongé, sans maltraitance.
+
 ### Peut-on s'en rétablir ?
 
 Ce style peut évoluer. Le travail est souvent plus long, mais des relations sécurisantes et un accompagnement adapté permettent de construire plus de stabilité.
@@ -2694,7 +2837,7 @@ Non. Il peut aussi apparaître lorsque le parent est lui-même submergé par la 
 
 Souvent, ils étaient eux-mêmes effrayés, et portaient une histoire qui ne s'était pas apaisée. Reconnaître l'impact de ce que l'on a vécu peut aller de pair avec la compréhension de leur propre histoire, sans que l'un efface l'autre.
 
-Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : novembre 2026.
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
 
 ## Sources
 
@@ -2721,6 +2864,18 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Bosmans, G., Braet, C., & Van Vlierberghe, L. (2010). Attachment and symptoms of psychopathology: Early maladaptive schemas as a cognitive link? Clinical Psychology & Psychotherapy, 17(5), 374-385. https://doi.org/10.1002/cpp.667
 
 - Karantzas, G. C., Younan, R., & Pilkington, P. D. (2023). The associations between early maladaptive schemas and adult attachment styles: A meta-analysis. Clinical Psychology: Science and Practice, 30(1), 1-20. https://doi.org/10.1037/cps0000108
+
+- Farina, B., Liotti, M., & Imperatori, C. (2019). The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Frontiers in Psychology, 10, 933. https://doi.org/10.3389/fpsyg.2019.00933
+
+- Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment: A Psychological Study of the Strange Situation. Hillsdale : Erlbaum.
+
+- Cyr, C., Euser, E. M., Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2010). Attachment security and disorganization in maltreating and high-risk families: A series of meta-analyses. Development and Psychopathology, 22(1), 87-108. https://doi.org/10.1017/S0954579409990289
+
+- van IJzendoorn, M. H., Schuengel, C., & Bakermans-Kranenburg, M. J. (1999). Disorganized attachment in early childhood: Meta-analysis of precursors, concomitants, and sequelae. Development and Psychopathology, 11(2), 225-249. https://doi.org/10.1017/S0954579499002035
+
+- Crittenden, P. M. (2016). Raising Parents: Attachment, Representation, and Treatment (2e éd.). Abingdon : Routledge.
+
+- Baim, C. (2025). Introduction to the dynamic-maturational model of attachment and adaptation: A function-based approach to understanding developmental psychopathology. Revista de Psicoterapia, 36(130), 63-72. https://doi.org/10.5944/rdp.v36i130.44131
 
 Consultation : 1 h, 70 €, en ligne.
 
@@ -3655,6 +3810,107 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Squire, L. R. (2004). Memory systems of the brain: A brief history and current perspective. Neurobiology of Learning and Memory, 82(3), 171-177. https://doi.org/10.1016/j.nlm.2004.06.005
 
 - van der Kolk, B. A. (2014). The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma. New York : Viking. (trad. française : Le corps n'oublie rien, Albin Michel)
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/trauma-cerveau-memoire/
+Titre : Trauma, mémoire et cerveau — Laetitia Duchemin, psychologue
+
+# Trauma et cerveau
+
+Ce que la recherche observe sur la mémoire, les émotions et le stress
+
+« Pourquoi est-ce que je réagis ainsi, alors que c’est passé ? » Comprendre ce qui se joue dans le cerveau aide à regarder ces réactions autrement : elles peuvent se comprendre comme des tentatives d’adaptation.
+
+Prendre rendez-vous
+
+## Le cerveau en vidéo
+
+Cette page en images, environ 5 minutes, sans son : le texte s’affiche à l’écran. Vous pouvez mettre la vidéo en pause à tout moment.
+
+## Un cerveau qui s’adapte
+
+Une revue des recherches en neuro-imagerie sur la maltraitance et la négligence dans l’enfance les associe à des différences dans plusieurs régions du cerveau. Ses auteurs font l’hypothèse qu’une partie de ces différences relève d’une adaptation à l’environnement, ce qui n’exclut pas une atteinte (Teicher & Samson, 2016).
+
+Nous nous arrêtons ici sur quatre régions souvent citées.
+
+## Le thalamus : la gare de tri des sensations
+
+Le thalamus reçoit les informations des sens (ce que l’on voit, entend, sent, ressent dans le corps) et les transmet aux autres régions du cerveau, dont l’amygdale. C’est le fonctionnement habituel : les informations arrivent, puis sont relayées là où elles seront traitées.
+
+Pour s’en faire une image, on peut le comparer à une gare de tri : les informations arrivent par de nombreuses voies et sont aiguillées vers les régions qui vont les traiter. Une situation stressante, menaçante ou dangereuse peut faire affluer bien plus de perceptions et de signaux qu’une situation habituelle : c’est comme si trop de convois arrivaient en même temps dans la gare de tri, et que le trop-plein se répandait ensuite dans le reste du cerveau. Ce n’est qu’une image, qui aide à comprendre pourquoi l’on peut se sentir submergé.
+
+## L’amygdale : évaluer ce qui compte
+
+L’amygdale évalue l’importance émotionnelle de ce qui arrive, positif comme négatif. Des chercheurs proposent de la voir comme un système de détection de ce qui est pertinent pour nous, dont le rôle ne se limite pas à la peur (Sander, Grafman & Zalla, 2003).
+
+Après des maltraitances dans l’enfance, la recherche observe en particulier une réponse plus forte de l’amygdale face à des visages exprimant des émotions (Teicher & Samson, 2016).
+
+## Le cortex préfrontal : prendre du recul sous stress
+
+À l’avant du cerveau, le cortex préfrontal nous aide à réfléchir, à nous organiser et à moduler nos émotions. C’est une région particulièrement sensible au stress : même un stress aigu assez léger, lorsqu’on n’a pas de prise sur lui, peut rapidement diminuer ses capacités. Chez l’animal, un stress prolongé modifie aussi la structure de certains prolongements des neurones, les dendrites (Arnsten, 2009).
+
+Cela aide à comprendre pourquoi il peut être si difficile de « se raisonner » quand on est submergé : en clinique, on cherche d’abord à revenir dans sa fenêtre de tolérance.
+
+## L’hippocampe et la mémoire
+
+Les chercheurs distinguent la mémoire explicite, celle des souvenirs que l’on peut rappeler et raconter, qui s’appuie notamment sur l’hippocampe, et la mémoire implicite, qui garde des savoir-faire et des réactions sans souvenir conscient de leur origine (Squire, 2004).
+
+Dans le modèle de Brewin, le souvenir situé de l’événement, qui s’appuie sur l’hippocampe, est fragilisé lors d’un trauma : il manque de repère dans le temps (Brewin, 2014). Mon interprétation : faute de repère de date, le corps et l’amygdale gardent l’impression que l’information n’a pas été traitée et qu’elle est toujours d’actualité.
+
+Prendre rendez-vous
+
+## Pourquoi le passé revient au présent
+
+Selon une revue du psychologue Chris Brewin, dans le trouble de stress post-traumatique, la mémoire des perceptions (images, sons, sensations) est renforcée, tandis que le souvenir de l’événement, situé et racontable, est fragilisé (Brewin, 2014). Cette question reste discutée entre chercheurs.
+
+Au quotidien, cela peut prendre la forme d’images ou de sensations qui s’imposent, d’une odeur ou d’un ton de voix qui réveille une émotion, ou de passages qui manquent (voir la mémoire traumatique et les déclencheurs émotionnels).
+
+## Un outil : le cerveau dans la main
+
+Pour vous représenter ces liens, le « cerveau dans la main », proposé par le psychiatre Daniel Siegel, offre une image simple : le pouce replié figure les régions des émotions, comme l’amygdale ; les doigts repliés, le cortex ; et le bout des doigts, le cortex préfrontal (voir la page Les émotions et son affiche).
+
+- Si cela vous convient, refermez la main et observez ce qui monte, sans vous juger. Vous pouvez arrêter à tout moment.
+
+- Appuyez vos pieds au sol et nommez trois choses que vous voyez.
+
+- Expirez lentement par le nez, puis revenez à ce que vous faisiez quand vous vous sentez prêt·e.
+
+## Mon accompagnement
+
+En consultation, nous partons de ce que vous vivez aujourd’hui : vos émotions, votre corps, vos relations. La neuropsychologie me sert de grille de lecture, et je m’appuie sur la LI-ICV, la Pleine Conscience Sensible au Trauma, ainsi que sur mes initiations au TCTSY, à la théorie polyvagale et à l’IFS (comme axe de compréhension). Nous avançons à votre rythme.
+
+Prendre rendez-vous
+
+## Questions fréquentes
+
+- 
+### Le trauma abîme-t-il le cerveau pour toujours ?
+Les études citées ici décrivent des différences entre des groupes de personnes. Elles ne disent pas ce qui se passe pour vous, et la question de la réversibilité reste encore peu connue. Un accompagnement part de ce que vous vivez aujourd’hui.
+
+- 
+### Pourquoi ai-je des trous de mémoire ?
+Une partie de ce qui a été vécu peut devenir inaccessible à la mémoire. Les classifications internationales décrivent l’amnésie dissociative (voir la mémoire traumatique). Des trous de mémoire peuvent aussi avoir d’autres causes, notamment médicales : parlez-en à votre médecin.
+
+- 
+### Faut-il se souvenir de tout pour aller mieux ?
+Non. Ce qui compte, ce n’est pas de retrouver chaque détail, mais que ce qui a été vécu cesse de revenir comme au présent.
+
+## Sources
+
+- Arnsten, A. F. T. (2009). Stress signalling pathways that impair prefrontal cortex structure and function. Nature Reviews Neuroscience, 10(6), 410-422. https://doi.org/10.1038/nrn2648
+
+- Brewin, C. R. (2014). Episodic memory, perceptual memory, and their interaction: Foundations for a theory of posttraumatic stress disorder. Psychological Bulletin, 140(1), 69-97. https://doi.org/10.1037/a0033722
+
+- Sander, D., Grafman, J., & Zalla, T. (2003). The human amygdala: An evolved system for relevance detection. Reviews in the Neurosciences, 14(4), 303-316. https://doi.org/10.1515/revneuro.2003.14.4.303
+
+- Squire, L. R. (2004). Memory systems of the brain: A brief history and current perspective. Neurobiology of Learning and Memory, 82(3), 171-177. https://doi.org/10.1016/j.nlm.2004.06.005
+
+- Teicher, M. H., & Samson, J. A. (2016). Annual Research Review: Enduring neurobiological effects of childhood abuse and neglect. Journal of Child Psychology and Psychiatry, 57(3), 241-266. https://doi.org/10.1111/jcpp.12507
 
 Consultation : 1 h, 70 €, en ligne.
 
@@ -7265,7 +7521,7 @@ On peut avoir confiance en ses compétences professionnelles et une estime de so
 
 ## D'où vient la confiance en soi
 
-Le psychologue Albert Bandura a identifié quatre sources principales de la confiance en soi : les expériences de réussite, l'observation d'autres personnes qui réussissent, les encouragements reçus d'une personne crédible, et la manière dont on interprète ses propres sensations corporelles.
+Le psychologue Albert Bandura a identifié quatre sources principales du sentiment d'efficacité personnelle, c'est-à-dire de la confiance en sa capacité d'agir : les expériences de réussite, l'observation d'autres personnes qui réussissent, les encouragements reçus d'une personne crédible, et la manière dont on interprète ses propres sensations corporelles.
 
 ## Un questionnaire : le sentiment d'efficacité personnelle
 
@@ -7320,6 +7576,19 @@ Un outil simple pour la nourrir au quotidien : notez chaque jour cinq choses pos
 Une page à remplir chaque jour, du lundi au dimanche.
 
 Télécharger l'affiche (PDF)
+
+## Faire le point avec la roue « Image de moi »
+
+La confiance ne se vit pas de la même façon partout : on peut se sentir à l'aise dans son travail et plus fragile dans ses relations, ou à l'aise avec ses émotions et tendu·e avec son corps. Cette roue propose un portrait d'ensemble, domaine par domaine.
+
+Outil interactif · 12 lignes · environ 5 minutes. Pour chaque ligne, on règle un curseur selon à quel point on se sent à l'aise et capable dans ce domaine aujourd'hui, de 0 (au centre de la roue) à 10 (au bord). Il n'y a ni bonne ni mauvaise forme. On peut laisser une ligne vide. Ce n'est pas un questionnaire validé, et il n'y a pas de score : c'est un support de réflexion. Les réponses restent sur l'appareil : rien n'est enregistré ni envoyé.
+
+Image du corps : Prendre soin de moi · Ma santé et ma forme · Ce que mon corps me permet de faire
+Image de soi : Mon amour de soi · Mes qualités · Mes émotions
+Relations aux autres : Ma vie affective / amoureuse · Ma famille, mes amis, mon entourage · M'affirmer et poser mes limites
+Mon quotidien : Mon travail ou mes études · Mon rythme et mes habitudes · Mes plaisirs et mes loisirs
+
+La roue à imprimer : la même roue sur une page à remplir au crayon, avec deux questions : où je me sens déjà en appui, et quel petit pas j'aimerais essayer. Affiche PDF : https://laetitia-duchemin-psychologue.fr/documents/affiche-image-de-moi.pdf
 
 ## Affirmer ses limites
 
