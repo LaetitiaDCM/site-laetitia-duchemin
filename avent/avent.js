@@ -416,3 +416,113 @@ window.AVENT={
   open:openDay, onchange:null
 };
 })();
+
+/* ---------- Guirlande lumineuse (site uniquement, mêmes dates que l'Avent : du 30 novembre au 7 janvier) ----------
+   Rideau de petites lumières blanches et étoiles dorées accrochés sous l'en-tête (inspiré des illuminations de la mairie).
+   - Décoratif : aria-hidden, aucun clic, aucune mise en page déplacée (calque absolu sous l'en-tête).
+   - Un bouton permet de l'éteindre ; le choix reste sur l'appareil (localStorage, clé ld-guirlande).
+   - S'efface dès qu'on descend dans la page (pour ne pas gêner la lecture) et revient en haut de page.
+   - Scintillement coupé si l'appareil demande moins d'animations. Masquée à l'impression et quand le menu mobile est ouvert.
+   - Aperçu à une date donnée : ?avent=2026-12-05 (comme le calendrier). */
+(function(){
+'use strict';
+var KEY='ld-guirlande';
+var d=new Date(), q=null;
+try{ q=(location.search.match(/[?&]avent=(\d{4}-\d{2}-\d{2})/)||[])[1]||sessionStorage.getItem('ld-avent-date') }catch(e){}
+if(q){ var t=q.split('-'); d=new Date(+t[0],+t[1]-1,+t[2]) }
+var m=d.getMonth(), j=d.getDate();
+if(!(m===11 || (m===10&&j===30) || (m===0&&j<=7))) return;
+if(location.pathname.indexOf('/appli/')===0) return;
+
+var off=false; try{ off=localStorage.getItem(KEY)==='off' }catch(e){}
+var host, box, btn, svg, lastW=0, timer;
+
+var css=
+'.lgl{position:absolute;left:0;right:0;top:100%;height:62px;margin:0;padding:0;pointer-events:none;z-index:-1;'+
+ '--w0:#eaf1ff;--w1:#ffe1a0;--w2:#cfdcff;--w3:#ffd27a;--wire:rgba(236,208,150,.55);--star:#f6c768;--rim:none}'+
+'.lgl>svg{display:block;position:absolute;left:0;top:0;overflow:visible;transition:opacity .25s}'+
+'.lgl.far>svg{visibility:hidden}.lgl.far .lgl-t{opacity:0;pointer-events:none}.lgl.far .lgl-t:focus-visible{opacity:1;pointer-events:auto}'+
+'.lgl .gb{transition:opacity .4s}'+
+'.lgl .g0{animation:gl-a 3.1s ease-in-out infinite}.lgl .g1{animation:gl-a 3.7s ease-in-out -1.2s infinite}'+
+'.lgl .g2{animation:gl-a 2.7s ease-in-out -.5s infinite}.lgl .g3{animation:gl-a 4.3s ease-in-out -2.4s infinite}'+
+'.lgl .gs{animation:gl-s 5.2s ease-in-out infinite}'+
+'@keyframes gl-a{0%,100%{opacity:1}50%{opacity:.35}}@keyframes gl-s{0%,100%{opacity:1}50%{opacity:.7}}'+
+'.lgl.off>svg{display:none}'+
+'.lgl-t{position:absolute;top:0;right:4px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
+'.lgl-t span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(27,17,64,.78);border:1px solid rgba(236,208,150,.45);color:#f6c768}'+
+'.lgl-t svg{width:16px;height:16px;display:block}'+
+'.lgl.off .lgl-t span{opacity:.6;color:#ecd096}'+
+'.lgl-t:focus-visible{outline:2px solid #ecd096;outline-offset:-4px;border-radius:50%}'+
+'.lgl-t:hover span{border-color:#ecd096}'+
+':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45)}'+
+'@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45)}}'+
+'.site-header:has(.menu-btn[aria-expanded="true"]) .lgl{display:none}'+
+'@media (prefers-reduced-motion:reduce){.lgl .g0,.lgl .g1,.lgl .g2,.lgl .g3,.lgl .gs{animation:none}}'+
+'@media print{.lgl{display:none}}';
+
+function f(n){ return Math.round(n*10)/10 }
+
+function draw(W){
+  var small=W<600, span0=small?150:210, n=Math.max(2,Math.round(W/span0)), span=W/n;
+  var y0=3, sag=small?10:14, maxL=small?20:26, gap=small?16:18, R=small?7:10, sy=y0+(small?7:9);
+  var wire=[], bulbs=[[],[],[],[]], stars=[], strands=[], idx=0;
+  var d='M0 '+y0;
+  for(var i=0;i<n;i++){
+    var x0=i*span, x1=(i+1)*span;
+    d+=' Q'+f((x0+x1)/2)+' '+f(y0+2*sag)+' '+f(x1)+' '+y0;
+    var c=Math.max(4,Math.round(span/gap));
+    for(var k=0;k<c;k++){
+      var tt=(k+.5)/c, x=x0+span*tt, y=y0+4*sag*tt*(1-tt), g=idx%4;
+      bulbs[g].push('<circle cx="'+f(x)+'" cy="'+f(y)+'" r="4.4" fill="var(--w'+g+')" opacity=".28"/><circle cx="'+f(x)+'" cy="'+f(y)+'" r="1.7" fill="var(--w'+g+')" stroke="var(--rim)" stroke-width=".4"/>');
+      if(idx%2===0){
+        var L=8+((idx*37)%5)*((maxL-8)/4), cnt=Math.max(1,Math.floor(L/9));
+        strands.push('<line x1="'+f(x)+'" y1="'+f(y)+'" x2="'+f(x)+'" y2="'+f(y+L)+'" stroke="var(--wire)" stroke-width=".6"/>');
+        for(var s=1;s<=cnt;s++){
+          var g2=(idx+s)%4, yy=y+L*s/cnt;
+          bulbs[g2].push('<circle cx="'+f(x)+'" cy="'+f(yy)+'" r="3.8" fill="var(--w'+g2+')" opacity=".28"/><circle cx="'+f(x)+'" cy="'+f(yy)+'" r="1.5" fill="var(--w'+g2+')" stroke="var(--rim)" stroke-width=".4"/>');
+        }
+      }
+      idx++;
+    }
+  }
+  for(var p=0;p<=n;p++){
+    var sx=p*span, r=[];
+    for(var a=0;a<12;a++){
+      var ang=Math.PI*2*a/12, rr=(a%2?R*.68:R), ca=Math.cos(ang), sn=Math.sin(ang);
+      r.push('<line x1="'+f(sx+ca*2)+'" y1="'+f(sy+sn*2)+'" x2="'+f(sx+ca*rr)+'" y2="'+f(sy+sn*rr)+'"/><circle cx="'+f(sx+ca*(rr+1))+'" cy="'+f(sy+sn*(rr+1))+'" r="1.1" fill="var(--star)" stroke="none"/>');
+    }
+    stars.push('<g class="gs" style="animation-delay:-'+(p*1.3%5)+'s"><line x1="'+f(sx)+'" y1="0" x2="'+f(sx)+'" y2="'+(sy-2)+'" stroke="var(--wire)" stroke-width=".8"/>'+r.join('')+'<circle cx="'+f(sx)+'" cy="'+sy+'" r="2.2" fill="var(--star)" stroke="none"/></g>');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+f(W)+'" height="62" viewBox="0 0 '+f(W)+' 62" aria-hidden="true" focusable="false">'+
+    '<path d="'+d+'" fill="none" stroke="var(--wire)" stroke-width=".9"/>'+strands.join('')+
+    '<g stroke="var(--star)" stroke-width=".9" stroke-linecap="round" fill="none">'+stars.join('')+'</g>'+
+    '<g class="gb g0">'+bulbs[0].join('')+'</g><g class="gb g1">'+bulbs[1].join('')+'</g><g class="gb g2">'+bulbs[2].join('')+'</g><g class="gb g3">'+bulbs[3].join('')+'</g></svg>';
+}
+
+function render(){
+  var W=host.clientWidth; if(!W||W===lastW) return; lastW=W;
+  var old=box.querySelector(':scope > svg'); if(old) old.remove();
+  box.insertAdjacentHTML('afterbegin',draw(W));
+}
+function label(){
+  btn.setAttribute('aria-pressed',off?'false':'true');
+  btn.setAttribute('aria-label',off?'Allumer la guirlande lumineuse':'Éteindre la guirlande lumineuse');
+  btn.title=off?'Allumer la guirlande':'Éteindre la guirlande';
+  box.classList.toggle('off',off);
+}
+function init(){
+  host=document.querySelector('.site-header'); if(!host||document.querySelector('.lgl')) return;
+  var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
+  box=document.createElement('div'); box.className='lgl'; box.setAttribute('role','group'); box.setAttribute('aria-label','Guirlande lumineuse décorative');
+  btn=document.createElement('button'); btn.type='button'; btn.className='lgl-t';
+  btn.innerHTML='<span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span>';
+  btn.addEventListener('click',function(){ off=!off; try{ localStorage.setItem(KEY,off?'off':'on') }catch(e){} label(); });
+  box.appendChild(btn); host.appendChild(box); label(); render();
+  window.addEventListener('resize',function(){ clearTimeout(timer); timer=setTimeout(function(){ render(); fade() },150) });
+  var tick=false;
+  function fade(){ tick=false; var y=window.pageYOffset||0, o=Math.max(0,Math.min(1,1-(y-20)/90)); var sv=box.querySelector(':scope > svg'); if(sv) sv.style.opacity=o; box.classList.toggle('far',o===0); }
+  window.addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(fade) } },{passive:true});
+  fade();
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
