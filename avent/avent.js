@@ -440,7 +440,7 @@ var host, box, btn, svg, lastW=0, timer;
 
 var css=
 '.lgl{position:absolute;left:0;right:0;top:100%;height:80px;margin:0;padding:0;pointer-events:none;z-index:-1;'+
- '--w0:#f6f1e8;--w1:#ffd58c;--w2:#ece8f2;--w3:#ffc46a;--wire:rgba(236,208,150,.55);--star:#f6c768;--rim:none;--spark:#f3d9a4}'+
+ '--w0:#f6f1e8;--w1:#ffd58c;--w2:#ece8f2;--w3:#ffc46a;--wire:rgba(236,208,150,.55);--star:#f6c768;--rim:none;--spark:#f3d9a4;--ho:.4}'+
 '.lgl>svg{display:block;position:absolute;left:0;top:0;overflow:visible;transition:opacity .25s}'+
 '.lgl.far>svg{visibility:hidden}.lgl.far .lgl-t{opacity:0;pointer-events:none}.lgl.far .lgl-t:focus-visible{opacity:1;pointer-events:auto}'+
 '.lgl .gb{transition:opacity .4s}'+
@@ -460,8 +460,8 @@ var css=
 '.lgl.off .lgl-t span{opacity:.6;color:#ecd096}'+
 '.lgl-t:focus-visible{outline:2px solid #ecd096;outline-offset:-4px;border-radius:50%}'+
 '.lgl-t:hover span{border-color:#ecd096}'+
-':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}'+
-'@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}}'+
+':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8;--ho:.55}'+
+'@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8;--ho:.55}}'+
 '.site-header:has(.menu-btn[aria-expanded="true"]) .lgl{display:none}'+
 '@media (prefers-reduced-motion:reduce){.lgl .gb,.lgl .gs,.lgl .gk{animation:none}.lgl .gsp{display:none}.lgl .gsp path{animation:none}}'+
 '@media print{.lgl{display:none}}';
@@ -472,13 +472,16 @@ function draw(W){
   /* Deux fils en festons (avant et arrière-plan), un rideau de gouttes lumineuses, des étoiles dorées aux points d'accroche
      et des éclats en croix qui s'allument au hasard. Tirage pseudo-aléatoire fixe : la guirlande est la même à chaque visite. */
   var seed=7; function rnd(){ seed=(seed*16807)%2147483647; return (seed-1)/2147483646 }
+  /* second tirage, séparé : rythme de scintillement et réglage des éclats, sans changer la forme de la guirlande.
+     Les lumières restent regroupées par couleur, dans le même ordre ; chacune porte son rythme. */
+  var seed2=13; function rnd2(){ seed2=(seed2*16807)%2147483647; return (seed2-1)/2147483646 }
   var small=W<600, span0=small?130:190, n=Math.max(2,Math.round(W/span0)), span=W/n;
   var y0=3, sag=small?9:13, maxL=small?34:46, gap=small?8:9, R=small?8:11, sy=y0+(small?7:9);
-  var back=[], wire='', bulbs=[[],[],[],[],[],[],[],[]], stars=[], strands=[], sparks=[], idx=0;
-  function bulb(x,y,r){ var g=Math.floor(rnd()*4), t=Math.floor(rnd()*8);
-    bulbs[t].push('<circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r*3.2)+'" fill="url(#lgl-h'+g+')"/><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r)+'" fill="var(--w'+g+')" stroke="var(--rim)" stroke-width=".4"/>');
-    if(rnd()<.18){ var s=r*3.3, dl=(rnd()*8).toFixed(2), du=(3.5+rnd()*3).toFixed(2);
-      sparks.push('<path class="sp" style="animation-duration:'+du+'s;animation-delay:-'+dl+'s" d="M'+f(x)+' '+f(y-s)+'Q'+f(x+.5)+' '+f(y-.5)+' '+f(x+s)+' '+f(y)+'Q'+f(x+.5)+' '+f(y+.5)+' '+f(x)+' '+f(y+s)+'Q'+f(x-.5)+' '+f(y+.5)+' '+f(x-s)+' '+f(y)+'Q'+f(x-.5)+' '+f(y-.5)+' '+f(x)+' '+f(y-s)+'Z"/>'); }
+  var back=[], wire='', bulbs=[[],[],[],[]], stars=[], strands=[], sparks=[], idx=0;
+  function bulb(x,y,r){ var g=Math.floor(rnd()*4), t=Math.floor(rnd2()*8);
+    bulbs[g].push('<g class="gb t'+t+'"><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r*3.2)+'" fill="url(#lgl-h'+g+')"/><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r)+'" fill="var(--w'+g+')" stroke="var(--rim)" stroke-width=".4"/></g>');
+    if(rnd()<.2){ rnd(); rnd(); if(rnd2()<.9){ var s=r*3.3, dl=(rnd2()*8).toFixed(2), du=(3.5+rnd2()*3).toFixed(2);
+      sparks.push('<path class="sp" style="animation-duration:'+du+'s;animation-delay:-'+dl+'s" d="M'+f(x)+' '+f(y-s)+'Q'+f(x+.5)+' '+f(y-.5)+' '+f(x+s)+' '+f(y)+'Q'+f(x+.5)+' '+f(y+.5)+' '+f(x)+' '+f(y+s)+'Q'+f(x-.5)+' '+f(y+.5)+' '+f(x-s)+' '+f(y)+'Q'+f(x-.5)+' '+f(y-.5)+' '+f(x)+' '+f(y-s)+'Z"/>'); } }
   }
   var d='M0 '+y0, d2='M0 '+(y0+3);
   for(var i=0;i<n;i++){
@@ -510,13 +513,13 @@ function draw(W){
     stars.push('<g class="gs" style="animation-delay:-'+(p*1.3%5)+'s"><circle cx="'+f(sx)+'" cy="'+sy+'" r="'+f(R*1.9)+'" fill="url(#lgl-hs)" stroke="none"/><line x1="'+f(sx)+'" y1="0" x2="'+f(sx)+'" y2="'+(sy-2)+'" stroke="var(--wire)" stroke-width=".8"/>'+r.join('')+'<circle cx="'+f(sx)+'" cy="'+sy+'" r="2.4" fill="var(--star)" stroke="none"/></g>');
   }
   var defs='<defs>';
-  for(var g=0;g<4;g++) defs+='<radialGradient id="lgl-h'+g+'"><stop offset="0" style="stop-color:var(--w'+g+');stop-opacity:.4"/><stop offset="1" style="stop-color:var(--w'+g+');stop-opacity:0"/></radialGradient>';
+  for(var g=0;g<4;g++) defs+='<radialGradient id="lgl-h'+g+'"><stop offset="0" style="stop-color:var(--w'+g+');stop-opacity:var(--ho)"/><stop offset="1" style="stop-color:var(--w'+g+');stop-opacity:0"/></radialGradient>';
   defs+='<radialGradient id="lgl-hs"><stop offset="0" style="stop-color:var(--star);stop-opacity:.45"/><stop offset="1" style="stop-color:var(--star);stop-opacity:0"/></radialGradient></defs>';
   return '<svg xmlns="http://www.w3.org/2000/svg" width="'+f(W)+'" height="'+H+'" viewBox="0 0 '+f(W)+' '+H+'" aria-hidden="true" focusable="false">'+defs+
     '<path d="'+d2+'" fill="none" stroke="var(--wire)" stroke-width=".6" opacity=".6"/><g class="gk">'+back.join('')+'</g>'+
     '<path d="'+d+'" fill="none" stroke="var(--wire)" stroke-width=".9"/><g stroke="var(--wire)" stroke-width=".55">'+strands.join('')+'</g>'+
     '<g stroke="var(--star)" stroke-width=".9" stroke-linecap="round" fill="none">'+stars.join('')+'</g>'+
-    bulbs.map(function(b,i){ return '<g class="gb t'+i+'">'+b.join('')+'</g>' }).join('')+
+    bulbs.map(function(b){ return '<g>'+b.join('')+'</g>' }).join('')+
     '<g class="gsp">'+sparks.join('')+'</g></svg>';
 }
 
