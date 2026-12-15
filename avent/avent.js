@@ -452,7 +452,7 @@ var css=
 '@keyframes gl-a{0%,100%{opacity:1}50%{opacity:.3}}@keyframes gl-s{0%,100%{opacity:1;transform:none}50%{opacity:.75}}'+
 '@keyframes gl-f{0%,78%,100%{opacity:0;transform:scale(.2) rotate(0)}86%{opacity:1;transform:scale(1) rotate(22deg)}93%{opacity:.4;transform:scale(.55) rotate(40deg)}}'+
 '.lgl.off>svg{display:none}'+
-'.lgl-t{position:absolute;top:0;right:4px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
+'.lgl-t{position:absolute;top:-10px;right:4px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
 '.lgl-t span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(27,17,64,.78);border:1px solid rgba(236,208,150,.45);color:#f6c768}'+
 '.lgl-t svg{width:16px;height:16px;display:block}'+
 '.lgl.off .lgl-t span{opacity:.6;color:#ecd096}'+
@@ -461,7 +461,7 @@ var css=
 ':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}'+
 '@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}}'+
 '.site-header:has(.menu-btn[aria-expanded="true"]) .lgl{display:none}'+
-'@media (prefers-reduced-motion:reduce){.lgl .g0,.lgl .g1,.lgl .g2,.lgl .g3,.lgl .gs,.lgl .gk{animation:none}.lgl .gsp{display:none}}'+
+'@media (prefers-reduced-motion:reduce){.lgl .g0,.lgl .g1,.lgl .g2,.lgl .g3,.lgl .gs,.lgl .gk{animation:none}.lgl .gsp{display:none}.lgl .gsp path{animation:none}}'+
 '@media print{.lgl{display:none}}';
 
 function f(n){ return Math.round(n*10)/10 }
@@ -524,7 +524,6 @@ function render(){
   box.insertAdjacentHTML('afterbegin',draw(W));
 }
 function label(){
-  btn.setAttribute('aria-pressed',off?'false':'true');
   btn.setAttribute('aria-label',off?'Allumer la guirlande lumineuse':'Éteindre la guirlande lumineuse');
   btn.title=off?'Allumer la guirlande':'Éteindre la guirlande';
   box.classList.toggle('off',off);
@@ -532,7 +531,7 @@ function label(){
 function init(){
   host=document.querySelector('.site-header'); if(!host||document.querySelector('.lgl')) return;
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
-  box=document.createElement('div'); box.className='lgl'; box.setAttribute('role','group'); box.setAttribute('aria-label','Guirlande lumineuse décorative');
+  box=document.createElement('div'); box.className='lgl'; 
   btn=document.createElement('button'); btn.type='button'; btn.className='lgl-t';
   btn.innerHTML='<span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span>';
   btn.addEventListener('click',function(){ off=!off; try{ localStorage.setItem(KEY,off?'off':'on') }catch(e){} label(); });
