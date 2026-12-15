@@ -440,17 +440,19 @@ var host, box, btn, svg, lastW=0, timer;
 
 var css=
 '.lgl{position:absolute;left:0;right:0;top:100%;height:80px;margin:0;padding:0;pointer-events:none;z-index:-1;'+
- '--w0:#eaf1ff;--w1:#ffe1a0;--w2:#cfdcff;--w3:#ffd27a;--wire:rgba(236,208,150,.55);--star:#f6c768;--rim:none;--spark:#fffdf5}'+
+ '--w0:#f6f1e8;--w1:#ffd58c;--w2:#ece8f2;--w3:#ffc46a;--wire:rgba(236,208,150,.55);--star:#f6c768;--rim:none;--spark:#f3d9a4;--ho:.4}'+
 '.lgl>svg{display:block;position:absolute;left:0;top:0;overflow:visible;transition:opacity .25s}'+
 '.lgl.far>svg{visibility:hidden}.lgl.far .lgl-t{opacity:0;pointer-events:none}.lgl.far .lgl-t:focus-visible{opacity:1;pointer-events:auto}'+
 '.lgl .gb{transition:opacity .4s}'+
-'.lgl .g0{animation:gl-a 3.1s ease-in-out infinite}.lgl .g1{animation:gl-a 3.7s ease-in-out -1.2s infinite}'+
-'.lgl .g2{animation:gl-a 2.7s ease-in-out -.5s infinite}.lgl .g3{animation:gl-a 4.3s ease-in-out -2.4s infinite}'+
-'.lgl .gs{animation:gl-s 5.2s ease-in-out infinite}'+
+'.lgl .gb{animation:gl-t 3s ease-in-out infinite}'+
+'.lgl .t1{animation-duration:3.6s;animation-delay:-1.3s}.lgl .t2{animation-duration:2.6s;animation-delay:-2.1s}.lgl .t3{animation-duration:4.2s;animation-delay:-.7s}'+
+'.lgl .t4{animation-duration:3.3s;animation-delay:-2.4s}.lgl .t5{animation-duration:3.9s;animation-delay:-3.1s}.lgl .t6{animation-duration:2.8s;animation-delay:-1.6s}.lgl .t7{animation-duration:4.6s;animation-delay:-3.8s}'+
+'@keyframes gl-t{0%,58%,100%{opacity:1}70%{opacity:.15}80%{opacity:1}88%{opacity:.6}}'+
+'.lgl .gs{animation:gl-s 7s ease-in-out infinite}'+
 '.lgl .gsp path{fill:var(--spark);transform-box:fill-box;transform-origin:center;opacity:0;animation:gl-f 3s ease-in-out infinite}'+
-'.lgl .gk{animation:gl-a 5.5s ease-in-out -1s infinite}'+
-'@keyframes gl-a{0%,100%{opacity:1}50%{opacity:.3}}@keyframes gl-s{0%,100%{opacity:1;transform:none}50%{opacity:.75}}'+
-'@keyframes gl-f{0%,78%,100%{opacity:0;transform:scale(.2) rotate(0)}86%{opacity:1;transform:scale(1) rotate(22deg)}93%{opacity:.4;transform:scale(.55) rotate(40deg)}}'+
+'.lgl .gk{animation:gl-a 7s ease-in-out -1s infinite}'+
+'@keyframes gl-a{0%,100%{opacity:1}50%{opacity:.45}}@keyframes gl-s{0%,100%{opacity:1;transform:none}50%{opacity:.8}}'+
+'@keyframes gl-f{0%,78%,100%{opacity:0;transform:scale(.3) rotate(0)}88%{opacity:.8;transform:scale(.9) rotate(14deg)}95%{opacity:.2;transform:scale(.5) rotate(20deg)}}'+
 '.lgl.off>svg{display:none}'+
 '.lgl-t{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
 '.lgl-t span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(27,17,64,.78);border:1px solid rgba(236,208,150,.45);color:#f6c768}'+
@@ -458,10 +460,10 @@ var css=
 '.lgl.off .lgl-t span{opacity:.6;color:#ecd096}'+
 '.lgl-t:focus-visible{outline:2px solid #ecd096;outline-offset:-4px;border-radius:50%}'+
 '.lgl-t:hover span{border-color:#ecd096}'+
-':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}'+
-'@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8}}'+
+':root[data-theme="light"] .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8;--ho:.55}'+
+'@media not all and (prefers-color-scheme:dark){:root:not([data-theme="dark"]) .lgl{--w0:#e0a52f;--w1:#f2c35c;--w2:#8a63c9;--w3:#4f74e0;--wire:rgba(125,90,22,.6);--star:#d9a648;--rim:rgba(90,60,10,.45);--spark:#fff6d8;--ho:.55}}'+
 '.site-header:has(.menu-btn[aria-expanded="true"]) .lgl{display:none}'+
-'@media (prefers-reduced-motion:reduce){.lgl .g0,.lgl .g1,.lgl .g2,.lgl .g3,.lgl .gs,.lgl .gk{animation:none}.lgl .gsp{display:none}.lgl .gsp path{animation:none}}'+
+'@media (prefers-reduced-motion:reduce){.lgl .gb,.lgl .gs,.lgl .gk{animation:none}.lgl .gsp{display:none}.lgl .gsp path{animation:none}}'+
 '@media print{.lgl{display:none}}';
 
 function f(n){ return Math.round(n*10)/10 }
@@ -470,13 +472,16 @@ function draw(W){
   /* Deux fils en festons (avant et arrière-plan), un rideau de gouttes lumineuses, des étoiles dorées aux points d'accroche
      et des éclats en croix qui s'allument au hasard. Tirage pseudo-aléatoire fixe : la guirlande est la même à chaque visite. */
   var seed=7; function rnd(){ seed=(seed*16807)%2147483647; return (seed-1)/2147483646 }
+  /* second tirage, séparé : rythme de scintillement et réglage des éclats, sans changer la forme de la guirlande.
+     Les lumières restent regroupées par couleur, dans le même ordre ; chacune porte son rythme. */
+  var seed2=13; function rnd2(){ seed2=(seed2*16807)%2147483647; return (seed2-1)/2147483646 }
   var small=W<600, span0=small?130:190, n=Math.max(2,Math.round(W/span0)), span=W/n;
   var y0=3, sag=small?9:13, maxL=small?34:46, gap=small?8:9, R=small?8:11, sy=y0+(small?7:9);
   var back=[], wire='', bulbs=[[],[],[],[]], stars=[], strands=[], sparks=[], idx=0;
-  function bulb(x,y,r){ var g=Math.floor(rnd()*4);
-    bulbs[g].push('<circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r*3.2)+'" fill="url(#lgl-h'+g+')"/><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r)+'" fill="var(--w'+g+')" stroke="var(--rim)" stroke-width=".4"/>');
-    if(rnd()<.2){ var s=r*4.2, dl=(rnd()*6).toFixed(2), du=(2.2+rnd()*2.6).toFixed(2);
-      sparks.push('<path class="sp" style="animation-duration:'+du+'s;animation-delay:-'+dl+'s" d="M'+f(x)+' '+f(y-s)+'Q'+f(x+.5)+' '+f(y-.5)+' '+f(x+s)+' '+f(y)+'Q'+f(x+.5)+' '+f(y+.5)+' '+f(x)+' '+f(y+s)+'Q'+f(x-.5)+' '+f(y+.5)+' '+f(x-s)+' '+f(y)+'Q'+f(x-.5)+' '+f(y-.5)+' '+f(x)+' '+f(y-s)+'Z"/>'); }
+  function bulb(x,y,r){ var g=Math.floor(rnd()*4), t=Math.floor(rnd2()*8);
+    bulbs[g].push('<g class="gb t'+t+'"><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r*3.2)+'" fill="url(#lgl-h'+g+')"/><circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r)+'" fill="var(--w'+g+')" stroke="var(--rim)" stroke-width=".4"/></g>');
+    if(rnd()<.2){ rnd(); rnd(); if(rnd2()<.9){ var s=r*3.3, dl=(rnd2()*8).toFixed(2), du=(3.5+rnd2()*3).toFixed(2);
+      sparks.push('<path class="sp" style="animation-duration:'+du+'s;animation-delay:-'+dl+'s" d="M'+f(x)+' '+f(y-s)+'Q'+f(x+.5)+' '+f(y-.5)+' '+f(x+s)+' '+f(y)+'Q'+f(x+.5)+' '+f(y+.5)+' '+f(x)+' '+f(y+s)+'Q'+f(x-.5)+' '+f(y+.5)+' '+f(x-s)+' '+f(y)+'Q'+f(x-.5)+' '+f(y-.5)+' '+f(x)+' '+f(y-s)+'Z"/>'); } }
   }
   var d='M0 '+y0, d2='M0 '+(y0+3);
   for(var i=0;i<n;i++){
@@ -508,13 +513,13 @@ function draw(W){
     stars.push('<g class="gs" style="animation-delay:-'+(p*1.3%5)+'s"><circle cx="'+f(sx)+'" cy="'+sy+'" r="'+f(R*1.9)+'" fill="url(#lgl-hs)" stroke="none"/><line x1="'+f(sx)+'" y1="0" x2="'+f(sx)+'" y2="'+(sy-2)+'" stroke="var(--wire)" stroke-width=".8"/>'+r.join('')+'<circle cx="'+f(sx)+'" cy="'+sy+'" r="2.4" fill="var(--star)" stroke="none"/></g>');
   }
   var defs='<defs>';
-  for(var g=0;g<4;g++) defs+='<radialGradient id="lgl-h'+g+'"><stop offset="0" style="stop-color:var(--w'+g+');stop-opacity:.55"/><stop offset="1" style="stop-color:var(--w'+g+');stop-opacity:0"/></radialGradient>';
+  for(var g=0;g<4;g++) defs+='<radialGradient id="lgl-h'+g+'"><stop offset="0" style="stop-color:var(--w'+g+');stop-opacity:var(--ho)"/><stop offset="1" style="stop-color:var(--w'+g+');stop-opacity:0"/></radialGradient>';
   defs+='<radialGradient id="lgl-hs"><stop offset="0" style="stop-color:var(--star);stop-opacity:.45"/><stop offset="1" style="stop-color:var(--star);stop-opacity:0"/></radialGradient></defs>';
   return '<svg xmlns="http://www.w3.org/2000/svg" width="'+f(W)+'" height="'+H+'" viewBox="0 0 '+f(W)+' '+H+'" aria-hidden="true" focusable="false">'+defs+
     '<path d="'+d2+'" fill="none" stroke="var(--wire)" stroke-width=".6" opacity=".6"/><g class="gk">'+back.join('')+'</g>'+
     '<path d="'+d+'" fill="none" stroke="var(--wire)" stroke-width=".9"/><g stroke="var(--wire)" stroke-width=".55">'+strands.join('')+'</g>'+
     '<g stroke="var(--star)" stroke-width=".9" stroke-linecap="round" fill="none">'+stars.join('')+'</g>'+
-    '<g class="gb g0">'+bulbs[0].join('')+'</g><g class="gb g1">'+bulbs[1].join('')+'</g><g class="gb g2">'+bulbs[2].join('')+'</g><g class="gb g3">'+bulbs[3].join('')+'</g>'+
+    bulbs.map(function(b){ return '<g>'+b.join('')+'</g>' }).join('')+
     '<g class="gsp">'+sparks.join('')+'</g></svg>';
 }
 

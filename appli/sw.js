@@ -1,5 +1,5 @@
 /* Mes outils : service worker. Version à changer à chaque mise à jour de l'appli. */
-const VERSION = 'mes-outils-2026-12-15b';
+const VERSION = 'mes-outils-2026-12-15c';
 const SHELL = [
   '/appli/', '/appli/manifest.webmanifest', '/avent/avent.js', '/avent/bandeau.webp', '/avent/case-bois.webp', '/avent/case-boule.webp', '/avent/case-etoile.webp', '/avent/case-coeur.webp', '/avent/case-cadeau.webp', '/appli/icon-192.png', '/appli/icon-512.png',
   '/fonts/cormorant-garamond-latin-500-normal.woff2', '/fonts/cormorant-garamond-latin-400-italic.woff2',
