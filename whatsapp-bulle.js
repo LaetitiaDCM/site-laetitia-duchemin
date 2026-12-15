@@ -23,7 +23,7 @@
       ".bulle-whatsapp:hover{filter:brightness(1.1)}" +
       ".bulle-whatsapp:focus-visible{outline:3px solid #b8860b;outline-offset:2px}" +
       ".bulle-whatsapp[hidden]{display:none}" +
-      /* effacée au-dessus d'une vidéo ou de la roue ; réapparaît au focus clavier */
+      /* effacée au-dessus d'une vidéo, de la roue ou d'un bouton de rendez-vous ; réapparaît au focus clavier */
       ".bulle-whatsapp{transition:opacity .2s}" +
       ".bulle-whatsapp.bulle-efface:not(:focus-visible){opacity:0;pointer-events:none}" +
       "@media (prefers-reduced-motion:reduce){.bulle-whatsapp{transition:none}}" +
@@ -52,11 +52,12 @@
     bulle.style.right = parseFloat(cs.right) + l.getBoundingClientRect().width + 12 + "px";
     effacer();
   }
-  /* La bulle ne doit pas couvrir les commandes d'une vidéo ni les curseurs de la roue « Image de moi » */
+  /* La bulle ne doit couvrir ni les commandes d'une vidéo, ni les curseurs de la roue « Image de moi », ni un bouton
+     de rendez-vous : sur téléphone, il arrive à sa hauteur dès le premier écran de certaines pages */
   function effacer() {
     if (!bulle) return;
     var b = bulle.getBoundingClientRect();
-    var gene = [].some.call(document.querySelectorAll("video, .rw-rows"), function (z) {
+    var gene = [].some.call(document.querySelectorAll("video, .rw-rows, a[href^='https://rdv.deiz.fr/']"), function (z) {
       var r = z.getBoundingClientRect();
       return r.width > 0 && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top;
     });
