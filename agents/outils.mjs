@@ -63,14 +63,15 @@ const NUMEROS = [
   "Si vous êtes en détresse ou si des idées suicidaires vous traversent, le 3114 répond gratuitement, 24 h/24 et 7 j/7.",
   "En cas d'urgence, appelez le 15 ou le 112.",
   "Si vous vous sentez en danger, appelez le 17 (police) ou le 112.",
+  "Par SMS : le 114.",
   "Le 3919 (Violences Femmes Info) est gratuit, anonyme et accessible 24 h/24.",
   "Le 116 006, numéro d'aide aux victimes, est gratuit et ouvert à toutes et tous, 7 j/7, de 9 h à 20 h.",
   "Pour un enfant ou un adolescent, ou si vous êtes inquiet·e pour un mineur, le 119 (Allô Enfance en Danger) est gratuit et accessible 24 h/24.",
   "Depuis l'étranger, en Europe, composez le 112 ; ailleurs, le numéro d'urgence du pays où vous vous trouvez.",
   "Ni ce site ni les séances en visio ne sont un service d'urgence : en cas de crise ou de danger immédiat, n'attendez pas, appelez l'un de ces numéros.",
 ];
-const [, , POLICE, VIOLENCES, , , ETRANGER] = NUMEROS;
-const SECOURS = "En cas de détresse ou d'idées suicidaires, appelez le 3114 (24 h/24) ou le 15. " + POLICE;
+const [, , POLICE, SMS, VIOLENCES, , , ETRANGER] = NUMEROS;
+const SECOURS = "En cas de détresse ou d'idées suicidaires, appelez le 3114 (24 h/24) ou le 15. " + POLICE + " " + SMS;
 // Thèmes où une situation de violence peut se cacher derrière la demande.
 const THEMES_SENSIBLES = ["Relations et attachement", "Trauma et corps"];
 const AVIS_MEDICAL = "Lors d'une première crise, ou si les sensations sont inhabituelles, consultez un médecin pour écarter une autre cause, notamment cardiaque.";
@@ -98,7 +99,7 @@ async function infos(acces, entree) {
   // Une question à liens (« Nouvelle demande ») est propre à l'accueil guidé : elle n'a pas de page source.
   if (!q.liens) lignes.push(`${A.listeAttente.texte} ${A.listeAttente.href}`, `Source : ${absolue(q.page)}`);
   // Les numéros français ne répondent pas à qui appelle d'un autre pays.
-  lignes.push(sujet === "Depuis l'étranger" ? ETRANGER : A.urgence.rappel);
+  lignes.push(sujet === "Depuis l'étranger" ? ETRANGER : SECOURS);
   return { texte: lignes.join("\n") };
 }
 
@@ -111,7 +112,7 @@ async function pages(acces, entree) {
   for (const o of A.orientations) if (propre(o.theme) === theme) parPage.set(o.page, [...(parPage.get(o.page) || []), o.libelle]);
   if (!parPage.size) throw new Error("thème vide");
   const lignes = [...parPage].map(([page, libelles]) => `- ${libelles.join(" / ")} : ${page}`);
-  return { texte: [`Pages du site sur le thème « ${theme} » (adresses à la suite de ${SITE}) :`, ...lignes, A.urgence.rappel, ...(THEMES_SENSIBLES.includes(theme) ? [POLICE, VIOLENCES] : [])].join("\n") };
+  return { texte: [`Pages du site sur le thème « ${theme} » (adresses à la suite de ${SITE}) :`, ...lignes, SECOURS, ...(THEMES_SENSIBLES.includes(theme) ? [VIOLENCES] : [])].join("\n") };
 }
 
 // ---------- exercices_par_besoin
@@ -155,7 +156,7 @@ async function exercices(acces, entree) {
   // Autant de fiches détaillées que le budget le permet ; les suivantes sont au moins nommées.
   const ecrire = (n) => {
     const suite = trouvees.slice(n).map((f) => f.titre);
-    return [tete, ...trouvees.slice(0, n).map(detail), ...(suite.length ? [`Aussi : ${suite.join(" ; ")}.`] : []), tout, ...prudence, A.urgence.rappel].join("\n");
+    return [tete, ...trouvees.slice(0, n).map(detail), ...(suite.length ? [`Aussi : ${suite.join(" ; ")}.`] : []), tout, ...prudence, SECOURS].join("\n");
   };
   let n = trouvees.length;
   while (n > 0 && ecrire(n).length > SORTIE_MAX) n--;
