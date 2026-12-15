@@ -1619,7 +1619,7 @@ Face à un danger, votre cerveau déclenche une alarme très rapide. L'amygdale,
 
 Lors d'un événement traumatique, cette alarme est si forte que l'hippocampe, qui range habituellement les souvenirs dans le temps et dans l'espace, ne peut pas faire son travail. Le souvenir est alors enregistré en fragments (voir la mémoire traumatique) : des images, des sons, des odeurs, des sensations, sans le fil du récit ni le repère du « c'était avant ». C'est pourquoi il peut revenir comme s'il se produisait maintenant.
 
-Quand le trauma s'installe, l'alarme reste plus sensible et se déclenche plus facilement, tandis que les régions qui aident à prendre du recul et à réguler les émotions, notamment le cortex préfrontal, ont plus de mal à la calmer. Ces changements ne sont pas figés : le cerveau reste plastique. La thérapie permet de déconstruire des connexions neuronales liées au trauma, pour construire de nouveaux chemins vers le rétablissement. Pour aller plus loin, je vous invite à lire la page Trauma et cerveau.
+Quand le trauma s'installe, l'alarme reste plus sensible et se déclenche plus facilement, tandis que les régions qui aident à prendre du recul et à réguler les émotions, notamment le cortex préfrontal, ont plus de mal à la calmer. Ces changements ne sont pas figés : le cerveau reste plastique. La thérapie peut soutenir la construction de nouveaux chemins vers le rétablissement. Pour aller plus loin, je vous invite à lire la page Trauma et cerveau.
 
 Prendre rendez-vous
 
@@ -3892,7 +3892,7 @@ Prendre rendez-vous
 
 - 
 ### Le trauma abîme-t-il le cerveau pour toujours ?
-Les études citées ici décrivent des différences entre des groupes de personnes. Elles ne disent pas ce qui se passe pour vous, et la question de la réversibilité reste encore peu connue. Un accompagnement part de ce que vous vivez aujourd’hui.
+Les études citées ici décrivent des différences entre des groupes de personnes. Elles ne disent pas ce qui se passe pour vous. Le cerveau reste plastique : des études chez la souris ont montré que, lorsqu’un nouvel apprentissage se met en place, certaines connexions associées à une ancienne peur peuvent disparaître. Un accompagnement part de ce que vous vivez aujourd’hui.
 
 - 
 ### Pourquoi ai-je des trous de mémoire ?
@@ -3907,6 +3907,10 @@ Non. Ce qui compte, ce n’est pas de retrouver chaque détail, mais que ce qui 
 - Arnsten, A. F. T. (2009). Stress signalling pathways that impair prefrontal cortex structure and function. Nature Reviews Neuroscience, 10(6), 410-422. https://doi.org/10.1038/nrn2648
 
 - Brewin, C. R. (2014). Episodic memory, perceptual memory, and their interaction: Foundations for a theory of posttraumatic stress disorder. Psychological Bulletin, 140(1), 69-97. https://doi.org/10.1037/a0033722
+
+- Lai, C. S. W., Franke, T. F., & Gan, W.-B. (2012). Opposite effects of fear conditioning and extinction on dendritic spine remodelling. Nature, 483(7387), 87-91. https://doi.org/10.1038/nature10792
+
+- Lai, C. S. W., Adler, A., & Gan, W.-B. (2018). Fear extinction reverses dendritic spine formation induced by fear conditioning in the mouse auditory cortex. Proceedings of the National Academy of Sciences, 115(37), 9306-9311. https://doi.org/10.1073/pnas.1801504115
 
 - Sander, D., Grafman, J., & Zalla, T. (2003). The human amygdala: An evolved system for relevance detection. Reviews in the Neurosciences, 14(4), 303-316. https://doi.org/10.1515/revneuro.2003.14.4.303
 
