@@ -452,7 +452,7 @@ var css=
 '@keyframes gl-a{0%,100%{opacity:1}50%{opacity:.3}}@keyframes gl-s{0%,100%{opacity:1;transform:none}50%{opacity:.75}}'+
 '@keyframes gl-f{0%,78%,100%{opacity:0;transform:scale(.2) rotate(0)}86%{opacity:1;transform:scale(1) rotate(22deg)}93%{opacity:.4;transform:scale(.55) rotate(40deg)}}'+
 '.lgl.off>svg{display:none}'+
-'.lgl-t{position:absolute;top:-10px;right:4px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
+'.lgl-t{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;pointer-events:auto;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}'+
 '.lgl-t span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(27,17,64,.78);border:1px solid rgba(236,208,150,.45);color:#f6c768}'+
 '.lgl-t svg{width:16px;height:16px;display:block}'+
 '.lgl.off .lgl-t span{opacity:.6;color:#ecd096}'+
