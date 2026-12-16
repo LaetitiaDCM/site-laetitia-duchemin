@@ -747,6 +747,6 @@ figure figcaption a{padding-block:.7rem}
 <script src="/whatsapp-bulle.js?v=4" defer></script>
 <script src="/avent/avent.js" defer></script>
 <script src="/agents/charge.js" defer></script>
-<script>document.querySelectorAll(".coin").forEach(function(c){c.addEventListener("click",function(){c.classList.add("figee");c.classList.toggle("retournee")})})</script>
+<script>document.querySelectorAll(".coin").forEach(function(c){c.addEventListener("click",function(){if(c.classList.contains("figee")){c.classList.toggle("retournee");return}var m=getComputedStyle(c.firstElementChild).transform,dos=m!=="none"&&new DOMMatrix(m).m11<0;c.classList.toggle("retournee",!dos);c.classList.add("figee")})})</script>
 </body>
 </html>
