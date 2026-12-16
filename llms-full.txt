@@ -8398,7 +8398,7 @@ Prendre rendez-vous
 
 Le sommeil est un état physiologique de repos, caractérisé par la baisse de la vigilance, le ralentissement de l’organisme, et la diminution progressive du tonus musculaire. Tout comme l’alimentation, il fait partie des besoins physiologiques fondamentaux. Il a pour fonction la récupération à la fois physique, psychologique et intellectuelle.
 
-Le sommeil est constitué de plusieurs cycles successifs (entre 3 et 6) qui durent chacun de 60 à 120 minutes (Inserm, 2017). Chaque cycle comporte 3 phases principales :
+Le sommeil est constitué de plusieurs cycles successifs (entre 3 et 6) qui durent chacun de 60 à 120 minutes (Inserm, 2017a). Chaque cycle comporte 3 phases principales :
 
 - le sommeil lent léger : un état entre la veille et le sommeil, où l’on peut encore se réveiller facilement ;
 
@@ -8410,7 +8410,7 @@ Le sommeil est constitué de plusieurs cycles successifs (entre 3 et 6) qui dure
 
 Le sommeil lent profond est le temps de la récupération physique. Il joue aussi un rôle important dans la consolidation de la mémoire : ce qui a été appris dans la journée y est réactivé (Rasch & Born, 2013). Il est surtout présent en première moitié de nuit.
 
-Le sommeil paradoxal joue un rôle important dans l’acquisition de la mémoire des émotions (Inserm, 2017). Il pourrait aussi stabiliser les souvenirs remaniés pendant le sommeil profond (Rasch & Born, 2013). Il est surtout présent en fin de nuit : écourter ses nuits le réduit donc particulièrement.
+Le sommeil paradoxal joue un rôle important dans l’acquisition de la mémoire des émotions (Inserm, 2017a). Il pourrait aussi stabiliser les souvenirs remaniés pendant le sommeil profond (Rasch & Born, 2013). Il est surtout présent en fin de nuit : écourter ses nuits le réduit donc particulièrement.
 
 Schéma : une nuit compte 3 à 6 cycles de 60 à 120 minutes chacun. Le sommeil lent profond domine le début de nuit, le sommeil paradoxal la fin.
 
@@ -8418,17 +8418,17 @@ Schéma : une nuit compte 3 à 6 cycles de 60 à 120 minutes chacun. Le sommeil 
 
 Plus nous manquons de sommeil, plus nous devenons fatigués, irritables et stressés. Il est donc important de prendre soin de son sommeil pour prendre soin de soi. Un manque de sommeil peut entraîner une somnolence dans la journée, des troubles de l’attention, des difficultés d’apprentissage et de mémorisation, ou des difficultés à réguler l’humeur et le stress.
 
-Pour un adulte, le repère est d’au moins 7 heures par nuit (Watson et al., 2015), avec des besoins variables d’une personne à l’autre. Un bon indicateur d’un sommeil réparateur est le réveil spontané sans sentiment de fatigue, avec le sentiment d’être en forme et reposé.
+Pour un adulte de 18 à 60 ans, le repère est d’au moins 7 heures par nuit (Watson et al., 2015), avec des besoins variables d’une personne à l’autre. Un bon indicateur d’un sommeil réparateur est le réveil spontané sans sentiment de fatigue, avec le sentiment d’être en forme et reposé.
 
 ## Les insomnies
 
-L’insomnie est le trouble du sommeil le plus fréquent : environ 15 % à 20 % des adultes en France en souffrent (Inserm, 2017). Certaines insomnies sont temporaires, d’autres deviennent chroniques (au-delà de 3 mois, plusieurs fois par semaine).
+L’insomnie est le trouble du sommeil le plus fréquent : environ 15 % à 20 % des adultes en France en souffrent (Inserm, 2017a). Certaines insomnies sont temporaires, d’autres deviennent chroniques (au-delà de 3 mois, au moins 3 nuits par semaine).
 
 - L’insomnie d’endormissement : une difficulté à s’endormir, au-delà de 30 minutes après le coucher, souvent associée à des préoccupations anxieuses.
 
 - Les réveils répétés : en milieu de nuit, avec une difficulté à se rendormir.
 
-- Le réveil précoce : avec une impossibilité à se rendormir. Il est fortement associé à un trouble dépressif, dont il est parfois le premier signe.
+- Le réveil précoce : avec une impossibilité à se rendormir. Il peut accompagner une dépression.
 
 Elle peut être favorisée par le stress, l’anxiété, la dépression, les excitants, l’alcool, les écrans avant le coucher, des douleurs, des nuisances (bruit, lumière, température) ou des horaires irréguliers. La peur de ne pas dormir peut ensuite l’entretenir.
 
@@ -8436,15 +8436,15 @@ Prendre rendez-vous
 
 ## L’hypersomnie
 
-À l’inverse de l’insomnie, l’hypersomnie se manifeste par un besoin excessif de sommeil et une somnolence dans la journée, malgré un temps de sommeil suffisant. La somnolence excessive toucherait environ 5 % des adultes (Inserm, 2017) ; les formes d’origine centrale, elles, sont rares.
+À l’inverse de l’insomnie, l’hypersomnie se manifeste par un besoin excessif de sommeil et une somnolence dans la journée, malgré un temps de sommeil suffisant. La somnolence excessive toucherait environ 5 % des adultes (Inserm, 2017a) ; les formes d’origine centrale, elles, sont rares (Inserm, 2017b).
 
 Elle peut avoir de nombreuses causes : une dette de sommeil, un épuisement, l’arrêt d’un stimulant, certains médicaments, l’alcool ou des drogues, une maladie (par exemple l’hypothyroïdie ou une maladie neurologique).
 
-Parmi les troubles associés à une somnolence excessive, les plus fréquents sont les troubles de santé mentale, en particulier la dépression. Le lien est complexe et peut jouer dans les deux sens (Dauvilliers et al., 2013). En clinique, une hypersomnie peut ainsi parfois masquer une dépression : elle mérite d’en parler à un médecin.
+Parmi les troubles associés à une somnolence excessive, les plus fréquents sont les troubles de santé mentale, en particulier la dépression. Le lien est complexe et peut jouer dans les deux sens (Dauvilliers et al., 2013). En pratique clinique, une hypersomnie peut parfois masquer une dépression : elle mérite d’en parler à un médecin.
 
 ## Les autres troubles à faire évaluer par un médecin
 
-- L’apnée du sommeil : des arrêts répétés de la respiration pendant le sommeil, souvent avec des ronflements, qui entraînent une fatigue dans la journée. Elle est plus fréquente avec l’âge et le surpoids, et augmente le risque cardiovasculaire (Inserm, 2017).
+- L’apnée du sommeil : des arrêts répétés de la respiration pendant le sommeil, souvent avec des ronflements, qui entraînent une fatigue dans la journée. Elle est plus fréquente avec l’âge et le surpoids, et augmente le risque cardiovasculaire (Inserm, 2017a).
 
 - Le syndrome des jambes sans repos : un besoin irrépressible de bouger les jambes, surtout le soir et la nuit, qui gêne l’endormissement. Une carence en fer peut être en cause.
 
@@ -8458,7 +8458,7 @@ Parmi les troubles associés à une somnolence excessive, les plus fréquents so
 
 Les cauchemars amènent à un état d’éveil avec une détresse émotionnelle ou un état anxieux. Ils sont souvent causés par un état de stress ou d’anxiété. Ils sont très fréquents en cas de trouble de stress post-traumatique : jusqu’à 80 % des personnes concernées (Morgenthaler et al., 2018).
 
-Un accompagnement psychothérapeutique est recommandé. La méthode par exposition au rêve effrayant par écrit peut être efficace : écrire le cauchemar tel qu’il s’est produit, puis le réécrire en changeant positivement son déroulé et son dénouement. Ensuite, visualiser cette nouvelle version sur plusieurs jours (10 à 20 minutes par jour). C’est la répétition d’imagerie mentale, recommandée par l’Académie américaine de médecine du sommeil (Morgenthaler et al., 2018). Après un événement traumatique, faites-le avec un·e professionnel·le.
+Un accompagnement psychothérapeutique est recommandé. Après un événement traumatique, faites cet exercice avec un·e professionnel·le. La méthode par exposition au rêve effrayant par écrit peut être efficace : écrire le cauchemar tel qu’il s’est produit, puis le réécrire en changeant positivement son déroulé et son dénouement. Ensuite, visualiser cette nouvelle version sur plusieurs jours (10 à 20 minutes par jour). La dernière étape correspond à la répétition d’imagerie mentale, recommandée par l’Académie américaine de médecine du sommeil (Morgenthaler et al., 2018).
 
 ## L’agenda du sommeil
 
@@ -8500,18 +8500,18 @@ Ces conseils aident, mais ne suffisent pas à eux seuls à traiter une insomnie 
 
 ## Quand consulter un médecin
 
-Consulter un médecin aide à déterminer la ou les causes d’un trouble du sommeil. C’est important en cas de somnolence dans la journée ou de besoin de dormir beaucoup plus qu’à l’habitude, de ronflements bruyants avec pauses respiratoires, d’endormissements soudains, d’un besoin irrépressible de bouger les jambes, de comportements inhabituels pendant la nuit, ou d’une insomnie qui dure. Avec une somnolence, prudence au volant : parlez-en sans attendre.
+Consulter un médecin aide à déterminer la ou les causes d’un trouble du sommeil. C’est important en cas de somnolence dans la journée ou de besoin de dormir beaucoup plus qu’à l’habitude, de ronflements bruyants avec pauses respiratoires, d’endormissements soudains, d’un besoin irrépressible de bouger les jambes, de comportements inhabituels pendant la nuit, de cauchemars répétés, ou d’une insomnie qui dure. Avec une somnolence, prudence au volant : parlez-en sans attendre.
 
 ## Mon accompagnement
 
-La thérapie cognitive et comportementale de l’insomnie (TCC-I) est le traitement recommandé en première intention (Riemann et al., 2023). Je m’appuie sur les outils des TCC : je vous aide à mieux réguler vos émotions, votre stress, votre hygiène de vie et votre sommeil.
+La thérapie cognitive et comportementale de l’insomnie (TCC-I) est le traitement recommandé en première intention de l’insomnie chronique (Riemann et al., 2023). Je m’appuie sur les outils des TCC : je vous aide à mieux réguler vos émotions, votre stress, votre hygiène de vie et votre sommeil.
 
 Prendre rendez-vous
 
 ## Questions fréquentes
 
 - ### Faut-il absolument dormir 8 heures ?
-Le repère pour un adulte est d’au moins 7 heures. Il convient d’évaluer son propre rythme, grâce à l’agenda du sommeil, et le temps nécessaire pour se sentir reposé.
+Le repère pour un adulte de 18 à 60 ans est d’au moins 7 heures. Il convient d’évaluer son propre rythme, grâce à l’agenda du sommeil, et le temps nécessaire pour se sentir reposé.
 
 - ### Comment évaluer mon rythme de sommeil ?
 Remplissez l’agenda du sommeil pendant 15 jours à un mois : horaires de coucher et de lever, réveils, siestes, somnolence et forme dans la journée. Il aide à repérer ce qui favorise votre sommeil et ce qui le perturbe, et peut être apporté en consultation : fiche « Mon agenda du sommeil », à imprimer.
@@ -8527,11 +8527,12 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 
 - Dauvilliers, Y., Lopez, R., Ohayon, M., & Bayard, S. (2013). Hypersomnia and depressive symptoms: Methodological and clinical aspects. BMC Medicine, 11, 78. https://doi.org/10.1186/1741-7015-11-78
 
-- Inserm. (2017, 7 août ; mise à jour le 8 novembre 2024). Sommeil. https://www.inserm.fr/dossier/sommeil
+- Inserm. (2017a, 7 août ; mise à jour le 8 novembre 2024). Sommeil. https://www.inserm.fr/dossier/sommeil
+- Inserm. (2017b, 1er décembre ; mise à jour le 4 octobre 2024). Hypersomnies et narcolepsie. https://www.inserm.fr/dossier/hypersomnies-et-narcolepsie/
 
 - Morgenthaler, T. I., Auerbach, S., Casey, K. R., Kristo, D., Maganti, R., Ramar, K., Zak, R., & Kartje, R. (2018). Position paper for the treatment of nightmare disorder in adults: An American Academy of Sleep Medicine position paper. Journal of Clinical Sleep Medicine, 14(6), 1041–1055. https://doi.org/10.5664/jcsm.7178
 
-- Morin, C. M. (2021). Vaincre les ennemis du sommeil (nouvelle éd.). Éditions de l’Homme.
+- Morin, C. M. (2009). Vaincre les ennemis du sommeil. Éditions de l’Homme.
 
 - Poirot, I., & Schröder, C. M. (Dirs.). (2016). Sommeil, rythmes et psychiatrie. Dunod.
 
