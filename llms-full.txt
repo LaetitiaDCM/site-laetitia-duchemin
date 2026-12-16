@@ -899,7 +899,7 @@ Le mouvement aide à réguler les émotions : il permet de décharger une activa
 
 ### Les bienfaits de l'activité physique sur la santé mentale
 
-Plus largement, l'activité physique régulière est l'un des leviers les mieux étudiés pour la santé mentale. Une large synthèse de près de cent méta-analyses (Singh et al., 2023) montre qu'elle réduit nettement les symptômes de dépression, d'anxiété et de détresse psychologique, avec des effets comparables, voire supérieurs, à ceux des traitements habituels. Elle améliore aussi le sommeil, l'estime de soi et les capacités d'attention et de mémoire, notamment en stimulant la plasticité du cerveau. Pas besoin de performance : la marche, la danse, le vélo ou le jardinage comptent. L'Organisation mondiale de la santé recommande au moins 150 minutes d'activité modérée par semaine, et chaque minute compte.
+Plus largement, l'activité physique régulière est l'un des leviers les mieux étudiés pour la santé mentale. Une synthèse de 97 revues (Singh et al., 2023) observe qu'elle réduit les symptômes de dépression, d'anxiété et de détresse psychologique par rapport aux soins habituels, avec des effets plus marqués pour les activités soutenues ; la plupart des revues rassemblées sont toutefois de qualité méthodologique très faible. L'Organisation mondiale de la Santé l'associe aussi à un meilleur sommeil et à une meilleure santé cognitive. Pas besoin de performance : la marche, la danse, le vélo ou le jardinage comptent. L'Organisation mondiale de la santé recommande au moins 150 minutes d'activité modérée par semaine, et chaque minute compte.
 
 En LI-ICV, le mouvement fait partie de la séance : marcher, se lever, passer une balle d'une main à l'autre, pour aider le système nerveux à intégrer ce qui est travaillé, tout en restant ancré dans le présent.
 
@@ -2187,6 +2187,8 @@ Chacune de ces phrases renvoie à une page qui l'explique :
 - « Je ne sais plus à quoi ressemble une relation qui fait du bien. » → Une relation saine
 
 - « Je n'arrive pas à quitter une relation qui me fait du mal. » → L'emprise
+
+- « J’ai découvert une infidélité ou un mensonge, et j’ai du mal à faire confiance. » → Trahison et infidélité
 
 ## Des schémas relationnels qui se rejouent
 
@@ -7925,6 +7927,8 @@ Dans le trauma relationnel, on peut la rapprocher d’une stratégie de soumissi
 
 - Commencer par des situations sans grand enjeu, puis s’appuyer sur la méthode DESC.
 
+Apprendre à dire non et à poser ses limites : une personne qui tient à vous ne vous aimera pas moins parce que vous dites non.
+
 Si dire non vous met en danger, vous adapter vous protège : ne vous forcez pas, et faites-vous accompagner (voir l’emprise). En cas d’urgence, appelez le 17 ou le 112. Le 3919 (Violences Femmes Info) est gratuit, anonyme et accessible 24 h/24.
 
 Prendre rendez-vous
@@ -8598,6 +8602,805 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Service universitaire de Santé Étudiante. (2024). Le guide du sommeil : pour bien réussir sa vie étudiante. Université de Picardie Jules Verne.
 
 - Watson, N. F., Badr, M. S., Belenky, G., Bliwise, D. L., Buxton, O. M., Buysse, D., Dinges, D. F., Gangwisch, J., Grandner, M. A., Kushida, C., Malhotra, R. K., Martin, J. L., Patel, S. R., Quan, S. F., & Tasali, E. (2015). Joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society on the recommended amount of sleep for a healthy adult: Methodology and discussion. Journal of Clinical Sleep Medicine, 11(8), 931–952. https://doi.org/10.5664/jcsm.4950
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/trahison-infidelite/
+Titre : Trahison et infidélité : traverser le choc — L. Duchemin
+
+# Trahison et infidélité
+
+Traverser le choc et retrouver des appuis
+
+Découvrir une tromperie ou un mensonge venant d’une personne de confiance peut tout faire vaciller : ce que l’on croyait savoir, la confiance, parfois l’image de soi. L’intensité de ce que l’on ressent surprend souvent. Ces réactions se comprennent.
+
+## Qu’est-ce qu’une trahison ?
+
+Le psychologue Stanley Rachman la décrit comme le sentiment d’être blessé par les actes, ou les omissions, intentionnels d’une personne en qui l’on avait confiance : un secret dévoilé, un manque de loyauté, un mensonge, une infidélité (Rachman, 2010). Elle peut venir d’un·e partenaire, mais aussi d’un ami, d’un membre de la famille ou d’un collègue.
+
+## Ce que l’on peut ressentir
+
+- Le choc, la sidération, la colère, la tristesse, la honte ou la jalousie.
+
+- Des pensées qui tournent en boucle, des images ou des questions qui s’imposent.
+
+- Une vigilance de tous les instants, l’envie de vérifier.
+
+- Un sommeil, un appétit ou une concentration perturbés.
+
+- Le sentiment de ne pas avoir compté, ou de ne plus valoir assez.
+
+Une revue des recherches associe l’infidélité à de la détresse : dépression, anxiété, ruminations, baisse de l’estime de soi (Rokach & Chan, 2023).
+
+## Est-ce un traumatisme ?
+
+Beaucoup de personnes le disent : « je suis traumatisé·e ». Au sens des classifications, le trouble de stress post-traumatique suppose une exposition à la mort, à des blessures graves ou à des violences sexuelles ; une infidélité n’entre pas dans ce cadre. Des symptômes proches peuvent pourtant apparaître. Dans une étude auprès de 73 jeunes adultes trompés au cours d’une relation non mariée, 45 % rapportaient des symptômes évoquant un possible stress post-traumatique lié à l’infidélité (Roos et al., 2019). Il s’agit d’une enquête par questionnaires, à un seul moment, et non de diagnostics posés en entretien.
+
+Dans une autre étude, menée auprès de 13 personnes ayant suivi un traitement après une trahison amoureuse, plusieurs disaient avoir eu du mal à comprendre l’intensité de leur réaction ; trouver des explications leur a apporté de la clarté et du soulagement (Lonergan et al., 2021).
+
+## Les images qui reviennent
+
+Il arrive d’imaginer des scènes que l’on n’a jamais vues. Le cerveau comble les trous : ces images ne sont pas des souvenirs. Chercher à les chasser à tout prix tend à les faire revenir.
+
+## Des repères pour les premiers temps
+
+- Nommer ce qui se passe : « c’est une scène que mon cerveau fabrique ».
+
+- Revenir au présent : sentir ses appuis, marcher, décrire un objet autour de vous.
+
+- Réserver aux pensées un temps limité en début de soirée, par écrit, puis passer à une autre activité.
+
+- Laisser de côté la vérification (téléphone, réseaux), qui relance les questions.
+
+- Prendre soin du sommeil (voir Sommeil et cauchemars), et vous entourer d’une personne de confiance.
+
+- Écrire une lettre de colère que vous n’envoyez pas, puis une autre sur vos besoins.
+
+## Et la personne qui a trahi : qu’est-ce qui a pu se jouer ?
+
+Après la découverte, une question revient souvent : « pourquoi ? ». Il n’y a pas une seule réponse. Dans une étude auprès de 495 personnes, en majorité jeunes, qui avaient été infidèles, huit motifs ressortent : la colère envers le ou la partenaire, le désir sexuel, le manque d’amour, le sentiment d’être négligé·e, un faible engagement, les circonstances, le besoin d’estime de soi et l’envie de variété (Selterman et al., 2019). Ce sont les raisons que ces personnes donnaient elles-mêmes, après coup.
+
+D’autres facteurs sont associés à l’infidélité, comme l’insatisfaction dans la relation, les occasions, un attachement insécure, une détresse psychologique ou des infidélités antérieures (Rokach & Chan, 2023). Ils n’expliquent pas à eux seuls une histoire particulière.
+
+En clinique, on peut aussi se demander ce qui s’est joué pour cette personne : une difficulté à dire ce qui n’allait pas, une peur de l’intimité ou de l’engagement, un besoin de se sentir désirée ou reconnue, des façons d’aimer apprises tôt dans la vie.
+
+Comprendre n’est pas excuser. La responsabilité de ce choix revient à la personne qui l’a fait ; les difficultés d’un couple se partagent, la décision de tromper ne vous appartient pas.
+
+Si c’est vous qui avez trahi et que vous souhaitez comprendre ce qui s’est joué, un accompagnement individuel est aussi possible.
+
+## Rester, partir, pardonner
+
+Il n’y a pas de décision à prendre dans l’urgence. Rester comme partir peut se réfléchir, à votre rythme. Le pardon ne s’impose pas. Des travaux montrent que pardonner renforce le respect de soi lorsque la personne qui a blessé montre que l’on sera en sécurité et considéré·e à ses côtés, notamment en réparant ; sans cela, le pardon peut au contraire l’entamer (Luchies et al., 2010).
+
+## Quand demander de l’aide sans attendre
+
+Si des idées suicidaires apparaissent, appelez le 3114 (gratuit, 24 h/24), ou le 15 en cas d’urgence. Si la découverte s’accompagne de violences ou de menaces, appelez le 17 ou le 112 ; le 3919 (Violences Femmes Info) est gratuit, anonyme et accessible 24 h/24. Voir aussi la page sur l’emprise.
+
+Un sommeil qui s’effondre, une colère qui monte ou une surveillance qui envahit les journées sont aussi de bonnes raisons de consulter.
+
+## Mon accompagnement
+
+Je vous reçois en entretien individuel. Nous commençons par retrouver de la stabilité, puis travaillons ce qui a été vécu, comme le moment de la découverte ou de l’aveu, et les croyances qui se sont installées (« je ne comptais pas », « j’ai été naïf·ve »). La LI-ICV peut aider à intégrer ces moments. Si vous souhaitez travailler à deux sur la relation, je vous orienterai vers un·e thérapeute de couple.
+
+## Questions fréquentes
+
+### Est-il normal d’y penser tout le temps ?
+
+Des pensées envahissantes sont fréquentes après une trahison. Si elles ne s’apaisent pas, ou si elles empêchent de dormir ou de travailler, un accompagnement peut aider.
+
+### Faut-il tout savoir pour avancer ?
+
+Certaines réponses aident à comprendre ; une accumulation de détails peut nourrir les images. Il peut être utile de vous demander ce que vous cherchez à travers une question avant de la poser.
+
+### Peut-on refaire confiance ?
+
+La confiance peut se reconstruire, avec cette personne ou avec d’autres. Cela demande du temps, et des actes qui se répètent.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Lonergan, M., Brunet, A., Rivest-Beauregard, M., & Groleau, D. (2021). Is romantic partner betrayal a form of traumatic experience? A qualitative study. Stress and Health, 37(1), 19-31. https://doi.org/10.1002/smi.2968
+
+- Luchies, L. B., Finkel, E. J., McNulty, J. K., & Kumashiro, M. (2010). The doormat effect: When forgiving erodes self-respect and self-concept clarity. Journal of Personality and Social Psychology, 98(5), 734-749. https://doi.org/10.1037/a0017838
+
+- Rachman, S. (2010). Betrayal: A psychological analysis. Behaviour Research and Therapy, 48(4), 304-311. https://doi.org/10.1016/j.brat.2009.12.002
+
+- Rokach, A., & Chan, S. H. (2023). Love and infidelity: Causes and consequences. International Journal of Environmental Research and Public Health, 20(5), 3904. https://doi.org/10.3390/ijerph20053904
+
+- Roos, L. G., O’Connor, V., Canevello, A., & Bennett, J. M. (2019). Post-traumatic stress and psychological health following infidelity in unmarried young adults. Stress and Health, 35(4), 468-479. https://doi.org/10.1002/smi.2880
+
+- Selterman, D., Garcia, J. R., & Tsapelas, I. (2019). Motivations for extradyadic infidelity revisited. The Journal of Sex Research, 56(3), 273-286. https://doi.org/10.1080/00224499.2017.1393494
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/burn-out/
+Titre : Burn-out et épuisement : comprendre et se relever — L. Duchemin
+
+# Épuisement et burn-out
+
+Quand se reposer ne suffit plus
+
+Se lever déjà fatigué·e, tenir par automatisme, ne plus reconnaître la personne que l’on était au travail ou à la maison : l’épuisement s’installe souvent sans bruit. Il se comprend, et il se prend en charge.
+
+## Qu’est-ce que le burn-out ?
+
+La Classification internationale des maladies (CIM-11) le range parmi les phénomènes liés au travail, et non parmi les maladies. Il résulte d’un stress chronique au travail qui n’a pas été géré avec succès, et se décrit par trois dimensions (Organisation mondiale de la Santé, 2019) :
+
+- un épuisement, une sensation de ne plus avoir d’énergie ;
+
+- une prise de distance avec son travail, des sentiments négatifs ou du cynisme à son égard ;
+
+- une baisse du sentiment d’efficacité professionnelle.
+
+## Les signes qui peuvent alerter
+
+Ils s’installent progressivement, en rupture avec la façon d’être habituelle (Haute Autorité de Santé [HAS], 2017) :
+
+- Émotions : anxiété, tristesse, irritabilité, hypersensibilité ou, au contraire, absence d’émotion.
+
+- Pensée : difficultés de mémoire, d’attention et de concentration.
+
+- Relations : repli, isolement, moins d’empathie, parfois des consommations qui augmentent.
+
+- Motivation : désengagement, doutes sur ses compétences.
+
+- Corps : fatigue, troubles du sommeil, douleurs, maux de tête, vertiges, troubles digestifs.
+
+Ces signes peuvent avoir d’autres causes : un bilan médical est utile.
+
+## D’où cela vient-il ?
+
+La recherche des causes commence par les conditions de travail : surcharge, exigences émotionnelles fortes, manque d’autonomie, relations dégradées, conflits de valeurs, insécurité de l’emploi. Le soutien des collègues et des moyens suffisants protègent (HAS, 2017). L’histoire personnelle peut compter, sans que cela efface la part du travail.
+
+En clinique, on retrouve souvent une difficulté à dire non, une exigence très élevée envers soi ou des besoins mis de côté depuis longtemps (voir la page Affirmation de soi).
+
+## Burn-out ou dépression ?
+
+Les deux se ressemblent et peuvent coexister. Une méta-analyse conclut qu’ils sont liés mais distincts ; la plupart des études réunies mesuraient les deux à un seul moment, ce qui ne permet pas de dire lequel entraîne l’autre (Koutsimani et al., 2019). Le burn-out est rattaché au travail, alors que la dépression touche plus largement la vie. La HAS recommande de rechercher un trouble dépressif, un trouble anxieux, un trouble de l’adaptation ou un stress post-traumatique, et d’évaluer le risque suicidaire.
+
+## L’épuisement parental
+
+L’épuisement ne concerne pas seulement le travail. Des chercheuses ont décrit un épuisement parental, à partir de témoignages de parents puis d’une enquête auprès de 901 parents, anglophones et francophones. Il associe un épuisement dans son rôle de parent, le contraste avec le parent que l’on était, le sentiment de saturation et une distance émotionnelle avec ses enfants (Roskam et al., 2018). Ce n’est pas un manque d’amour.
+
+## Vers qui se tourner ?
+
+- Le médecin traitant : il coordonne la prise en charge. Un arrêt de travail est le plus souvent nécessaire.
+
+- Le médecin du travail : vous pouvez demander à le voir à tout moment, même pendant un arrêt, sans informer votre employeur si le rendez-vous a lieu hors des heures de travail.
+
+- Un psychiatre, si le médecin l’estime utile ; un·e psychologue pour l’accompagnement.
+
+Avant la reprise, une visite de pré-reprise avec le médecin du travail permet de préparer le retour et d’envisager des aménagements (HAS, 2017).
+
+Si des idées suicidaires apparaissent, appelez le 3114 (gratuit, 24 h/24), ou le 15 en cas d’urgence.
+
+## Des repères pour les premiers temps
+
+- Vous autoriser à vous arrêter, sans chercher à « rentabiliser » le repos.
+
+- Préserver le sommeil, des repas réguliers et un peu de mouvement, à votre mesure.
+
+- Garder un lien avec une personne de confiance.
+
+- Reprendre de petites activités choisies, qui ne demandent pas de performance.
+
+- Repousser les grandes décisions tant que l’épuisement est au plus haut.
+
+## Mon accompagnement
+
+Je vous reçois en entretien individuel. Nous commençons par retrouver de la stabilité et de la sécurité, en tenant compte du corps, notamment par la pleine conscience. Avec les thérapies cognitives et comportementales (TCC), dont la thérapie d’acceptation et d’engagement (ACT), nous explorons ce qui a conduit à vous oublier : vos limites, vos besoins, votre rapport à l’exigence. Cet accompagnement complète le suivi médical, il ne le remplace pas.
+
+## Questions fréquentes
+
+### Le burn-out est-il une maladie ?
+
+La CIM-11 le classe parmi les phénomènes liés au travail, pas parmi les maladies. La souffrance est pourtant réelle et justifie de consulter.
+
+### Des vacances suffisent-elles ?
+
+Le repos aide, mais si les conditions qui ont mené à l’épuisement restent les mêmes, il risque de revenir. Une aide est utile quand la fatigue persiste malgré le repos.
+
+### Peut-on reprendre le même travail ?
+
+C’est possible dans certaines situations. La reprise se prépare avec le médecin du travail, qui peut proposer des aménagements ou un reclassement.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Haute Autorité de Santé. (2017, mise à jour 2025). Repérage et prise en charge cliniques du syndrome d’épuisement professionnel ou burnout [Fiche mémo]. https://www.has-sante.fr/jcms/c_2769318/
+
+- Koutsimani, P., Montgomery, A., & Georganta, K. (2019). The relationship between burnout, depression, and anxiety: A systematic review and meta-analysis. Frontiers in Psychology, 10, 284. https://doi.org/10.3389/fpsyg.2019.00284
+
+- Organisation mondiale de la Santé. (2019, 28 mai). Burn-out an “occupational phenomenon”: International Classification of Diseases. https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+
+- Roskam, I., Brianda, M.-E., & Mikolajczak, M. (2018). A step forward in the conceptualization and measurement of parental burnout: The Parental Burnout Assessment (PBA). Frontiers in Psychology, 9, 758. https://doi.org/10.3389/fpsyg.2018.00758
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/depression/
+Titre : Dépression : la reconnaître et se faire aider — L. Duchemin
+
+# Dépression
+
+Quand la tristesse ou le vide s’installent
+
+Ne plus avoir envie, se lever avec peine, se reprocher de ne pas « se secouer » : la dépression n’est ni une question de volonté, ni de motivation, ni d’effort. C’est un trouble fréquent, et des traitements efficaces existent.
+
+En France, en 2024, 15,6 % des adultes de 18 à 79 ans ont vécu un épisode dépressif caractérisé dans l’année. Parmi les personnes concernées, 44 % n’ont eu aucune prise en charge (Santé publique France, 2025).
+
+## Comment la reconnaître ?
+
+Lorsque la dépression s’installe, il est parfois difficile de la repérer. On éprouve des difficultés à identifier et à comprendre ses ressentis, on minimise ce que l’on ressent.
+
+Il faut la distinguer d’une variation ordinaire de l’humeur. Lors d’un épisode dépressif, l’humeur dépressive ou la perte d’intérêt et de plaisir est présente la plus grande partie de la journée, presque tous les jours, pendant au moins deux semaines. D’autres signes l’accompagnent (Organisation mondiale de la Santé, s. d.) :
+
+- difficultés de concentration ;
+
+- culpabilité excessive ou faible estime de soi ;
+
+- désespoir face à l’avenir, idées suicidaires ;
+
+- troubles du sommeil, changements d’appétit ou de poids ;
+
+- fatigue intense ou perte d’énergie.
+
+Seul un médecin ou un professionnel formé peut poser le diagnostic. Signalez aussi les périodes d’excitation inhabituelle (énergie débordante, peu de besoin de sommeil), qui peuvent orienter vers un trouble bipolaire, pris en charge différemment.
+
+## Dépression et anxiété
+
+Les deux vont très souvent ensemble. Dans une étude néerlandaise auprès de 1 783 personnes, parmi celles qui avaient un trouble dépressif, 67 % avaient aussi un trouble anxieux au moment de l’étude et 75 % au cours de leur vie, soit environ sept personnes sur dix. Lorsque les deux étaient présents, l’anxiété était apparue avant la dépression dans 57 % des cas, et après dans 18 % (Lamers et al., 2011). Voir la page Anxiété.
+
+## D’où vient-elle ?
+
+Elle résulte d’une interaction de facteurs sociaux, psychologiques et biologiques. Les épreuves, comme le chômage, un deuil ou des traumatismes, rendent plus vulnérable (OMS, s. d.). Elle est aussi liée à la santé physique. Un épuisement au travail peut l’accompagner (voir Épuisement et burn-out).
+
+## Le cercle de la dépression
+
+Quand l’énergie et l’envie baissent, on fait moins de choses. On a alors moins d’occasions de ressentir du plaisir, du lien ou de la réussite, on se le reproche, et l’humeur descend encore. Ce cercle s’entretient de lui-même, sans que vous l’ayez choisi.
+
+Le cercle de la dépression
+
+- Humeur basse, fatigue : plus d’élan, plus d’envie
+
+- On fait moins : on reporte, on s’isole
+
+- Moins de bons moments : moins de plaisir, de liens, de réussite
+
+- On se le reproche : « je n’arrive à rien », on rumine
+
+↻ puis retour à « Humeur basse, fatigue »
+
+↓ la sortie
+
+5 minutes d’une activité : que vous aimiez faire auparavant
+
+↓
+
+Un premier pas : puis un autre, à votre rythme
+
+## Comment en sortir : commencer par 5 minutes
+
+Choisissez une chose que vous aimiez faire auparavant : écouter une chanson, marcher jusqu’au bout de la rue, arroser une plante, dessiner, appeler quelqu’un. Faites-la 5 minutes seulement, sans attendre d’en avoir envie. Vous pourrez vous arrêter ensuite.
+
+Le plaisir ne revient pas toujours tout de suite, et ce n’est pas un échec. L’important est d’avoir fait un pas.
+
+Cette démarche s’inspire de l’activation comportementale, une approche qui aide à reprendre progressivement des activités. Une méta-analyse de 25 essais (1 088 personnes) montre qu’elle réduit les symptômes dépressifs davantage que les situations de comparaison, comme une liste d’attente ou le suivi habituel. Les auteurs précisent que les études étaient souvent petites et de qualité limitée (Ekers et al., 2014).
+
+## L’activité physique
+
+Voir aussi la page Activité physique et santé mentale.
+
+Bouger fait partie des moyens qui aident. Une revue Cochrane publiée en 2026 (73 essais, au moins 4 985 adultes) conclut que l’exercice physique pourrait réduire modérément les symptômes dépressifs, par rapport à l’absence de traitement ou à une situation de comparaison. Face aux antidépresseurs, il pourrait y avoir peu ou pas de différence : ce résultat repose sur cinq petits essais (330 personnes) et reste peu certain (Clegg et al., 2026).
+
+La marche en fait partie. Dans une autre analyse de 218 études, la marche ou la course à pied, le yoga et le renforcement musculaire figuraient parmi les activités les plus efficaces, avec toutefois un niveau de confiance faible à très faible (Noetel et al., 2024).
+
+Cela ne veut pas dire qu’il faut arrêter un traitement : toute modification se décide avec votre médecin. Si vous avez un problème de santé ou n’avez pas bougé depuis longtemps, demandez-lui conseil. Vos 5 minutes peuvent être 5 minutes de marche.
+
+## Un outil : la trousse de secours
+
+Quand on va mal, il est difficile de se souvenir de ce qui fait du bien. La trousse de secours le rassemble à l’avance : souvenirs positifs, personnes soutenantes, lieux, sons, odeurs, textures, images ou objets et activités qui font du bien. Sa liste d’activités peut vous aider à choisir vos 5 minutes. Elle ne remplace ni un suivi ni les numéros d’urgence.
+
+## Les traitements recommandés
+
+La Haute Autorité de Santé adapte la prise en charge à l’intensité de l’épisode (HAS, 2017) :
+
+- intensité légère : un soutien psychothérapeutique et un suivi ; les antidépresseurs ne sont pas recommandés ;
+
+- intensité modérée : une psychothérapie, avec ou sans antidépresseur selon la situation ;
+
+- intensité sévère : un antidépresseur, avec un avis psychiatrique et une psychothérapie.
+
+Parmi les psychothérapies, la HAS cite notamment la thérapie de soutien, les thérapies cognitivo-comportementales, les psychothérapies psychodynamiques, les thérapies systémiques, ainsi que la thérapie interpersonnelle et la thérapie d’acceptation et d’engagement. Un traitement ne s’arrête pas sans accompagnement médical.
+
+## Au quotidien
+
+La HAS conseille de respecter le rythme veille-sommeil, de pratiquer une activité physique régulière, d’éviter l’alcool et les autres substances, de garder une vie sociale et de poursuivre les activités habituellement plaisantes (HAS, 2017).
+
+Ces repères ne sont pas une liste à réussir : commencer par une toute petite action compte. Si c’est trop difficile aujourd’hui, ce n’est pas un échec.
+
+## Quand demander de l’aide sans attendre
+
+Si vous avez des idées suicidaires, appelez le 3114 (gratuit, 24 h/24), ou le 15 en cas d’urgence. Parlez-en aussi à une personne de confiance.
+
+## Mon accompagnement
+
+Je vous reçois en entretien individuel. Avec les thérapies cognitives et comportementales (TCC), dont la thérapie d’acceptation et d’engagement (ACT), et la pleine conscience, nous travaillons pas à pas à reprendre des appuis, à desserrer les pensées qui enferment et à revenir vers ce qui compte pour vous. Quand des expériences anciennes pèsent sur le présent, la LI-ICV peut être proposée. Mon accompagnement se fait en lien avec votre médecin, sans le remplacer.
+
+## Questions fréquentes
+
+### Comment différencier un coup de blues d’une dépression ?
+
+La durée et le retentissement aident : au-delà de deux semaines, presque tous les jours, avec une gêne dans la vie quotidienne, il est utile de consulter.
+
+### Faut-il forcément prendre des antidépresseurs ?
+
+Non. Cela dépend de l’intensité de l’épisode et se décide avec le médecin, en tenant compte de vos préférences. Ils ne sont pas recommandés pour un épisode léger.
+
+### Comment aider un proche ?
+
+Écoutez sans minimiser ni presser, proposez une aide concrète et encouragez la consultation. S’il évoque le suicide, prenez-le au sérieux et appelez le 3114.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Clegg, A. J., Hill, J. E., Mullin, D. S., Harris, C., Smith, C. J., Lightbody, C. E., Dwan, K., Cooney, G. M., Mead, G. E., & Watkins, C. L. (2026). Exercise for depression. Cochrane Database of Systematic Reviews, (1), CD004366. https://doi.org/10.1002/14651858.CD004366.pub7
+
+- Ekers, D., Webster, L., Van Straten, A., Cuijpers, P., Richards, D., & Gilbody, S. (2014). Behavioural activation for depression; An update of meta-analysis of effectiveness and sub group analysis. PLoS ONE, 9(6), e100100. https://doi.org/10.1371/journal.pone.0100100
+
+- Haute Autorité de Santé. (2017). Épisode dépressif caractérisé de l’adulte : prise en charge en soins de premier recours. Synthèse : prise en charge thérapeutique et suivi. https://www.has-sante.fr/upload/docs/application/pdf/2017-10/depression_adulte_fiche_de_synthese_pec.pdf
+
+- Lamers, F., van Oppen, P., Comijs, H. C., Smit, J. H., Spinhoven, P., van Balkom, A. J. L. M., Nolen, W. A., Zitman, F. G., Beekman, A. T. F., & Penninx, B. W. J. H. (2011). Comorbidity patterns of anxiety and depressive disorders in a large cohort study: The Netherlands Study of Depression and Anxiety (NESDA). The Journal of Clinical Psychiatry, 72(3), 341-348. https://doi.org/10.4088/JCP.10m06176blu
+
+- Noetel, M., Sanders, T., Gallardo-Gómez, D., Taylor, P., del Pozo Cruz, B., van den Hoek, D., Smith, J. J., Mahoney, J., Spathis, J., Moresi, M., Pagano, R., Pagano, L., Vasconcellos, R., Arnott, H., Varley, B., Parker, P., Biddle, S., & Lonsdale, C. (2024). Effect of exercise for depression: Systematic review and network meta-analysis of randomised controlled trials. BMJ, 384, e075847. https://doi.org/10.1136/bmj-2023-075847
+
+- Organisation mondiale de la Santé. (s. d.). Trouble dépressif (dépression). https://www.who.int/fr/news-room/fact-sheets/detail/depression
+
+- Santé publique France. (2025). Épisodes dépressifs : prévalence et recours aux soins. Baromètre de Santé publique France : résultats de l’édition 2024. https://www.santepubliquefrance.fr/sante-mentale/depression-et-anxiete/rapportsynthese/episodes-depressifs-prevalence-et-recours-aux-soins-barometre-de-sante-publique-france-resultats-de
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/activite-physique/
+Titre : Activité physique et santé mentale — L. Duchemin
+
+# Activité physique et santé mentale
+
+Bouger à votre rythme
+
+Il n’est pas question de performance. Marcher, danser, jardiner, faire du vélo : le mouvement peut devenir un appui pour l’humeur, l’anxiété et le sommeil, à la mesure de ce qui est possible pour vous aujourd’hui.
+
+## De quoi parle-t-on ?
+
+Pour l’Organisation mondiale de la Santé, l’activité physique désigne tout mouvement du corps qui demande une dépense d’énergie : les loisirs, les trajets, le travail, les tâches de la maison. Le sport n’en est qu’une partie (OMS, s. d.).
+
+## Humeur et anxiété
+
+Une synthèse de 97 revues, portant sur 1 039 essais et 128 119 adultes, observe une amélioration moyenne des symptômes de dépression et d’anxiété avec l’activité physique, par rapport aux soins habituels. Les activités les plus soutenues étaient associées à des effets plus marqués. La prudence reste utile : la plupart des revues rassemblées sont de qualité méthodologique très faible, et les données sur la dépression concernent surtout des formes légères à modérées (Singh et al., 2023).
+
+## Un peu, c’est déjà utile
+
+Une analyse de 15 études, suivant 191 130 adultes, a observé un risque de dépression plus faible de 18 % chez les personnes qui bougeaient l’équivalent d’environ 1 h 15 de marche rapide par semaine, et de 25 % pour environ 2 h 30, par rapport à celles qui ne déclaraient aucune activité. Le plus grand écart se situe entre ne rien faire et faire un peu. Il s’agit d’observations : elles ne prouvent pas à elles seules que l’activité en est la cause (Pearce et al., 2022).
+
+Lorsqu’une dépression est installée, l’activité physique complète les soins (voir la page Dépression).
+
+## Après un traumatisme
+
+Une méta-analyse de 14 essais observe une réduction modeste à moyenne des symptômes de stress post-traumatique avec l’exercice, en particulier le yoga et le renforcement musculaire. Les études sont courtes et différentes entre elles ; l’activité vient en complément d’une thérapie, sans la remplacer (Fang et al., 2025).
+
+Après un trauma, certaines sensations de l’effort, comme le cœur qui s’accélère ou le souffle court, peuvent rappeler un état d’alerte. Vous pouvez choisir le mouvement, ralentir, changer de position ou vous arrêter à tout moment. Retrouver ce choix compte autant que le mouvement lui-même. Je suis initiée à la TCTSY, un yoga sensible au trauma, qui s’appuie sur cette liberté de choix.
+
+### Revenir à ses sensations en douceur : la pendulation
+
+Après un trauma, ressentir son corps peut être inconfortable. La pendulation, un principe de la Somatic Experiencing développée par Peter Levine, consiste à faire des allers-retours avec son attention, à petites doses, entre ce qui est désagréable et ce qui est plus calme (Payne et al., 2015).
+
+Par exemple : une sensation désagréable apparaît, comme une gorge serrée ou le cœur qui bat fort. Observez-la quelques instants. Portez ensuite votre attention vers un endroit du corps neutre ou agréable (les pieds au sol, les mains), ou vers ce que vous voyez autour de vous. Revenez à la sensation seulement si vous vous sentez prêt·e, et notez si elle a changé.
+
+Il ne s’agit pas d’endurer : vous apprenez à ressentir à nouveau, en gardant toujours un chemin de retour. Si la sensation vous déborde, arrêtez et regardez autour de vous ; ce travail se fait plus sereinement accompagné.
+
+## Combien en faire ?
+
+L’OMS le rappelle : toute activité compte, et n’importe quelle quantité vaut mieux qu’aucune. Son repère pour les adultes est d’au moins 150 minutes d’activité d’intensité modérée par semaine, et le renforcement musculaire est aussi bénéfique (OMS, s. d.). C’est un horizon, pas un point de départ obligatoire.
+
+Vous pouvez répartir votre journée : 30 minutes, c’est par exemple 3 fois 10 minutes d’une activité d’intensité modérée, celle qui accélère la respiration et permet de parler en phrases courtes (Santé publique France, 2021).
+
+Pour lutter contre la sédentarité, levez-vous aussi toutes les 30 minutes environ et marchez 5 minutes, à intensité faible à modérée (Anses, 2025).
+
+## Faire le point sur sa condition physique
+
+Faire le point avant de reprendre une activité régulière permet de mieux vous situer, de vous fixer des objectifs réalistes et de reprendre progressivement, en respectant votre corps et sans perdre votre motivation.
+
+Ce n’est pas un examen à réussir. Vous pouvez ne faire qu’un ou deux tests, et surtout vous comparer à vous-même d’une fois à l’autre.
+
+Avant ces tests, demandez l’avis d’un médecin, en particulier pour reprendre une activité, en cas de problème de cœur, de souffle ou d’articulations, de grossesse ou de douleur. Arrêtez-vous en cas de douleur dans la poitrine, de malaise, de palpitations ou d’essoufflement anormal. Pour l’équilibre, restez près d’un appui.
+
+### La fréquence cardiaque au repos
+
+Fréquence cardiaque au repos : le nombre de battements par minute. En moyenne, un adulte entre 18 et 60 ans a une fréquence comprise entre 55 et 85 bpm. Au-delà de 100 bpm au repos, il est fortement recommandé d’en parler avec un médecin.
+
+### L’endurance
+
+Test de Ruffier-Dickson. Mesurez votre pouls au repos, allongé (F1), puis juste après 30 flexions de jambes, bras tendus en avant, en 45 secondes (F2), puis 1 minute après l’effort (F3). Indice = ((F2 − 70) + 2 × (F3 − F1)) / 10.
+
+Indice | Adaptation à l’effort
+
+moins de 0 | Excellente
+
+0 à 2 | Très bonne
+
+2 à 4 | Bonne
+
+4 à 6 | Moyenne
+
+6 à 8 | À développer
+
+8 à 10 | À améliorer
+
+plus de 10 | Axe d’amélioration
+
+Marche de 2 km : parcourez 2 km sur un parcours plat, en marchant le plus vite possible, et notez votre temps (minutes : secondes).
+
+Faites glisser le tableau pour voir la suite →
+
+Indice de forme | Sexe | 21-30 | 31-40 | 41-50 | 51-60 | 61 et +
+
+Très bien | Femme | < 16:05 | < 16:49 | < 16:59 | ≤ 17:43 | ≤ 18:31
+
+Très bien | Homme | < 13:44 | < 14:16 | < 15:31 | ≤ 16:03 | ≤ 16:05
+
+Bien | Femme | 16:06-17:21 | 16:50-17:59 | 17:00-18:12 | 17:44-18:47 | 18:32-19:49
+
+Bien | Homme | 13:45-15:37 | 14:17-15:41 | 15:32-16:15 | 16:04-16:52 | 16:06-17:29
+
+Moyen | Femme | 17:22-18:36 | 18:00-18:53 | 18:13-18:58 | 18:48-19:48 | 19:50-20:57
+
+Moyen | Homme | 15:38-16:23 | 15:42-16:09 | 16:16-17:06 | 16:53-17:33 | 17:30-18:50
+
+À développer | Femme | 18:37-20:21 | 18:54-20:19 | 18:59-20:10 | 19:49-21:18 | 20:58-22:55
+
+À développer | Homme | 16:24-18:04 | 16:10-18:37 | 17:07-18:04 | 17:34-18:59 | 18:51-19:39
+
+Axe d’amélioration | Femme | > 20:22 | > 20:20 | > 20:11 | ≥ 21:19 | ≥ 22:56
+
+Axe d’amélioration | Homme | > 18:05 | > 18:38 | > 18:05 | ≥ 19:00 | ≥ 19:40
+
+Test de Shirado-Ito (endurance de la sangle abdominale) : allongé, jambes relevées à 90° sur une chaise ou un ballon, mains sous la nuque, décollez les épaules et tenez le plus longtemps possible.
+
+Faites glisser le tableau pour voir la suite →
+
+Sexe | Très bon | Bon | Moyen | À développer
+
+Femme | > 90 s | 60-90 s | 30-60 s | < 30 s
+
+Homme | > 120 s | 90-120 s | 45-90 s | < 45 s
+
+Test de la planche (gainage ventral) : en appui sur la pointe des pieds et les avant-bras, jambes tendues, tête dans la continuité du buste, sans pointer les fesses vers le haut. Tenez le plus longtemps possible.
+
+Indice de forme | Temps
+
+Faible | < 15 s
+
+Modéré | 15-30 s
+
+Bien | 30-45 s
+
+Très bien | > 45 s
+
+Test de la chaise (endurance des jambes) : dos au mur, pieds écartés d’environ 20 cm et avancés, en position assise. Tenez aussi longtemps que possible.
+
+Indice de forme | Temps
+
+Axe d’amélioration | 0-35 s
+
+À développer | 35-55 s
+
+Modéré | 55-90 s
+
+Bien | 90-120 s
+
+Très bien | > 120 s
+
+### La force
+
+Test des dips (bras) : mains à plat sur le bord d’une chaise stable, doigts vers l’avant, jambes tendues, descendez les fesses jusqu’à un angle de 90° aux coudes, puis remontez. Comptez les répétitions en une minute.
+
+Condition physique | Nombre de dips
+
+À améliorer | ≤ 20
+
+Moyenne | 21-30
+
+Très bien | > 30
+
+Test de pompes : en position planche, mains sous les épaules, comptez les répétitions en une minute.
+
+Condition physique | Femme | Homme
+
+À améliorer | < 5 | < 15
+
+À développer | 5-9 | 15-19
+
+Modéré | 10-14 | 20-24
+
+Bien | 15-19 | 25-29
+
+Très bien | ≥ 20 | ≥ 30
+
+Saut en longueur sans élan (puissance des jambes) : pieds joints, sautez le plus loin possible. Deux essais, gardez le meilleur (en cm).
+
+Condition physique | Femme | Homme
+
+Axe d’amélioration | ≤ 140 | ≤ 190
+
+À améliorer | 141-160 | 191-210
+
+À développer | 161-170 | 211-220
+
+Moyenne | 171-180 | 221-230
+
+Bien | 181-190 | 231-240
+
+Très bien | 191-200 | 241-250
+
+Excellent | > 200 | > 250
+
+### L’équilibre
+
+Station sur un pied (flamant rose), pieds nus. L’équilibre est optimal lorsque vous tenez au moins 60 secondes les yeux ouverts. Les yeux fermés, reportez-vous au tableau.
+
+Faites glisser le tableau pour voir la suite →
+
+En secondes | Sexe | 20-29 | 30-39 | 40-49 | 50-59 | 60 et +
+
+Optimal | Femme | ≥ 27 | ≥ 23 | ≥ 20 | ≥ 16 | ≥ 14
+
+Optimal | Homme | ≥ 31 | ≥ 28 | ≥ 24 | ≥ 18 | ≥ 14
+
+Bien | Femme | 24-26 | 19-22 | 16-19 | 12-15 | 10-13
+
+Bien | Homme | 27-30 | 24-27 | 20-23 | 14-17 | 10-13
+
+Moyen | Femme | 18-23 | 15-18 | 10-15 | 8-11 | 6-9
+
+Moyen | Homme | 21-26 | 18-23 | 12-19 | 10-13 | 6-9
+
+À développer | Femme | 15-17 | 12-14 | 7-9 | 5-7 | 3-5
+
+À développer | Homme | 17-20 | 14-17 | 8-11 | 6-9 | 3-5
+
+À améliorer | Femme | ≤ 14 | ≤ 11 | ≤ 6 | ≤ 4 | ≤ 2
+
+À améliorer | Homme | ≤ 16 | ≤ 13 | ≤ 7 | ≤ 5 | ≤ 2
+
+### La souplesse
+
+Test des épaules : passez une main par-dessus l’épaule et l’autre par-dessous, dans le dos, puis inversez.
+
+Position des mains | Niveau
+
+Paumes contre paumes | Expert
+
+Les mains se chevauchent | Bien
+
+Les doigts s’effleurent | Moyen
+
+Écartées de moins de 5 cm | À développer
+
+Écartées de plus de 5 cm | À améliorer
+
+Test du rachis : debout, jambes tendues, penchez-vous vers l’avant, bras tendus, et tenez 3 secondes.
+
+Ce qui touche | Niveau
+
+Les paumes touchent le sol | Excellente
+
+Les poings touchent le sol | Satisfaisante
+
+Le bout des doigts touche le sol | Moyenne
+
+Les doigts touchent le bas des tibias | À développer
+
+Les doigts touchent le milieu des tibias | À améliorer
+
+Variante assise, pieds à la verticale : les doigts touchent ou dépassent les orteils (très bien), sont à moins de 3 cm (moyenne) ou loin des orteils (à développer).
+
+Ces repères ne sont pas des normes : ils viennent d’échantillons limités ou non précisés. Comparez-vous surtout à vous-même.
+
+### La fiche bilan (à télécharger)
+
+Objectif : faire le point sur vos aptitudes physiques de base et suivre leur évolution. Remplissez votre fiche à l’écran, puis téléchargez vos résultats. Ce que vous écrivez reste sur votre appareil.
+
+## Par où commencer ?
+
+- commencer par 5 minutes, puis ajuster ;
+
+- choisir une activité que vous aimez, ou que vous aimiez auparavant ;
+
+- l’accrocher à un moment de la journée : après un repas, au retour du travail ;
+
+- y aller avec quelqu’un, si cela vous aide ;
+
+- remarquer ce que vous ressentez avant et après, sans vous noter.
+
+## Respecter ses limites
+
+Si vous avez un problème de santé, si vous êtes enceinte ou si vous n’avez pas bougé depuis longtemps, demandez conseil à votre médecin. En période d’épuisement, avancez doucement. Et si l’activité devient une obligation, ou si vous reposer vous est devenu difficile, parlez-en.
+
+## Mon accompagnement
+
+Je vous reçois en entretien individuel. Je ne prescris pas de programme sportif : nous cherchons ensemble un mouvement qui vous semble possible et sûr, et ce qui vous freine, avec les thérapies cognitives et comportementales (TCC, dont l’ACT) et la pleine conscience. En LI-ICV, le mouvement peut aussi faire partie de la séance : se lever, marcher, passer une balle d’une main à l’autre.
+
+## Questions fréquentes
+
+### Faut-il faire du sport intensif ?
+
+Non. La marche et les activités du quotidien comptent. Vous pouvez augmenter l’intensité plus tard, si vous en avez envie et que votre santé le permet.
+
+### L’activité physique peut-elle remplacer un traitement ?
+
+Elle ne se substitue pas à un avis médical. Un traitement ne s’arrête ni ne se modifie sans votre médecin.
+
+### Que faire quand je n’ai pas la force ?
+
+Réduire encore : vous lever, ouvrir la fenêtre, faire quelques pas. Ce n’est ni une question de volonté ni un échec. Et demandez de l’aide si cette fatigue dure.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Fang, Y., Zhang, Q., & Lin, Z. (2025). Assessment of the effectiveness of exercise interventions in the treatment of PTSD: Based on a systematic evaluation and meta-analysis. Frontiers in Psychology, 16, 1702199. https://doi.org/10.3389/fpsyg.2025.1702199
+
+- Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail. (2025). Marcher 5 minutes toutes les 30 minutes pour préserver sa santé. https://www.anses.fr/fr/content/marcher-regulierement-5-minutes-pour-preserver-sa-sante
+
+- Organisation mondiale de la Santé. (s. d.). Activité physique. https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity
+
+- Payne, P., Levine, P. A., & Crane-Godreau, M. A. (2015). Somatic experiencing: Using interoception and proprioception as core elements of trauma therapy. Frontiers in Psychology, 6, 93. https://doi.org/10.3389/fpsyg.2015.00093
+
+- Association nationale des étudiants en STAPS. (2022). Guide de promotion pour ta santé. https://www.sciences.uvsq.fr/medias/fichier/guide-de-promotion-pour-ta-sante-anestaps-imprimable-_1696411820254-pdf?ID_FICHE=236329&INLINE=FALSE
+
+- Fédération sportive et gymnique du travail. (s. d.). Ça va la forme ? 17 tests pour évaluer votre condition physique.
+
+- Santé de Faire. (s. d.). Comment évaluer son niveau de forme ? 17 tests de forme physique. https://santedefaire.fr/comment-evaluer-son-niveau-de-forme-17-tests-de-forme-physique/
+
+- Santé publique France. (2021). Augmenter l’activité physique. Sante.fr. https://www.sante.fr/activite-physique-au-moins-30-minutes-dactivites-physiques-dynamiques-par-jour
+
+- Pearce, M., Garcia, L., Abbas, A., Strain, T., Schuch, F. B., Golubic, R., Kelly, P., Khan, S., Utukuri, M., Laird, Y., Mok, A., Smith, A., Tainio, M., Brage, S., & Woodcock, J. (2022). Association between physical activity and risk of depression: A systematic review and meta-analysis. JAMA Psychiatry, 79(6), 550-559. https://doi.org/10.1001/jamapsychiatry.2022.0609
+
+- Singh, B., Olds, T., Curtis, R., Dumuid, D., Virgara, R., Watson, A., Szeto, K., O’Connor, E., Ferguson, T., Eglitis, E., Miatke, A., Simpson, C. E. M., & Maher, C. (2023). Effectiveness of physical activity interventions for improving depression, anxiety and distress: An overview of systematic reviews. British Journal of Sports Medicine, 57(18), 1203-1209. https://doi.org/10.1136/bjsports-2022-106195
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/alimentation-sante-mentale/
+Titre : Alimentation et santé mentale — L. Duchemin
+
+# Alimentation et santé mentale
+
+Nourrir aussi son équilibre
+
+Ce que nous mangeons fait partie de ce qui soutient notre équilibre, avec le sommeil, le mouvement et les liens. Ici, il n’est question ni de régime ni de poids : seulement d’un appui possible, à votre rythme.
+
+## Ce que montrent les études
+
+Les personnes qui consomment le plus d’aliments ultra-transformés présentent plus souvent des symptômes dépressifs par la suite : un risque relatif supérieur d’environ 22 %, avec un niveau de preuve faible (Lane et al., 2024). C’est une association, qui ne dit pas ce qui cause quoi : le lien pourrait aussi aller dans l’autre sens, l’alimentation changeant quand le moral baisse (Molero et al., 2025).
+
+Quelques essais ont testé un accompagnement alimentaire. Dans l’essai australien SMILES, 67 adultes vivant une dépression modérée à sévère, pour la plupart déjà suivis, ont reçu pendant douze semaines soit sept séances avec une diététicienne, vers une alimentation de type méditerranéen, soit un temps d’échange amical. La rémission concernait 32 % des premiers contre 8 % des seconds (Jacka et al., 2017). L’essai est petit et les participants savaient dans quel groupe ils étaient.
+
+Les synthèses sont plus prudentes. L’une observe un effet modeste sur les symptômes dépressifs et pas d’effet sur l’anxiété, avec des essais menés presque tous chez des personnes sans dépression diagnostiquée (Firth et al., 2019). Une autre, limitée à cinq essais auprès de 952 personnes présentant un trouble dépressif, ne trouve pas d’effet significatif de l’alimentation méditerranéenne (Tavakoly et al., 2025).
+
+En résumé : mieux manger peut être un soutien, qui s’ajoute aux soins sans les remplacer.
+
+## En pratique, sans tout changer
+
+Les repères de Santé publique France donnent une direction simple (Santé publique France, s. d.) :
+
+- plus de fruits et légumes, de légumes secs, de fruits à coque non salés et de fait maison ;
+
+- aller vers les féculents complets, les poissons gras et maigres en alternance, les huiles de colza, de noix et d’olive ;
+
+- moins d’alcool, de boissons sucrées, de charcuterie et d’aliments ultra-transformés.
+
+Un seul petit changement suffit pour commencer : ajouter un aliment que vous aimez plutôt que d’en retirer un.
+
+## Le microbiote, une piste à suivre
+
+Notre intestin héberge des milliards de micro-organismes, le microbiote, qui échange avec le cerveau. En France, le psychiatre et chercheur Guillaume Fond a contribué à faire connaître ce lien auprès du grand public.
+
+Dans plusieurs troubles psychiques, dont la dépression, on observe des différences de composition du microbiote. L’alimentation et les médicaments peuvent en expliquer une partie, et l’on ne sait pas encore ce qui cause quoi (Nikolova et al., 2021).
+
+Les probiotiques ont été testés chez des personnes ayant un diagnostic : une synthèse de 18 essais (969 personnes) observe une diminution des symptômes dépressifs. Les essais sont très différents entre eux, les résultats négatifs semblent moins publiés, et l’effet se réduit quand on écarte les études les plus fragiles (Asad et al., 2025). La piste est prometteuse, elle n’est pas établie.
+
+## Micronutrition et compléments
+
+Les compléments se distinguent de l’alimentation, et les résultats sont contrastés.
+
+- Oméga-3 : une revue Cochrane juge les preuves incertaines, avec un effet probablement trop faible pour être ressenti (Appleton et al., 2021). Des experts internationaux les recommandent pourtant en complément d’un traitement de la dépression (Sarris et al., 2022).
+
+- Zinc et probiotiques : recommandés à titre provisoire par ces mêmes experts, en complément d’un traitement ; vitamine D : recommandation faible (Sarris et al., 2022).
+
+- Magnésium et acide folique : pas d’efficacité démontrée sur la dépression selon ces experts (Sarris et al., 2022).
+
+En prévention, un grand essai européen auprès de 1 025 adultes en surpoids présentant des symptômes légers n’a pas observé moins d’épisodes dépressifs avec un mélange de compléments pris pendant un an (Bot et al., 2019).
+
+Un complément n’est pas un médicament. Demandez l’avis de votre médecin ou de votre pharmacien, surtout si vous prenez un traitement (des interactions sont possibles), si vous êtes enceinte ou allaitez, et pour un enfant ou un adolescent (Ministère de l’Économie, 2025).
+
+## Quand en parler à votre médecin
+
+Une fatigue qui dure ou un moral en berne peuvent aussi avoir une cause physique, par exemple une carence, une anémie ou un trouble de la thyroïde. Votre médecin pourra décider d’un bilan sanguin. Un traitement en cours ne s’arrête pas sans son avis.
+
+## Quand manger devient difficile
+
+Dans la dépression, l’anxiété ou après un trauma, l’appétit peut disparaître ou, au contraire, la nourriture devenir un refuge. Ce n’est pas une question de volonté. Si votre relation à l’alimentation vous fait souffrir (restrictions, crises, peur de certains aliments), parlez-en à un médecin avant de modifier quoi que ce soit.
+
+## Mon accompagnement
+
+Je ne suis pas diététicienne et je ne prescris ni régime ni complément. En entretien individuel, nous pouvons regarder ensemble vos rythmes, le plaisir de manger, ce qui vous freine et le lien entre émotions et alimentation, avec les thérapies cognitives et comportementales (TCC, dont l’ACT) et la pleine conscience.
+
+## Pour aller plus loin
+
+Fond, G. (2026). Bien manger pour ne plus déprimer : prendre soin de son intestin pour prendre soin de son cerveau. Odile Jacob, coll. Poche (1re éd. 2022).
+
+## Questions fréquentes
+
+### L’alimentation peut-elle soigner une dépression ?
+
+Elle ne suffit pas à elle seule. Elle peut accompagner une psychothérapie et, lorsqu’il y en a un, un traitement médical.
+
+### Faut-il prendre des compléments ?
+
+Pas d’office. Parlez-en d’abord à votre médecin, qui vérifiera s’il y a un besoin et l’absence d’interaction.
+
+### Et quand je n’ai ni faim ni l’énergie de cuisiner ?
+
+Visez simple : un fruit, un yaourt, une soupe, une conserve de légumes secs. Si l’appétit ne revient pas ou si vous perdez du poids, voyez votre médecin.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Appleton, K. M., Voyias, P. D., Sallis, H. M., Dawson, S., Ness, A. R., Churchill, R., & Perry, R. (2021). Omega-3 fatty acids for depression in adults. Cochrane Database of Systematic Reviews, (11), CD004692. https://doi.org/10.1002/14651858.CD004692.pub5
+
+- Asad, A., Kirk, M., Zhu, S., Dong, X., & Gao, M. (2025). Effects of prebiotics and probiotics on symptoms of depression and anxiety in clinically diagnosed samples: Systematic review and meta-analysis of randomized controlled trials. Nutrition Reviews, 83(7), e1504–e1520. https://doi.org/10.1093/nutrit/nuae177
+
+- Bot, M., Brouwer, I. A., Roca, M., Kohls, E., Penninx, B. W. J. H., Watkins, E., van Grootheest, G., Cabout, M., Hegerl, U., Gili, M., Owens, M., Visser, M., & MooDFOOD Prevention Trial Investigators. (2019). Effect of multinutrient supplementation and food-related behavioral activation therapy on prevention of major depressive disorder among overweight or obese adults with subsyndromal depressive symptoms: The MooDFOOD randomized clinical trial. JAMA, 321(9), 858–868. https://doi.org/10.1001/jama.2019.0556
+
+- Firth, J., Marx, W., Dash, S., Carney, R., Teasdale, S. B., Solmi, M., Stubbs, B., Schuch, F. B., Carvalho, A. F., Jacka, F., & Sarris, J. (2019). The effects of dietary improvement on symptoms of depression and anxiety: A meta-analysis of randomized controlled trials. Psychosomatic Medicine, 81(3), 265–280. https://doi.org/10.1097/PSY.0000000000000673
+
+- Jacka, F. N., O’Neil, A., Opie, R., Itsiopoulos, C., Cotton, S., Mohebbi, M., Castle, D., Dash, S., Mihalopoulos, C., Chatterton, M. L., Brazionis, L., Dean, O. M., Hodge, A. M., & Berk, M. (2017). A randomised controlled trial of dietary improvement for adults with major depression (the ‘SMILES’ trial). BMC Medicine, 15, 23. https://doi.org/10.1186/s12916-017-0791-y
+
+- Lane, M. M., Gamage, E., Du, S., Ashtree, D. N., McGuinness, A. J., Gauci, S., Baker, P., Lawrence, M., Rebholz, C. M., Srour, B., Touvier, M., Jacka, F. N., O’Neil, A., Segasby, T., & Marx, W. (2024). Ultra-processed food exposure and adverse health outcomes: Umbrella review of epidemiological meta-analyses. BMJ, 384, e077310. https://doi.org/10.1136/bmj-2023-077310
+
+- Ministère de l’Économie. (2025, 15 juillet). Compléments alimentaires : ce qu’il faut savoir. https://www.economie.gouv.fr/particuliers/mes-droits-conso/alimentation/complements-alimentaires-ce-quil-faut-savoir
+
+- Molero, P., De Lorenzi, F., Gędek, A., Strater, C., Popescu, E., Ortuño, F., Van Der Does, W., Martínez-González, M. A., & Molendijk, M. L. (2025). Diet quality and depression risk: A systematic review and meta-analysis of prospective studies. Journal of Affective Disorders, 382, 154–166. https://doi.org/10.1016/j.jad.2025.03.162
+
+- Nikolova, V. L., Smith, M. R. B., Hall, L. J., Cleare, A. J., Stone, J. M., & Young, A. H. (2021). Perturbations in gut microbiota composition in psychiatric disorders: A review and meta-analysis. JAMA Psychiatry, 78(12), 1343–1354. https://doi.org/10.1001/jamapsychiatry.2021.2573
+
+- Santé publique France. (s. d.). Les recommandations sur l’alimentation, l’activité physique et la sédentarité. Manger Bouger. https://www.mangerbouger.fr/l-essentiel/les-recommandations-sur-l-alimentation-l-activite-physique-et-la-sedentarite
+
+- Sarris, J., Ravindran, A., Yatham, L. N., Marx, W., Rucklidge, J. J., McIntyre, R. S., Akhondzadeh, S., Benedetti, F., Caneo, C., Cramer, H., Cribb, L., de Manincor, M., Dean, O., Deslandes, A. C., Freeman, M. P., Gangadhar, B., Harvey, B. H., Kasper, S., Lake, J., … Berk, M. (2022). Clinician guidelines for the treatment of psychiatric disorders with nutraceuticals and phytoceuticals: The WFSBP and CANMAT Taskforce. The World Journal of Biological Psychiatry, 23(6), 424–455. https://doi.org/10.1080/15622975.2021.2013041
+
+- Tavakoly, R., Moosburner, A., Anheyer, D., & Cramer, H. (2025). Effect of different dietary patterns on patients with depressive disorders: A systematic review and meta-analysis of randomized controlled trials. Nutrients, 17(3), 563. https://doi.org/10.3390/nu17030563
 
 Consultation : 1 h, 70 €, en ligne.
 
