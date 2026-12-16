@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 54 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 16 décembre 2026.
+> Version complète de llms.txt : texte principal des 55 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 16 décembre 2026.
 
 ---
 
@@ -1738,6 +1738,7 @@ Le travail ne demande pas de tout raconter, ni de tout se rappeler. Il s'appuie 
 - L'emprise : comprendre ce qui retient.
 
 - La résilience : se rétablir et se reconstruire après un traumatisme.
+- Sommeil et cauchemars : quand les nuits sont touchées.
 
 ## Mon accompagnement
 
@@ -3170,6 +3171,7 @@ Prendre rendez-vous
 - Repérer le déclencheur : un message sans réponse, un changement de ton.
 
 - Revenir au présent : « Ici et maintenant, cette personne n'est pas celle d'avant. » (voir la mémoire traumatique)
+- Prendre soin de ses nuits : voir Sommeil et cauchemars.
 
 - Calmer le corps avant d'agir : respirer par le nez en allongeant l'expiration, sentir ses appuis.
 
@@ -8378,3 +8380,165 @@ Ce qu'elle décrit repose en grande partie sur des connaissances solides : l'év
 Consultation : 1 h, 70 €, en ligne.
 
 Réserver en ligne
+
+---
+
+URL : https://laetitia-duchemin-psychologue.fr/sommeil/
+Titre : Sommeil et cauchemars : retrouver des nuits plus apaisées
+
+# Sommeil
+
+Comprendre le sommeil et ses troubles, pour retrouver des nuits plus apaisées
+
+Indissociables d’une bonne santé mentale, les troubles du sommeil peuvent être à la fois un symptôme et un facteur aggravant de l’anxiété et de la dépression. Le sommeil garantit la récupération aussi bien physique que mentale.
+
+Prendre rendez-vous
+
+## Qu’est-ce que le sommeil ?
+
+Le sommeil est un état physiologique de repos, caractérisé par la baisse de la vigilance, le ralentissement de l’organisme, et la diminution progressive du tonus musculaire. Tout comme l’alimentation, il fait partie des besoins physiologiques fondamentaux. Il a pour fonction la récupération à la fois physique, psychologique et intellectuelle.
+
+Le sommeil est constitué de plusieurs cycles successifs (entre 3 et 6) qui durent chacun de 60 à 120 minutes (Inserm, 2017). Chaque cycle comporte 3 phases principales :
+
+- le sommeil lent léger : un état entre la veille et le sommeil, où l’on peut encore se réveiller facilement ;
+
+- le sommeil lent profond : la phase du sommeil réparateur, où l’on récupère le plus de la fatigue ;
+
+- le sommeil paradoxal : le temps des rêves, plus fréquent en deuxième partie de nuit.
+
+### Le rôle du sommeil profond et du sommeil paradoxal
+
+Le sommeil lent profond est le temps de la récupération physique. Il joue aussi un rôle important dans la consolidation de la mémoire : ce qui a été appris dans la journée y est réactivé (Rasch & Born, 2013). Il est surtout présent en première moitié de nuit.
+
+Le sommeil paradoxal joue un rôle important dans l’acquisition de la mémoire des émotions (Inserm, 2017). Il pourrait aussi stabiliser les souvenirs remaniés pendant le sommeil profond (Rasch & Born, 2013). Il est surtout présent en fin de nuit : écourter ses nuits le réduit donc particulièrement.
+
+Schéma : une nuit compte 3 à 6 cycles de 60 à 120 minutes chacun. Le sommeil lent profond domine le début de nuit, le sommeil paradoxal la fin.
+
+## Pourquoi le sommeil compte
+
+Plus nous manquons de sommeil, plus nous devenons fatigués, irritables et stressés. Il est donc important de prendre soin de son sommeil pour prendre soin de soi. Un manque de sommeil peut entraîner une somnolence dans la journée, des troubles de l’attention, des difficultés d’apprentissage et de mémorisation, ou des difficultés à réguler l’humeur et le stress.
+
+Pour un adulte, le repère est d’au moins 7 heures par nuit (Watson et al., 2015), avec des besoins variables d’une personne à l’autre. Un bon indicateur d’un sommeil réparateur est le réveil spontané sans sentiment de fatigue, avec le sentiment d’être en forme et reposé.
+
+## Les insomnies
+
+L’insomnie est le trouble du sommeil le plus fréquent : environ 15 % à 20 % des adultes en France en souffrent (Inserm, 2017). Certaines insomnies sont temporaires, d’autres deviennent chroniques (au-delà de 3 mois, plusieurs fois par semaine).
+
+- L’insomnie d’endormissement : une difficulté à s’endormir, au-delà de 30 minutes après le coucher, souvent associée à des préoccupations anxieuses.
+
+- Les réveils répétés : en milieu de nuit, avec une difficulté à se rendormir.
+
+- Le réveil précoce : avec une impossibilité à se rendormir. Il est fortement associé à un trouble dépressif, dont il est parfois le premier signe.
+
+Elle peut être favorisée par le stress, l’anxiété, la dépression, les excitants, l’alcool, les écrans avant le coucher, des douleurs, des nuisances (bruit, lumière, température) ou des horaires irréguliers. La peur de ne pas dormir peut ensuite l’entretenir.
+
+Prendre rendez-vous
+
+## L’hypersomnie
+
+À l’inverse de l’insomnie, l’hypersomnie se manifeste par un besoin excessif de sommeil et une somnolence dans la journée, malgré un temps de sommeil suffisant. La somnolence excessive toucherait environ 5 % des adultes (Inserm, 2017) ; les formes d’origine centrale, elles, sont rares.
+
+Elle peut avoir de nombreuses causes : une dette de sommeil, un épuisement, l’arrêt d’un stimulant, certains médicaments, l’alcool ou des drogues, une maladie (par exemple l’hypothyroïdie ou une maladie neurologique).
+
+Parmi les troubles associés à une somnolence excessive, les plus fréquents sont les troubles de santé mentale, en particulier la dépression. Le lien est complexe et peut jouer dans les deux sens (Dauvilliers et al., 2013). En clinique, une hypersomnie peut ainsi parfois masquer une dépression : elle mérite d’en parler à un médecin.
+
+## Les autres troubles à faire évaluer par un médecin
+
+- L’apnée du sommeil : des arrêts répétés de la respiration pendant le sommeil, souvent avec des ronflements, qui entraînent une fatigue dans la journée. Elle est plus fréquente avec l’âge et le surpoids, et augmente le risque cardiovasculaire (Inserm, 2017).
+
+- Le syndrome des jambes sans repos : un besoin irrépressible de bouger les jambes, surtout le soir et la nuit, qui gêne l’endormissement. Une carence en fer peut être en cause.
+
+- La narcolepsie : une maladie rare, avec des endormissements irrépressibles dans la journée, parfois des pertes brutales de tonus musculaire déclenchées par une émotion (cataplexie).
+
+- Les troubles du rythme circadien : un décalage de l’horloge biologique, avec un coucher très retardé ou très avancé.
+
+- Les parasomnies : somnambulisme, terreurs nocturnes, agitation pendant le sommeil paradoxal (qui peut être liée à une maladie neurologique), paralysies du sommeil.
+
+## Encadré : et les cauchemars ?
+
+Les cauchemars amènent à un état d’éveil avec une détresse émotionnelle ou un état anxieux. Ils sont souvent causés par un état de stress ou d’anxiété. Ils sont très fréquents en cas de trouble de stress post-traumatique : jusqu’à 80 % des personnes concernées (Morgenthaler et al., 2018).
+
+Un accompagnement psychothérapeutique est recommandé. La méthode par exposition au rêve effrayant par écrit peut être efficace : écrire le cauchemar tel qu’il s’est produit, puis le réécrire en changeant positivement son déroulé et son dénouement. Ensuite, visualiser cette nouvelle version sur plusieurs jours (10 à 20 minutes par jour). C’est la répétition d’imagerie mentale, recommandée par l’Académie américaine de médecine du sommeil (Morgenthaler et al., 2018). Après un événement traumatique, faites-le avec un·e professionnel·le.
+
+## L’agenda du sommeil
+
+Il permet de comprendre pourquoi nous n’avons pas le sentiment de bien récupérer. On y note les horaires de coucher et de lever, les réveils nocturnes, les siestes, la somnolence, les traitements éventuels et la qualité du sommeil au réveil, sur 15 jours au minimum. Fiche « Mon agenda du sommeil », à imprimer.
+
+Prendre rendez-vous
+
+## Des conseils pour mieux dormir
+
+- Définir des heures de lever et de coucher régulières, même le week-end.
+
+- S’exposer à la lumière dans la journée, et tamiser la lumière le soir.
+
+- Se ménager un temps de « décompression » entre le travail ou les études et la soirée.
+
+- Noter ses préoccupations et préparer le lendemain en début de soirée, pour diminuer la charge mentale.
+
+- Limiter les écrans, notamment 1 h 30 avant le coucher.
+
+- Pratiquer une activité physique régulière, plutôt plusieurs heures avant le coucher.
+
+- Éviter les excitants après 14 h ou 15 h, ainsi que les repas copieux et l’alcool le soir.
+
+- Garder une chambre accueillante, entre 17 et 19 °C, et réserver le lit au sommeil et à la détente.
+
+- Respecter les premiers signes d’endormissement : paupières lourdes, bâillements, frissons.
+
+Ces conseils aident, mais ne suffisent pas à eux seuls à traiter une insomnie installée (Riemann et al., 2023).
+
+## Quand le sommeil ne vient pas
+
+- Se lever et faire une activité calme, plutôt que de tourner en rond.
+
+- Ne pas se « forcer » à dormir : cela augmente la vigilance.
+
+- Éviter de regarder l’heure, ce qui entretient la peur de ne pas dormir.
+
+- Se recoucher aux premiers signes de somnolence.
+
+## Quand consulter un médecin
+
+Consulter un médecin aide à déterminer la ou les causes d’un trouble du sommeil. C’est important en cas de somnolence dans la journée ou de besoin de dormir beaucoup plus qu’à l’habitude, de ronflements bruyants avec pauses respiratoires, d’endormissements soudains, d’un besoin irrépressible de bouger les jambes, de comportements inhabituels pendant la nuit, ou d’une insomnie qui dure. Avec une somnolence, prudence au volant : parlez-en sans attendre.
+
+## Mon accompagnement
+
+La thérapie cognitive et comportementale de l’insomnie (TCC-I) est le traitement recommandé en première intention (Riemann et al., 2023). Je m’appuie sur les outils des TCC : je vous aide à mieux réguler vos émotions, votre stress, votre hygiène de vie et votre sommeil.
+
+Prendre rendez-vous
+
+## Questions fréquentes
+
+- ### Faut-il absolument dormir 8 heures ?
+Le repère pour un adulte est d’au moins 7 heures. Il convient d’évaluer son propre rythme, grâce à l’agenda du sommeil, et le temps nécessaire pour se sentir reposé.
+
+- ### Comment évaluer mon rythme de sommeil ?
+Remplissez l’agenda du sommeil pendant 15 jours à un mois : horaires de coucher et de lever, réveils, siestes, somnolence et forme dans la journée. Il aide à repérer ce qui favorise votre sommeil et ce qui le perturbe, et peut être apporté en consultation : fiche « Mon agenda du sommeil », à imprimer.
+
+- ### Puis-je faire la sieste ?
+Oui, courte (20 minutes au maximum) et avant 15 h. Elle est à éviter en cas d’insomnie.
+
+Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière révision : décembre 2026.
+
+## Sources
+
+- Cungi, C. (2006). Savoir gérer son stress en toutes circonstances. Retz.
+
+- Dauvilliers, Y., Lopez, R., Ohayon, M., & Bayard, S. (2013). Hypersomnia and depressive symptoms: Methodological and clinical aspects. BMC Medicine, 11, 78. https://doi.org/10.1186/1741-7015-11-78
+
+- Inserm. (2017, 7 août ; mise à jour le 8 novembre 2024). Sommeil. https://www.inserm.fr/dossier/sommeil
+
+- Morgenthaler, T. I., Auerbach, S., Casey, K. R., Kristo, D., Maganti, R., Ramar, K., Zak, R., & Kartje, R. (2018). Position paper for the treatment of nightmare disorder in adults: An American Academy of Sleep Medicine position paper. Journal of Clinical Sleep Medicine, 14(6), 1041–1055. https://doi.org/10.5664/jcsm.7178
+
+- Morin, C. M. (2021). Vaincre les ennemis du sommeil (nouvelle éd.). Éditions de l’Homme.
+
+- Poirot, I., & Schröder, C. M. (Dirs.). (2016). Sommeil, rythmes et psychiatrie. Dunod.
+
+- Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012
+
+- Riemann, D., Espie, C. A., Altena, E., Arnardottir, E. S., Baglioni, C., Bassetti, C. L. A., Bastien, C., Berzina, N., Bjorvatn, B., Dikeos, D., Dolenc Groselj, L., Ellis, J. G., Garcia-Borreguero, D., Geoffroy, P. A., Gjerstad, M., Gonçalves, M., Hertenstein, E., Hoedlmoser, K., Hion, T., … Spiegelhalder, K. (2023). The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. Journal of Sleep Research, 32(6), e14035. https://doi.org/10.1111/jsr.14035
+
+- Service universitaire de Santé Étudiante. (2024). Le guide du sommeil : pour bien réussir sa vie étudiante. Université de Picardie Jules Verne.
+
+- Watson, N. F., Badr, M. S., Belenky, G., Bliwise, D. L., Buxton, O. M., Buysse, D., Dinges, D. F., Gangwisch, J., Grandner, M. A., Kushida, C., Malhotra, R. K., Martin, J. L., Patel, S. R., Quan, S. F., & Tasali, E. (2015). Joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society on the recommended amount of sleep for a healthy adult: Methodology and discussion. Journal of Clinical Sleep Medicine, 11(8), 931–952. https://doi.org/10.5664/jcsm.4950
