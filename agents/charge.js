@@ -20,5 +20,12 @@
     document.head.appendChild(m);
   });
   if (!("modelContext" in document)) return;
+  // Le navigateur ne déclare un formulaire annoté qu'une fois WebMCP allumé : la page ayant été lue avant les jetons,
+  // l'attribut est reposé ici (mesuré dans Chrome et Edge le 16/12/2026).
+  document.querySelectorAll("form[toolname]").forEach(function (f) {
+    var nom = f.getAttribute("toolname");
+    f.removeAttribute("toolname");
+    f.setAttribute("toolname", nom);
+  });
   import("/agents/outils.mjs").then(function (m) { return m.demarrer(); }).catch(function () {});
 })();
