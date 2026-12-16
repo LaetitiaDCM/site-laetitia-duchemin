@@ -1,6 +1,6 @@
 # Laetitia Duchemin — Psychologue clinicienne intégrative : texte intégral du site
 
-> Version complète de llms.txt : texte principal des 54 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 15 décembre 2026.
+> Version complète de llms.txt : texte principal des 54 pages du site laetitia-duchemin-psychologue.fr, tel que publié. Tarifs et informations à jour au 16 décembre 2026.
 
 ---
 
@@ -151,7 +151,7 @@ Deux guides gratuits que j'ai rédigés pour le Service universitaire de Santé 
 
 #### Le guide du sommeil
 
-Comprendre le sommeil et ses troubles, avec des conseils concrets pour mieux dormir. Coécrit avec Clément Busin (SSE UPJV, édition 2024).
+Comprendre le sommeil et ses troubles, avec des conseils concrets pour mieux dormir. SSE UPJV, édition 2024.
 Télécharger le PDF
 
 #### Le guide de gestion du stress et de l'anxiété
