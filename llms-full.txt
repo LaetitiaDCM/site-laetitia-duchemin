@@ -7885,6 +7885,50 @@ Les cinq besoins décrits par Jeffrey Young et des idées concrètes pour en pre
 
 Télécharger l'affiche (PDF)
 
+## La suradaptation relationnelle
+
+La suradaptation relationnelle, c’est ajuster sans cesse ce que l’on dit, ce que l’on fait, parfois ce que l’on ressent, aux attentes de l’autre, au point de ne plus très bien savoir ce que l’on veut soi-même. La personne répond aux besoins des autres en oubliant ou en mettant de côté les siens. Elle se met constamment au second plan. Sa propre existence est assujettie à l’autre. Ce n’est pas un diagnostic. S’adapter fait partie de toute relation ; la difficulté apparaît quand cela devient automatique et se fait à ses dépens.
+
+### Comment la reconnaître
+
+- Dire oui avant même de s’être demandé si l’on en avait envie.
+
+- Guetter l’humeur de l’autre et s’y ajuster.
+
+- Taire un désaccord pour préserver le lien et éviter le conflit.
+
+- Se sentir responsable de ce que l’autre ressent, s’excuser souvent.
+
+- Se sentir épuisé·e, vide ou en colère après coup.
+
+### Ce que la recherche observe
+
+La recherche étudie une notion proche, le « silence de soi » (self-silencing), issue des travaux de Dana Jack : taire ses pensées et ses émotions, faire passer les besoins des autres avant les siens et se juger selon des critères extérieurs, pour préserver une relation et éviter le conflit ou la perte. Décrit d’abord chez les femmes, il concerne aussi les hommes. Il apparaît surtout dans des relations marquées par le conflit, les inégalités de pouvoir ou le manque de réciprocité, et il est associé à la dépression (Jack et al., 2026).
+
+En thérapie des schémas, deux notions s’en rapprochent : l’assujettissement et le sacrifice de soi (Young et al., 2003).
+
+### D’où elle vient
+
+Elle s’installe souvent tôt, quand s’adapter était la façon la plus sûre de garder le lien (voir les styles d’attachement et le trauma complexe).
+
+Dans le trauma relationnel, on peut la rapprocher d’une stratégie de soumission : céder, s’effacer, pour que la menace s’apaise. En clinique, on la retrouve aussi avec un style d’attachement désorganisé, où certains enfants apprennent à prendre soin de leur parent pour rendre la relation plus prévisible (voir l’attachement désorganisé).
+
+### Revenir à soi et poser ses limites
+
+- Marquer un temps avant de répondre : « Je te réponds demain. »
+
+- Se demander : « Et moi, de quoi ai-je envie ? De quoi ai-je besoin ? »
+
+- Repérer dans le corps le moment où l’on se crispe, où le souffle se retient.
+
+- S’octroyer du temps pour soi, prendre soin de soi, faire des activités qui vous animent.
+
+- Commencer par des situations sans grand enjeu, puis s’appuyer sur la méthode DESC.
+
+Si dire non vous met en danger, vous adapter vous protège : ne vous forcez pas, et faites-vous accompagner (voir l’emprise). En cas d’urgence, appelez le 17 ou le 112. Le 3919 (Violences Femmes Info) est gratuit, anonyme et accessible 24 h/24.
+
+Prendre rendez-vous
+
 ## Poser une limite : la méthode DESC
 
 Pour exprimer une demande ou poser une limite sans agresser ni s'effacer, la méthode DESC propose quatre étapes :
@@ -7945,6 +7989,12 @@ C'est possible, surtout au début, quand l'entourage n'a pas l'habitude. Sa réa
 
 Oui. L'affirmation de soi se travaille par la pratique régulière, en commençant par des situations peu chargées émotionnellement.
 
+-
+
+### Quelle différence entre gentillesse et suradaptation ?
+
+La gentillesse se choisit. La suradaptation s’impose, souvent avec la peur de ce qui arriverait si l’on disait non.
+
 ## Sources
 
 - Alberti, R. E., & Emmons, M. L. (2017). Your Perfect Right: Assertiveness and Equality in Your Life and Relationships (10e éd.). Oakland : Impact Publishers.
@@ -7952,6 +8002,8 @@ Oui. L'affirmation de soi se travaille par la pratique régulière, en commença
 - Bower, S. A., & Bower, G. H. (1976). Asserting Yourself: A Practical Guide for Positive Change. Reading : Addison-Wesley. (méthode DESC)
 
 - Fensterheim, H., & Baer, J. (1975). Don't Say Yes When You Want to Say No: How Assertiveness Training Can Change Your Life. New York : David McKay.
+
+- Jack, D. C., Brody, L. R., & Sikov, J. (2026). Advancing the next generation of research on self-silencing and depression: A narrative review and synthesis of three decades of research. Sex Roles, 92, article 7. https://doi.org/10.1007/s11199-025-01637-8
 
 - Young, J. E., Klosko, J. S., & Weishaar, M. E. (2003). Schema Therapy: A Practitioner's Guide. New York : Guilford Press.
 
