@@ -21,11 +21,15 @@
   });
   if (!("modelContext" in document)) return;
   // Le navigateur ne déclare un formulaire annoté qu'une fois WebMCP allumé : la page ayant été lue avant les jetons,
-  // l'attribut est reposé ici (mesuré dans Chrome et Edge le 16/12/2026).
+  // l'attribut est reposé ici (mesuré dans Chrome et Edge le 16/12/2026). Hors de la page, sauf si quelqu'un s'en sert :
+  // reposé sur place, Chrome note un schéma sans nom et PageSpeed tombe de 100 à 80.
   document.querySelectorAll("form[toolname]").forEach(function (f) {
-    var nom = f.getAttribute("toolname");
+    var nom = f.getAttribute("toolname"), parent = f.parentNode, suite = f.nextSibling;
+    var libre = !f.contains(document.activeElement);
+    if (libre) f.remove();
     f.removeAttribute("toolname");
     f.setAttribute("toolname", nom);
+    if (libre) parent.insertBefore(f, suite);
   });
   import("/agents/outils.mjs").then(function (m) { return m.demarrer(); }).catch(function () {});
 })();
