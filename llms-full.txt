@@ -3171,7 +3171,6 @@ Prendre rendez-vous
 - Repérer le déclencheur : un message sans réponse, un changement de ton.
 
 - Revenir au présent : « Ici et maintenant, cette personne n'est pas celle d'avant. » (voir la mémoire traumatique)
-- Prendre soin de ses nuits : voir Sommeil et cauchemars.
 
 - Calmer le corps avant d'agir : respirer par le nez en allongeant l'expiration, sentir ses appuis.
 
@@ -6067,6 +6066,7 @@ Prendre rendez-vous
 - Faire l'opposé : quand l'esprit imagine le pire, imaginez le meilleur scénario possible.
 
 - Revenir au présent : l'anxiété se tourne vers l'avenir, les sens ramènent à l'instant (voir l'ancrage 5-4-3-2-1).
+- Prendre soin de ses nuits : voir Sommeil et cauchemars.
 
 ### Exercices de respiration
 
@@ -8506,8 +8506,6 @@ Consulter un médecin aide à déterminer la ou les causes d’un trouble du som
 
 La thérapie cognitive et comportementale de l’insomnie (TCC-I) est le traitement recommandé en première intention de l’insomnie chronique (Riemann et al., 2023). Je m’appuie sur les outils des TCC : je vous aide à mieux réguler vos émotions, votre stress, votre hygiène de vie et votre sommeil.
 
-Consultation : 1 h, 70 €, en ligne.
-
 Prendre rendez-vous
 
 ## Questions fréquentes
@@ -8545,3 +8543,7 @@ Rédigé par Laetitia Duchemin, psychologue clinicienne intégrative. Dernière 
 - Service universitaire de Santé Étudiante. (2024). Le guide du sommeil : pour bien réussir sa vie étudiante. Université de Picardie Jules Verne.
 
 - Watson, N. F., Badr, M. S., Belenky, G., Bliwise, D. L., Buxton, O. M., Buysse, D., Dinges, D. F., Gangwisch, J., Grandner, M. A., Kushida, C., Malhotra, R. K., Martin, J. L., Patel, S. R., Quan, S. F., & Tasali, E. (2015). Joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society on the recommended amount of sleep for a healthy adult: Methodology and discussion. Journal of Clinical Sleep Medicine, 11(8), 931–952. https://doi.org/10.5664/jcsm.4950
+
+Consultation : 1 h, 70 €, en ligne.
+
+Réserver en ligne
