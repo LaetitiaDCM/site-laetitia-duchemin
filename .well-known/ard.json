@@ -1,0 +1,39 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Laetitia Duchemin, psychologue en ligne",
+    "documentationUrl": "https://laetitia-duchemin-psychologue.fr"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:laetitia-duchemin-psychologue.fr:mcp:site",
+      "displayName": "Laetitia Duchemin, psychologue en ligne",
+      "type": "application/mcp-server-card+json",
+      "url": "https://laetitia-duchemin-psychologue.fr/mcp/server-card",
+      "description": "Infos pratiques, pages par thème, fiches d'exercices et numéros d'urgence publiés sur le site.",
+      "version": "1.0.0",
+      "tags": [
+        "psychology",
+        "mental-health",
+        "france"
+      ],
+      "capabilities": [
+        "numeros_urgence",
+        "infos_pratiques",
+        "pages_par_theme",
+        "exercices_par_besoin"
+      ],
+      "representativeQueries": [
+        "tarif d'une séance avec une psychologue en ligne",
+        "exercice de respiration pour une crise d'angoisse",
+        "comprendre la dépendance affective",
+        "se faire rembourser une consultation de psychologue en visio"
+      ],
+      "metadata": {
+        "schemaOrgType": "Psychologist",
+        "areaServed": "France",
+        "languages": "fr"
+      }
+    }
+  ]
+}
