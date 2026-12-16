@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" href="/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Hypervigilance : quand le corps reste en alerte — L. Duchemin</title>
 <meta name="description" content="Hypervigilance : pourquoi on sursaute facilement, pourquoi le monde paraît dangereux, toujours sur le qui-vive. Comprendre et apaiser son système nerveux.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -118,6 +121,13 @@
 @font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/jost-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/jost-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Pinyon Script';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/pinyon-script-latin-400-normal.woff2) format('woff2')}
+/* Polices de secours calées sur la largeur des vraies polices (16/12/2026) : le texte garde ses retours à la ligne quand la vraie police arrive. */
+@font-face{font-family:"Cormorant Secours";font-style:normal;src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif");size-adjust:96.8%;ascent-override:95.6%;descent-override:29.7%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
+@font-face{font-family:"Cormorant Secours";font-style:italic;src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT"),local("Liberation Serif Italic");size-adjust:86.5%;ascent-override:106.9%;descent-override:33.2%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
+@font-face{font-family:"Cormorant Secours Android";font-style:normal;src:local("Noto Serif"),local("NotoSerif");size-adjust:81.5%;ascent-override:113.5%;descent-override:35.3%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
+@font-face{font-family:"Cormorant Secours Android";font-style:italic;src:local("Noto Serif Italic"),local("NotoSerif-Italic");size-adjust:76%;ascent-override:121.7%;descent-override:37.8%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
+@font-face{font-family:"Jost Secours";src:local("Arial"),local("ArialMT"),local("Liberation Sans");size-adjust:95%;ascent-override:112.6%;descent-override:39.5%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
+@font-face{font-family:"Jost Secours Android";src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:95.8%;ascent-override:111.7%;descent-override:39.1%;line-gap-override:0%;unicode-range:U+0-FF,U+152-153,U+2010-2027,U+2039-203A,U+20AC}
 :root{
   --logo:url(/logo-96.webp);
   --gold:#d9a648; --gold-soft:#ecd096; --gold-deep:#7d5a16;
@@ -125,8 +135,8 @@
   --bg:#f7f3ec; --surface:#fffdf9; --ink:#1d1b3b; --muted:#4a476a;
   --c-lav:#ece6f5; --c-sky:#e1eaf6; --c-sand:#f3ecd8;
   --line:rgba(42,15,79,.16); --link:#0f2a86; --heading:#14206b;
-  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
-  --sans:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --serif:"Cormorant Garamond","Cormorant Secours","Cormorant Secours Android","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Jost","Jost Secours","Jost Secours Android","Avenir Next","Segoe UI",system-ui,sans-serif;
   --script:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
@@ -358,7 +368,7 @@ footer details p{margin:.7rem 0 0;max-width:72ch}
 .crumbs a{color:var(--gold-soft)}
 .subhero h1{font-weight:400;font-size:clamp(2.4rem,6vw,4rem);letter-spacing:.14em;color:var(--gold-soft)}
 .subhero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--gold);margin:.4rem 0 0}
-.subhero .lede{font-size:1.1rem;line-height:1.75;color:#eee9fb;max-width:64ch;margin:0 0 1.6rem}
+.subhero .lede{font-size:1.1rem;line-height:1.75;color:#eee9fb;max-width:38.4em;margin:0 0 1.6rem}
 .prose{padding-block:clamp(2.6rem,6vw,4.5rem)}
 .prose .wrap{max-width:820px}
 .prose h2{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--heading);margin:2.6rem 0 .8rem}
