@@ -455,6 +455,8 @@ figure figcaption a{padding-block:.7rem}
 #dd-approche li:not(:first-child)>a.dd-main{border-top:1px solid rgba(236,208,150,.16);margin-top:.3rem;padding-top:.7rem}
 @media (min-width:1440px){.nav .nav-top{gap:1.2rem}.nav .dd-btn,.nav .nav-plain a{font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.nav .dd-panel,.nav .dd-caret{transition:none}}
+@media (min-width:1280px){.site-header .bar{gap:1.5rem;padding-right:max(0px,min(4rem,100vw - 1360px))}.nav .nav-top{gap:.8rem}.nav .dd-btn,.nav .nav-plain a{font-size:.86rem}} /* place pour « Hygiène de vie » (17/12/2026) */
+@media (min-width:1280px) and (max-width:1439px){.site-header .bar{gap:1rem}.nav .nav-top{gap:.5rem}.nav .dd-btn,.nav .nav-plain a{font-size:.82rem}}
 </style>
 <link rel="stylesheet" href="/assistant/accueil-guide.css?v=7bd6f95fac">
 </head>
@@ -487,6 +489,7 @@ figure figcaption a{padding-block:.7rem}
           <ul class="dd-panel" id="dd-attachement">
             <li><a href="/styles-d-attachement/" class="dd-main">Styles d'attachement</a></li>
             <li><a href="/difficultes-relationnelles/">Difficultés relationnelles</a></li>
+            <li><a href="/trahison-infidelite/">Trahison et infidélité</a></li>
             <li><a href="/test-style-d-attachement/">Test du style d'attachement</a></li>
             <li><a href="/attachement-secure/" aria-current="page">Attachement sécure</a></li>
             <li><a href="/attachement-anxieux/">Attachement anxieux</a></li>
@@ -508,8 +511,9 @@ figure figcaption a{padding-block:.7rem}
             <li><a href="/fenetre-de-tolerance/">Fenêtre de tolérance</a></li>
             <li><a href="/anxiete/">Anxiété</a></li>
             <li><a href="/crise-d-angoisse/">Crise d'angoisse</a></li>
+            <li><a href="/depression/">Dépression</a></li>
+            <li><a href="/burn-out/">Burn-out</a></li>
             <li><a href="/hypersensibilite/">Hypersensibilité</a></li>
-            <li><a href="/sommeil/">Sommeil</a></li>
           </ul>
         </li>
         <li class="dd">
@@ -529,6 +533,14 @@ figure figcaption a{padding-block:.7rem}
             <li><a href="/addictions/" class="dd-main">Addictions</a></li>
             <li><a href="/alcool/">Alcool</a></li>
             <li><a href="/pornographie-comportements-sexuels-compulsifs/">Pornographie et compulsions sexuelles</a></li>
+          </ul>
+        </li>
+        <li class="dd">
+          <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-hygiene">Hygiène de vie<span class="dd-caret" aria-hidden="true"></span></button>
+          <ul class="dd-panel" id="dd-hygiene">
+            <li><a href="/sommeil/">Sommeil</a></li>
+            <li><a href="/activite-physique/">Activité physique</a></li>
+            <li><a href="/alimentation-sante-mentale/">Alimentation et santé mentale</a></li>
           </ul>
         </li>
         <li class="dd">
