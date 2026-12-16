@@ -9,7 +9,10 @@
  * Sans WebMCP, ce fichier s'arrête là : rien d'autre n'est téléchargé.
  */
 (function () {
-  var JETONS = [];
+  var JETONS = [
+    "AiX8tWM699eVpyYPzbrwUBMYM9ej3u0EFFNP66G+VaFO+jnd85wXoV9GJ+r/QQCxkVypfL7vugGPB4tl9EdZEg8AAABgeyJvcmlnaW4iOiJodHRwczovL2xhZXRpdGlhLWR1Y2hlbWluLXBzeWNob2xvZ3VlLmZyOjQ0MyIsImZlYXR1cmUiOiJXZWJNQ1AiLCJleHBpcnkiOjE4MDYzNjQ4MDB9" /* Chrome, jusqu'au 30/03/2027 */,
+    "A8tWspuHKGo7y/v4gqfHT6ZwfMfr2pz4Vr55jS9HFLIGq9d7RxEa39Xh3Xj+Cwn9qDlCmeZ3n5IDIRwPE/iFpfEAAABgeyJvcmlnaW4iOiJodHRwczovL2xhZXRpdGlhLWR1Y2hlbWluLXBzeWNob2xvZ3VlLmZyOjQ0MyIsImZlYXR1cmUiOiJXZWJNQ1AiLCJleHBpcnkiOjE4MDEzMDQ0NjV9" /* Edge, jusqu'au 30/01/2027 */
+  ];
   JETONS.forEach(function (jeton) {
     var m = document.createElement("meta");
     m.httpEquiv = "origin-trial";
