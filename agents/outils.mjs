@@ -14,7 +14,7 @@ const SUJETS = [
   "Tarifs et durée", "Nouvelle demande", "Premier rendez-vous", "Une séance en ligne", "Remboursement",
   "Application à installer ?", "Depuis l'étranger", "Enfants et adolescents", "La LI-ICV",
 ];
-const THEMES = ["Relations et attachement", "Trauma et corps", "Émotions", "Estime de soi", "Dépendances", "Comment je travaille"];
+const THEMES = ["Relations et attachement", "Trauma et corps", "Émotions", "Estime de soi", "Dépendances", "Hygiène de vie", "Comment je travaille"];
 const BESOINS = [
   "Crise d'angoisse ou de panique", "Anxiété et stress", "Émotions", "Estime de soi", "Relations et attachement",
   "Trauma et dissociation", "Changer une habitude", "Sommeil", "Avec un enfant",
