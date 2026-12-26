@@ -358,6 +358,25 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .tr-bloc .confirm{scroll-margin-bottom:170px}
 @media print{#printArea.trp{font-size:9pt}#printArea.trp header{margin-bottom:4pt}#printArea.trp p{margin:4pt 0 0}#printArea.trp p.urgp{margin-top:18pt}#printArea.trp li{overflow-wrap:anywhere}#printArea.trp ul{margin:0;padding-left:14pt}#printArea.trp .blank{border-bottom:.6pt solid #cfc4ae;height:14pt;margin:0}#printArea.trp h2.pt{margin:8pt 0 2pt;break-after:avoid}}
 #printArea{display:none}
+.res-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.res-it{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:8px 10px;scroll-margin-top:12px}
+.res-head{display:flex;align-items:center;gap:8px}
+.res-n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;font-weight:500;font-size:.92rem}
+.res-tog{flex:1;min-width:0;min-height:44px;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;padding:6px 2px;display:flex;flex-direction:column;gap:2px}
+.res-tog b{font-family:var(--serif);font-size:1.2rem;font-weight:600;line-height:1.15;overflow-wrap:anywhere}.res-tog span{font-size:.8rem;color:var(--muted)}
+.res-mv{display:flex;flex:0 0 auto}.res-mv button{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:1.2rem;cursor:pointer;border-radius:10px}.res-mv button:disabled{opacity:.3;cursor:default}
+.res-body{display:flex;flex-direction:column;gap:6px;padding:6px 4px 4px}
+.res-l{font-size:.86rem;font-weight:500;margin-top:6px}
+.res-in{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;min-height:46px;resize:none;overflow:hidden;box-sizing:border-box}
+.res-body .help{margin:2px 0 4px;font-size:.84rem;color:var(--muted)}
+.res-body .range{margin-top:8px}.res-body .range input{min-height:44px}
+.res-go{font-size:.88rem;margin:8px 0 0;display:flex;flex-direction:column;align-items:flex-start}.res-go span{color:var(--muted)}.res-go .linkbtn{display:inline-flex;align-items:center;min-height:44px;padding:0;font-size:.9rem;color:var(--ink);text-align:left}
+.res-ideas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.res-ideas li{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 12px}
+.res-ideas li>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.res-ideas b{font-weight:500}.res-ideas li>div span{font-size:.82rem;color:var(--muted)}
+.res-ideas .btn{flex:0 0 auto;padding:8px 16px;min-height:46px;font-size:.9rem}
+.res-ok{flex:0 0 auto;font-size:.8rem;color:var(--gold-deep);max-width:7em;text-align:center}
+@media print{#printArea.resp .rp{break-inside:avoid;border-top:.6pt solid #cfc4ae;padding-top:4pt;margin-top:6pt}#printArea.resp h2.pt small{font:400 8pt var(--sans);color:#56537a;margin-left:6pt}#printArea.resp .blank{display:block;border:0;border-bottom:.6pt dotted #8b84a8;height:18pt;margin:0}#printArea.resp header p{margin:0;color:#56537a}}
 @media print{
   @page{size:A4 landscape;margin:12mm}
   html,body{height:auto!important;min-height:0!important}
@@ -533,6 +552,7 @@ var GL={
  situ:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
  decl:'<path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16v.5"/>',
  som:'<path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/>',
+ res:'<path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/>',
  pos:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>'
 };
 function gl(k,cls){return '<span class="gl'+(cls?' '+cls:'')+'" aria-hidden="true"><svg viewBox="0 0 24 24">'+GL[k]+'</svg></span>'}
@@ -705,6 +725,7 @@ function vAccueil(){
    '<div class="hello"><h1 class="h1">'+hello()+'</h1><p>'+esc(d.charAt(0).toUpperCase()+d.slice(1))+'</p></div>'+
    installHTML()+'<button type="button" class="calm" data-tab="sos">'+RINGS+'<h2>Besoin de vous apaiser maintenant ?</h2><p>Trois outils pour faire baisser l’intensité, et les numéros d’urgence.</p><span class="go">Y aller</span></button>'+
    '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
+   (resSaison()?'<button type="button" class="tr-card" data-tab="resolutions">'+gl('res','c-test')+'<span><b>Mes résolutions '+resYear()+'</b><span>Un plan d’action pour chacune, classé par priorité</span></span></button>':'')+
    (window.AVENT?AVENT.html():'')+
    secH('Écouter','ecouter')+'<ul class="rail">'+DATA.tracks.map(trackCard).join('')+'</ul>'+
    secH('Mon carnet','carnet',last?'Mes pages':'')+'<div class="rail tools">'+TOOLS.map(function(o){return toolCard(o,1)}).join('')+'</div>'+
@@ -751,6 +772,7 @@ function vCarnet(){
   var nb=c.entries.filter(function(e){return !e.ex}).length;
   return '<section class="view"><div class="nb-cover"><img src="/logo-260.webp" alt="" width="170" height="170"><p class="lab">Laetitia Duchemin · psychologue</p><h1>Mon carnet</h1><p>'+(nb?nb+' page'+(nb>1?'s':'')+' écrite'+(nb>1?'s':'')+'. ':'')+'Votre trousse de secours et quatre outils à remplir pas à pas, à votre rythme.</p></div>'+
    '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
+   '<button type="button" class="tr-card" data-tab="resolutions">'+gl('res','c-test')+'<span><b>Mes résolutions '+resYear()+'</b><span>Un plan d’action pour chacune, classé par priorité</span></span></button>'+
    secH('Une nouvelle page')+'<div class="tabs4">'+TOOLS.map(function(o){return '<button type="button" class="divider" data-new="'+o.k+'"><span class="ong o-'+o.k+'">'+esc({beck:'Situation',decl:'Déclencheurs',som:'Sommeil',pos:'Moments positifs'}[o.k])+'</span><b>'+esc(o.t)+'</b><span class="d">'+esc(o.d)+'</span><span class="plus">+ Écrire</span></button>'}).join('')+'</div>'+
    '<div class="private">'+ICON_LOCK+'<span>Vos notes restent sur ce téléphone. Rien n’est envoyé automatiquement, ni à moi ni à personne. Vous choisissez ce que vous imprimez ou m’envoyez avant un rendez-vous.</span></div>'+
    (c.entries.length?secH('Mes pages')+(kinds.length>1?'<div class="chips" role="group" aria-label="Filtrer mes pages"><button type="button" class="chip" data-fk="" aria-pressed="'+(!fk)+'">Tout</button>'+kinds.map(function(k){return '<button type="button" class="chip" data-fk="'+k+'" aria-pressed="'+(fk===k)+'">'+esc(KLAB[k])+'</button>'}).join('')+'</div>':'')+
@@ -810,6 +832,155 @@ function trPrint(){
   try{window.print()}catch(e){}
 }
 addEventListener('resize',function(){if(state.tab==='trousse') trGrow()});
+
+/* ---------- mes résolutions : une liste personnalisable, un plan pour chacune, gardée sur l'appareil ---------- */
+var RES_IDEES=[
+ {id:'sommeil',t:'Mieux dormir',pq:"Le sommeil aide à réguler les émotions, la concentration et l’énergie. Quelques habitudes régulières peuvent l’aider, sans chercher la nuit parfaite.",
+  pas:"Me lever à la même heure trois matins cette semaine, même après une nuit courte.",
+  mois:["Semaine 1 : noter mes nuits dans l’agenda du sommeil, sans rien changer.","Semaine 2 : garder une heure de lever régulière, le week-end compris.","Semaine 3 : installer un rituel calme avant le coucher, lumière douce et écrans posés.","Semaine 4 : si le sommeil ne vient pas, me lever pour une activité calme, puis revenir au lit quand la fatigue revient."],
+  coince:"Une mauvaise nuit ne défait pas vos efforts : gardez surtout l’heure de lever. Si les difficultés durent depuis plusieurs semaines, parlez-en à votre médecin.",
+  liens:[{fiche:'agenda-du-sommeil'},{page:'/sommeil/',l:'La page Sommeil'}]},
+ {id:'bouger',t:'Bouger un peu plus',pq:"Bouger, même un peu, peut soutenir l’humeur, le sommeil et la gestion du stress. Le meilleur mouvement est celui qui vous plaît.",
+  pas:"Marcher 10 minutes deux jours cette semaine, à l’heure qui me convient.",
+  mois:["Semaine 1 : choisir une activité qui me fait envie : marche, danse, vélo, étirements…","Semaine 2 : la pratiquer deux ou trois fois ; 10 minutes suffisent.","Semaine 3 : allonger un peu, ou ajouter une fois, si mon corps est d’accord.","Semaine 4 : repérer ce qui m’aide à m’y tenir : une heure fixe, une personne, une musique."],
+  coince:"La fatigue, une douleur ou un manque d’envie sont des informations : revenez au plus petit pas, même 5 minutes. En cas de problème de santé, demandez conseil à votre médecin.",
+  liens:[{page:'/activite-physique/#par-ou-commencer',l:'Par où commencer'}]},
+ {id:'pauses',t:'Faire des pauses et souffler dans la journée',pq:"Le stress s’accumule quand la journée s’enchaîne sans répit. De courtes pauses régulières aident le corps à redescendre avant que la tension ne monte trop.",
+  pas:"Trois fois par jour cette semaine, faire trois respirations lentes en relâchant les épaules.",
+  mois:["Semaine 1 : associer une pause à un moment qui existe déjà : le café, la fin d’un appel, un trajet.","Semaine 2 : essayer un exercice de respiration ou la cohérence cardiaque, 5 minutes par jour.","Semaine 3 : ajouter une vraie pause sans écran dans la journée, même courte.","Semaine 4 : repérer les signes de tension dans mon corps, et m’arrêter dès qu’ils apparaissent."],
+  coince:"Une pause oubliée n’est pas un échec. Choisissez un repère visible, un post-it ou une alarme douce, et reprenez au moment suivant.",
+  liens:[{fiche:'exercices-de-respiration'},{fiche:'la-coherence-cardiaque'}]},
+ {id:'ecrans',t:'Passer moins de temps sur les écrans',pq:"Les écrans ne sont pas un problème en soi. Il s’agit de choisir le temps qu’on y passe, pour retrouver de la place pour le repos, les liens et le sommeil.",
+  pas:"Regarder mon temps d’écran de la semaine, sans me juger, et choisir un moment sans téléphone.",
+  mois:["Semaine 1 : repérer les moments où je prends mon téléphone sans l’avoir décidé.","Semaine 2 : laisser le téléphone hors de la chambre, ou en dehors des repas.","Semaine 3 : désactiver les notifications qui ne me sont pas utiles.","Semaine 4 : prévoir une activité pour le temps retrouvé : lire, sortir, appeler quelqu’un."],
+  coince:"Si le téléphone vous aide à apaiser une émotion difficile, c’est une information précieuse : cherchez une autre façon de vous apaiser, plutôt que de vous l’interdire.",
+  liens:[{fiche:'balance-decisionnelle'}]},
+ {id:'limites',t:'Poser mes limites, oser dire non',pq:"Dire non à ce qui vous épuise, c’est dire oui à vos besoins. Une limite posée protège aussi la relation, en évitant que le ressentiment s’installe.",
+  pas:"Cette semaine, prendre un temps avant de dire oui : « Je te réponds demain. »",
+  mois:["Semaine 1 : repérer les situations où je dis oui alors que je pense non.","Semaine 2 : m’entraîner à dire non dans une situation simple, avec une personne sûre.","Semaine 3 : exprimer un besoin en commençant par « je » : « J’ai besoin de… »","Semaine 4 : remarquer ce que je ressens après avoir posé une limite, et ce qui a changé."],
+  coince:"La gêne après un non est fréquente au début, et elle diminue avec l’entraînement. Si dire non vous paraît risqué dans une relation, parlez-en à un professionnel.",
+  liens:[{page:'/affirmation-de-soi/#oser-dire-non',l:'Oser dire non'},{fiche:'parler-en-je'}]},
+ {id:'douceur',t:'Me parler avec plus de douceur',pq:"La façon dont on se parle influence l’humeur et l’envie d’agir. Une voix intérieure bienveillante aide à se relever après une difficulté.",
+  pas:"Une fois cette semaine, quand je me critique, me demander : « Qu’est-ce que je dirais à un·e ami·e ? »",
+  mois:["Semaine 1 : remarquer les phrases dures que je m’adresse, sans les juger.","Semaine 2 : en reformuler une par jour, comme je le ferais pour un·e ami·e.","Semaine 3 : noter chaque soir une chose que j’ai bien faite, ou un effort fourni.","Semaine 4 : choisir une phrase douce qui m’aide, et la garder à portée de main."],
+  coince:"La voix critique est souvent ancienne, et elle s’adoucit avec le temps. Vous n’avez pas besoin de croire tout de suite les phrases douces : la remarquer est déjà un pas.",
+  liens:[{fiche:'me-parler-comme-a-un-ami'}]},
+ {id:'plaisir',t:'Prendre du temps pour moi, pour le plaisir',pq:"Les moments agréables ne sont pas une récompense à mériter : ils rechargent, apaisent et nourrissent l’humeur.",
+  pas:"Prévoir dans mon agenda 20 minutes pour une activité agréable, rien que pour moi.",
+  mois:["Semaine 1 : faire la liste des petites choses qui me font du bien.","Semaine 2 : en prévoir deux, comme un rendez-vous avec moi-même.","Semaine 3 : remarquer et noter les moments agréables de mes journées.","Semaine 4 : garder un moment pour moi chaque semaine, même court."],
+  coince:"Si rien ne vous fait envie en ce moment, commencez par une activité très simple, et remarquez la moindre sensation agréable. Si ce manque d’envie dure, parlez-en à un professionnel.",
+  liens:[{fiche:'mes-5-moments-positifs'},{fiche:'les-messagers-du-bien-etre'}]},
+ {id:'liens',t:'Entretenir mes liens',pq:"Les relations qui font du bien sont une ressource pour traverser les moments difficiles. Elles se nourrissent de petits contacts réguliers.",
+  pas:"Envoyer un message à une personne à qui je pense, juste pour prendre des nouvelles.",
+  mois:["Semaine 1 : noter les personnes avec qui je me sens bien.","Semaine 2 : reprendre contact avec l’une d’elles.","Semaine 3 : proposer un moment ensemble : un appel, un café, une marche.","Semaine 4 : remarquer les relations qui me font du bien, et celles qui me fatiguent."],
+  coince:"Si reprendre contact vous paraît difficile, commencez par un geste léger, comme un message court. Les liens peuvent aussi naître d’une activité, d’une association ou d’un groupe.",
+  liens:[{page:'/relation-saine/',l:'Une relation saine'}]},
+ {id:'alcool',t:'Faire le point sur l’alcool',pq:"Janvier est le mois du Dry January : l’occasion d’observer la place de l’alcool dans votre vie, sans jugement, et de choisir ce que vous voulez en faire.",
+  pas:"Noter cette semaine les moments où je bois, et ce que je ressens juste avant.",
+  mois:["Semaine 1 : observer sans rien changer : quand, combien, avec qui, pour quoi.","Semaine 2 : faire le point avec le questionnaire de la page Alcool.","Semaine 3 : choisir mon objectif : des jours sans alcool, boire moins, ou une pause d’un mois.","Semaine 4 : préparer une autre option pour les moments clés : une boisson, une activité, une personne à appeler."],
+  coince:"Si vous buvez régulièrement ou beaucoup, faites le point avec un médecin avant d’arrêter : un sevrage se prépare. Si l’alcool vous aide à supporter des émotions difficiles, un accompagnement peut vous aider à trouver d’autres appuis.",
+  liens:[{page:'/alcool/#faire-le-point',l:'Faire le point sur l’alcool'},{page:'/alcool/#changer-a-votre-rythme',l:'Changer à votre rythme'}]},
+ {id:'aide',t:'Demander de l’aide quand c’est trop lourd',pq:"Demander de l’aide est une compétence, pas une faiblesse. Savoir vers qui se tourner avant d’en avoir besoin rend la démarche plus simple le moment venu.",
+  pas:"Noter dans ma trousse de secours deux personnes que je peux appeler.",
+  mois:["Semaine 1 : repérer les signes qui me montrent que c’est trop lourd : sommeil, irritabilité, envie de m’isoler…","Semaine 2 : remplir ma trousse de secours avec mes personnes et mes ressources.","Semaine 3 : confier à une personne de confiance une chose qui me pèse.","Semaine 4 : si le poids reste là, prendre rendez-vous avec mon médecin ou un·e psychologue."],
+  coince:"Si vous êtes en détresse ou si des idées suicidaires vous traversent, le 3114 répond gratuitement, 24 h/24. En cas d’urgence, appelez le 15 ou le 112.",
+  liens:[{tab:'trousse',l:'Ma trousse de secours'}]}
+];
+var RES_IDX={}; RES_IDEES.forEach(function(r){RES_IDX[r.id]=r});
+var RES_F=[
+ {k:'pq',t:'Pourquoi ça compte pour moi',p:'Ce que cette résolution peut m’apporter…'},
+ {k:'pas',t:'Mon premier petit pas cette semaine',p:'Un pas très concret, presque trop facile…'},
+ {k:'mois',t:'Sur un mois',p:'Semaine 1 : …\nSemaine 2 : …'},
+ {k:'coince',t:'Si ça coince',p:'Ce que je me dirai, ce que je ferai…'}
+];
+var RES_KEY='ld-resolutions';
+function resData(){try{var d=JSON.parse(localStorage.getItem(RES_KEY)||'null'); if(d&&d.items) return d}catch(e){} return {items:[]}}
+var resMem=null;
+function resGet(){if(!resMem) resMem=resData(); return resMem}
+function resSave(){try{localStorage.setItem(RES_KEY,JSON.stringify(resGet()))}catch(e){}}
+function resItem(id){return resGet().items.filter(function(x){return x.id===id})[0]}
+function resScore(x){return (x.imp||3)*(x.fais||3)}
+function resAdd(base){var r=RES_IDX[base], x={id:'r'+Date.now(),base:base||null,t:r?r.t:'',pq:r?r.pq:'',pas:r?r.pas:'',mois:r?r.mois.join('\n'):'',coince:r?r.coince:'',imp:3,fais:3};
+  resGet().items.push(x); resSave(); state.resOpen=x.id; return x}
+function resSaison(){var d=new Date(); return (d.getMonth()===11&&d.getDate()>=20)||d.getMonth()===0}
+function resYear(){var d=new Date(); return d.getMonth()===11&&d.getDate()>=20?d.getFullYear()+1:d.getFullYear()}
+function resLinks(x){var r=RES_IDX[x.base]; if(!r) return '';
+  return '<p class="res-go"><span>Pour aller plus loin :</span> '+r.liens.map(function(l){
+    if(l.fiche&&byId[l.fiche]) return '<button type="button" class="linkbtn" data-fiche="'+l.fiche+'">'+esc(byId[l.fiche].t)+'</button>';
+    if(l.tab) return '<button type="button" class="linkbtn" data-tab="'+l.tab+'">'+esc(l.l)+'</button>';
+    return l.page?'<a class="linkbtn" href="'+SITE+l.page+'" target="_blank" rel="noopener">'+esc(l.l)+'</a>':'';
+  }).join('')+'</p>'}
+function resScale(x,k,lab,lo,hi){var v=x[k]||3;
+  return '<div class="range"><label for="rs-'+k+'-'+x.id+'">'+lab+' : <b id="rsv-'+k+'-'+x.id+'">'+v+'</b> / 5</label><input id="rs-'+k+'-'+x.id+'" type="range" min="1" max="5" step="1" value="'+v+'" data-rs="'+k+'" data-ri="'+x.id+'"><div class="scale"><span>'+lo+'</span><span>'+hi+'</span></div></div>'}
+function resCard(x,i,n){
+  var nom=x.t.trim()||'Ma résolution', open=state.resOpen===x.id;
+  return '<li class="res-it" id="res-'+x.id+'"><div class="res-head"><span class="res-n" aria-hidden="true">'+(i+1)+'</span>'+
+    '<button type="button" class="res-tog" data-resopen="'+x.id+'" aria-expanded="'+open+'"><b>'+esc(nom)+'</b><span>Importance '+(x.imp||3)+'/5 · Faisable '+(x.fais||3)+'/5</span></button>'+
+    '<span class="res-mv"><button type="button" data-resmv="-1" data-ri="'+x.id+'" aria-label="Monter : '+esc(nom)+'"'+(i===0?' disabled':'')+'>↑</button><button type="button" data-resmv="1" data-ri="'+x.id+'" aria-label="Descendre : '+esc(nom)+'"'+(i===n-1?' disabled':'')+'>↓</button></span></div>'+
+    (open?'<div class="res-body">'+
+      '<label class="res-l" for="rt-'+x.id+'">Ma résolution</label><input class="res-in" id="rt-'+x.id+'" type="text" data-rf="t" data-ri="'+x.id+'" value="'+esc(x.t)+'" placeholder="Ex. : apprendre à me reposer">'+
+      RES_F.map(function(f){return '<label class="res-l" for="r'+f.k+'-'+x.id+'">'+f.t+'</label><textarea class="res-in" id="r'+f.k+'-'+x.id+'" rows="2" data-rf="'+f.k+'" data-ri="'+x.id+'" placeholder="'+esc(f.p)+'">'+esc(x[f.k])+'</textarea>'}).join('')+
+      '<p class="help">Tous les textes sont modifiables : gardez ce qui vous parle, changez le reste avec vos mots.</p>'+
+      resScale(x,'imp','À quel point c’est important pour moi','Un peu','Beaucoup')+resScale(x,'fais','À quel point c’est faisable en ce moment','Difficile','Facile')+
+      resLinks(x)+
+      (state.confirm==='resdel:'+x.id?confirmHTML('Retirer cette résolution ?','resdel'):'<button type="button" class="linkbtn" data-resdel="'+x.id+'" style="align-self:flex-start">Retirer cette résolution</button>')+
+    '</div>':'')+'</li>'}
+function vResolutions(){
+  var d=resGet(), it=d.items, pris={}; it.forEach(function(x){if(x.base) pris[x.base]=1});
+  return '<section class="view"><button type="button" class="back" data-back="1">← Retour</button>'+
+   '<h1 class="h1">Mes résolutions '+resYear()+'</h1><p class="lead">Choisissez ce qui compte pour vous, transformez-le en petits pas, puis classez vos résolutions par priorité. Une à trois suffisent pour commencer.</p>'+
+   '<div class="private">'+ICON_LOCK+'<span>Vos résolutions s’enregistrent sur ce téléphone au fil de l’écriture. Rien n’est envoyé automatiquement.</span></div>'+
+   secH('Ma liste')+(it.length?'<ol class="res-list">'+it.map(function(x,i){return resCard(x,i,it.length)}).join('')+'</ol>':'<p class="empty">Votre liste est vide : ajoutez une idée ci-dessous, ou écrivez votre propre résolution.</p>')+
+   (it.length>3?'<p class="note">Vous avez choisi '+it.length+' résolutions. Pour commencer, gardez les trois premières : les autres attendront leur tour, sans pression.</p>':'')+
+   '<div class="stack">'+(it.length>1?'<button type="button" class="btn" data-ressort="1">Classer selon mes réponses</button><p class="help" style="margin:-4px 0 0;text-align:center">Les plus importantes et les plus faisables en premier. Vous pouvez ensuite les déplacer avec les flèches.</p>':'')+
+   '<button type="button" class="btn solid" data-resnew="1">+ Écrire ma propre résolution</button></div>'+
+   secH('Des idées pour commencer')+'<ul class="res-ideas">'+RES_IDEES.map(function(r){return '<li><div><b>'+esc(r.t)+'</b><span>'+esc(r.pq)+'</span></div>'+
+     (pris[r.id]?'<span class="res-ok">Dans ma liste</span>':'<button type="button" class="btn" data-resadd="'+r.id+'" aria-label="Ajouter : '+esc(r.t)+'">Ajouter</button>')+'</li>'}).join('')+'</ul>'+
+   '<div class="stack">'+(it.length?'<button type="button" class="btn solid" data-resprint="1">Imprimer ou enregistrer en PDF</button><button type="button" class="btn" data-resshare="1">Envoyer à ma psychologue</button>':'')+
+   '<a class="btn" href="'+SITE+'/documents/affiche-mes-resolutions.pdf" target="_blank" rel="noopener">Télécharger la fiche à remplir à la main</a>'+rdvBtn()+
+   (it.length?'<button type="button" class="linkbtn" data-copy="resolutions" style="align-self:center">Copier le texte</button>':'')+'</div>'+
+   (it.length?(state.confirm==='resall'?confirmHTML('Effacer toutes mes résolutions ?','reswipe'):'<button type="button" class="linkbtn" data-ask="resall" style="align-self:center">Effacer mes résolutions</button>'):'')+
+  '</section>';
+}
+function resGrow(){main.querySelectorAll('textarea.res-in').forEach(function(t){t.style.height='auto'; t.style.height=(t.scrollHeight+2)+'px'})}
+function resText(){var it=resGet().items; return ['Mes résolutions '+resYear(),''].concat(it.map(function(x,i){
+  return (i+1)+'. '+(x.t.trim()||'Ma résolution')+' (importance '+(x.imp||3)+'/5, faisable '+(x.fais||3)+'/5)\n'+RES_F.map(function(f){var v=(x[f.k]||'').trim(); return v?f.t+' :\n'+v+'\n':''}).filter(Boolean).join('')}))
+  .join('\n')}
+function resPrint(){
+  var p=$('#printArea'); if(!p){p=document.createElement('div');p.id='printArea';document.body.appendChild(p)}
+  p.className='trp resp';
+  var st=document.getElementById('tqPage'); if(st) st.remove();
+  st=document.createElement('style'); st.id='tqPage'; st.textContent='@page{size:A4 portrait;margin:12mm}'; document.body.appendChild(st);
+  p.innerHTML='<header><h1>Mes résolutions '+resYear()+'</h1><p>Par ordre de priorité</p></header>'+resGet().items.map(function(x,i){
+    return '<div class="rp"><h2 class="pt">'+(i+1)+'. '+esc(x.t.trim()||'Ma résolution')+' <small>Importance '+(x.imp||3)+'/5 · Faisable '+(x.fais||3)+'/5</small></h2>'+
+      RES_F.map(function(f){var v=(x[f.k]||'').trim(); return '<p><b>'+f.t+' :</b><br>'+(v?esc(v).replace(/\n/g,'<br>'):'<span class="blank"></span>')+'</p>'}).join('')+
+      '<p><b>Ce que j’ai remarqué :</b></p><p class="blank"></p><p class="blank"></p></div>'}).join('')+
+   '<footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
+  var done=function(){var x=document.getElementById('tqPage'); if(x) x.remove(); p.className=''; window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  try{window.print()}catch(e){}
+}
+function resClick(d,el){
+  if(d.resopen){state.resOpen=state.resOpen===d.resopen?null:d.resopen; state.confirm=null; render(); var b=main.querySelector('[data-resopen="'+d.resopen+'"]'); if(b) b.focus({preventScroll:true}); return true}
+  if(d.resadd){var x=resAdd(d.resadd); state.confirm=null; render(); var h=main.querySelector('#res-'+x.id); if(h){h.scrollIntoView({block:'start'}); var b2=h.querySelector('[data-resopen]'); if(b2) b2.focus({preventScroll:true})} toast('Ajoutée à ma liste'); return true}
+  if(d.resnew){var y=resAdd(null); state.confirm=null; render(); var t=main.querySelector('#rt-'+y.id); if(t){t.closest('li').scrollIntoView({block:'start'}); t.focus({preventScroll:true})} return true}
+  if(d.resmv){var it=resGet().items, i=it.indexOf(resItem(d.ri)), j=i+(+d.resmv); if(i<0||j<0||j>=it.length) return true; var tmp=it[i]; it[i]=it[j]; it[j]=tmp; resSave(); render();
+    var b3=main.querySelector('[data-resmv="'+d.resmv+'"][data-ri="'+d.ri+'"]'); if(!b3||b3.disabled) b3=main.querySelector('[data-resmv][data-ri="'+d.ri+'"]:not([disabled])'); if(b3) b3.focus({preventScroll:true}); return true}
+  if(d.ressort){resGet().items.sort(function(a,b){return resScore(b)-resScore(a)||(b.imp||3)-(a.imp||3)}); resSave(); render(); toast('Résolutions classées'); return true}
+  if(d.resdel){state.confirm='resdel:'+d.resdel; render(); var no=main.querySelector('.confirm [data-cancel]'); if(no) no.focus({preventScroll:true}); return true}
+  if(d['do']==='resdel'){var id=(state.confirm||'').split(':')[1], g=resGet(); g.items=g.items.filter(function(x){return x.id!==id}); resSave(); state.confirm=null; render(); toast('Résolution retirée'); return true}
+  if(d['do']==='reswipe'){resMem={items:[]}; resSave(); state.confirm=null; state.resOpen=null; render(); toast('Résolutions effacées'); return true}
+  if(d.resprint){resPrint(); return true}
+  if(d.resshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Mes résolutions')+'&body='+encodeURIComponent(resText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return true}
+  return false}
+function resInput(t){
+  if(t.dataset.rf){var x=resItem(t.dataset.ri); if(!x) return true; x[t.dataset.rf]=t.value; resSave(); if(t.tagName==='TEXTAREA') resGrow();
+    if(t.dataset.rf==='t'){var b=main.querySelector('[data-resopen="'+x.id+'"] b'); if(b) b.textContent=t.value.trim()||'Ma résolution'} return true}
+  if(t.dataset.rs){var y=resItem(t.dataset.ri); if(!y) return true; y[t.dataset.rs]=+t.value; resSave(); var o=$('#rsv-'+t.dataset.rs+'-'+y.id); if(o) o.textContent=t.value;
+    var s=main.querySelector('[data-resopen="'+y.id+'"] span'); if(s) s.textContent='Importance '+(y.imp||3)+'/5 · Faisable '+(y.fais||3)+'/5'; return true}
+  return false}
+addEventListener('resize',function(){if(state.tab==='resolutions') resGrow()});
+window.addEventListener('storage',function(ev){if(ev.key===RES_KEY){resMem=null; if(state.tab==='resolutions'){state.confirm=null; render()}}});
 
 function vSOS(){
   var items=DATA.sos.map(function(id){return itemHTML(byId[id])}).join('');
@@ -1016,15 +1187,16 @@ function render(){
   var t=state.tab, html;
   if(t==='sos') html=vSOS(); else if(t==='outils') html=vOutils(); else if(t==='fiche') html=vFiche();
   else if(t==='ecouter') html=vEcouter(); else if(t==='carnet') html=vCarnet(); else if(t==='step') html=vStep();
-  else if(t==='entry') html=vEntry(); else if(t==='trousse') html=vTrousse(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
+  else if(t==='entry') html=vEntry(); else if(t==='trousse') html=vTrousse(); else if(t==='resolutions') html=vResolutions(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
   main.innerHTML=html;
   phShow();
   if(t==='trousse') trGrow();
+  if(t==='resolutions') resGrow();
   if(t==='outils') renderRes();
   if(t==='ecouter') syncPlayer();
   syncMini();
   navSync();
-  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',tests:'tests',test:'tests'}[t];
+  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',resolutions:'carnet',tests:'tests',test:'tests'}[t];
   document.querySelectorAll('.tabs [data-tab]').forEach(function(b){b.setAttribute('aria-current',b.dataset.tab===tabFor?'page':'false')});
 }
 function go(tab){if(state.tab!==tab){navPush(); history.push(state.tab)} state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
@@ -1191,6 +1363,7 @@ document.addEventListener('click',function(ev){
   if(d.trprint){trPrint();return}
   if(d.trshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Ma trousse de secours')+'&body='+encodeURIComponent(trText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
   if(d['do']==='trwipe'){delete load().trousse; save(); state.confirm=null; render(); toast('Trousse effacée'); return}
+  if(resClick(d,el)) return;
   if(tqClick(d,el)) return;
   if(d.ask){state.confirm=d.ask;render();return}
   if(d.cancel){state.confirm=null;render();return}
@@ -1200,7 +1373,7 @@ document.addEventListener('click',function(ev){
   if(d.print){var all=load().entries, list=d.print==='all'?all.filter(function(x){return !x.ex}):all.filter(function(x){return x.id===d.print}); if(!list.length) list=all; printEntries(list); return}
   if(d.share){var e3=load().entries.filter(function(x){return x.id===d.share})[0], t3=entryText(e3);
     var a=document.createElement('a');a.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Mon carnet avant notre rendez-vous')+'&body='+encodeURIComponent(t3);a.click();toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
-  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=d.copy==='trousse'?trText():entryText(e2);
+  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=d.copy==='trousse'?trText():(d.copy==='resolutions'?resText():entryText(e2));
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('Copié')},function(){fallbackCopy(txt)})} else fallbackCopy(txt); return}
 });
 var PSY_MAIL='duchemin.laetitia.psy@gmail.com';
@@ -1237,6 +1410,7 @@ document.addEventListener('focusout',function(ev){var t=ev.target; if(t.dataset&
 document.addEventListener('input',function(ev){
   var t=ev.target;
   if(t.id==='q'){state.q=t.value;renderRes();return}
+  if(resInput(t)) return;
   if(t.dataset.trk){var tr=trData(), i=+t.dataset.i; if(t.dataset.p){tr.personnes[i][t.dataset.p]=t.value; if(t.dataset.p==='t'){var a=main.querySelector('[data-call="'+i+'"]'), n=trTel(t.value); a.hidden=!n; if(n) a.href='tel:'+n; else a.removeAttribute('href')}} else {tr[t.dataset.trk][i]=t.value; trGrow()} save(); return}
   if(t.dataset.k&&state.tab==='step'){updNext();}
   if(t.dataset.t==='jourP'&&state.draft){posDate2(t.value); return}
@@ -1254,7 +1428,7 @@ var start=(location.hash||'').replace('#','');
 var fh=start.match(/^fiche=(.+)$/); if(fh&&byId[fh[1]]){state.fiche=fh[1];state.tab='fiche'}
 if(window.AVENT){AVENT.onchange=function(){if(state.tab==='accueil'||state.tab==='outils')render()}}
 addEventListener('click',function(ev){var el=ev.target.closest('[data-av-fiche],[data-av-sos],[data-av-play]');if(!el)return;ev.preventDefault();var dl=document.querySelector('dialog.av-dlg');if(dl&&dl.open)dl.close();if(el.dataset.avSos){go('sos');return}if(el.dataset.avPlay){go('ecouter');playId(el.dataset.avPlay);return}state.fiche=el.dataset.avFiche;go('fiche')});
-if(['outils','ecouter','carnet','sos','tests','trousse'].indexOf(start)>-1) state.tab=start;
+if(['outils','ecouter','carnet','sos','tests','trousse','resolutions'].indexOf(start)>-1) state.tab=start;
 render();
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('/appli/sw.js',{scope:'/appli/'}).catch(function(){})}catch(e){}}
 })();
