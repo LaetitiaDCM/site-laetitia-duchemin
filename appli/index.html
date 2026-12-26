@@ -378,6 +378,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .res-ok{flex:0 0 auto;font-size:.8rem;color:var(--gold-deep);max-width:7em;text-align:center}
 /* nos besoins à deux */
 .bes-f h3,.bes-it h3{font-family:var(--serif);font-size:1.2rem;font-weight:600;line-height:1.15;margin:0}.bes-f h3{margin-bottom:8px}
+.bes-it h3{min-width:0;overflow-wrap:anywhere}
 .bes-it .range input{accent-color:var(--gold-deep)}
 .chip[data-bes][aria-pressed="true"],.chip[data-bessel][aria-pressed="true"],.chip[data-besqui][aria-pressed="true"]{border-color:var(--gold)}.chip[data-bes][aria-pressed="true"]::before,.chip[data-bessel][aria-pressed="true"]::before,.chip[data-besqui][aria-pressed="true"]::before{content:"✓"/"";margin-right:6px;color:var(--gold-soft)}
 .bes-c{text-align:center}
@@ -1045,7 +1046,7 @@ function besSel(){return besGet().items.filter(function(x){return x.sel}).map(fu
 function besPhrase(x){
   var s=besMin(x.sens,/^je me (sens|suis senti[·a-z]*)\s+/i), q=besMin(x.quand,/^(quand|lorsque|lorsqu[’'])\s*/i), b=besMin(x.bes),
     d=besMin(x.dem,/^est[- ]ce que tu serais d[’']accord\s*/i).replace(/[\s?!.]+$/,'');
-  return 'Je me sens '+(s||'…')+' quand '+(q||'…')+(/[.!?]$/.test(q)?' ':'. ')+'J’ai besoin '+(b?besDe(b)+'. ':'de… ')+'Est-ce que tu serais d’accord '+(d?(/^(pour |d[’'])/i.test(d)?'':'pour ')+d:'pour…')+' ?'}
+  return 'Je me sens '+(s||'…')+' quand '+(q||'…')+(!q||/[.!?]$/.test(q)?' ':'. ')+'J’ai besoin '+(b?besDe(b)+'. ':'de… ')+'Est-ce que tu serais d’accord '+(d?(/^(pour |d[’'])/i.test(d)?'':'pour ')+d:'pour…')+' ?'}
 function besScale(x,k,lab,lo,hi){var v=x[k]||3;
   return '<div class="range"><label for="bs-'+k+'-'+x.id+'">'+lab+' : <b id="bsv-'+k+'-'+x.id+'">'+v+'</b> / 5</label><input id="bs-'+k+'-'+x.id+'" type="range" min="1" max="5" step="1" value="'+v+'" data-bs="'+k+'" data-bi="'+x.id+'"><div class="scale"><span>'+lo+'</span><span>'+hi+'</span></div></div>'}
 var BES_F=[
@@ -1065,7 +1066,7 @@ function vBesoins(){
    secH('Mes besoins dans cette relation')+'<p class="help">Touchez ce qui compte pour vous.</p>'+
    BES_FAM.map(function(f,i){return '<div class="bes-f" role="group" aria-labelledby="besf'+i+'"><h3 id="besf'+i+'">'+f.t+'</h3><div class="chips wrap">'+f.b.map(function(b){return chip(b[0],b[1])}).join('')+'</div></div>'}).join('')+
    '<div class="bes-f"><h3 id="besfx">Un autre besoin, avec mes mots</h3>'+(it.some(function(x){return !BES_IDX[x.id]})?'<div class="chips wrap" role="group" aria-labelledby="besfx" style="margin-bottom:8px">'+it.filter(function(x){return !BES_IDX[x.id]}).map(function(x){return chip(x.id,x.t)}).join('')+'</div>':'')+
-     '<div class="bes-add"><input class="res-in" id="besNew" type="text" autocapitalize="none" maxlength="60" aria-labelledby="besfx" placeholder="Ex. : de la douceur"><button type="button" class="btn" data-besnew="1" aria-label="Ajouter ce besoin">Ajouter</button></div></div>'+
+     '<div class="bes-add"><input class="res-in" id="besNew" type="text" autocapitalize="none" maxlength="60" aria-labelledby="besfx" placeholder="Ex. : de douceur"><button type="button" class="btn" data-besnew="1" aria-label="Ajouter ce besoin">Ajouter</button></div></div>'+
    secH('Où j’en suis')+
    (!it.length?'<p class="empty">Vos besoins apparaîtront ici dès que vous en aurez choisi un.</p>':
      (plus?'<p class="help">Vous avez choisi '+it.length+' besoins. Gardez-en trois au plus pour commencer.</p><div class="chips wrap" role="group" aria-label="Les besoins à explorer, trois au plus">'+it.map(function(x){return '<button type="button" class="chip bes-w" data-bessel="'+x.id+'" aria-pressed="'+!!x.sel+'"'+(!x.sel&&sel.length>=3?' disabled':'')+'>'+esc(besLab(x))+'</button>'}).join('')+'</div>':'')+
