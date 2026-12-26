@@ -65,10 +65,10 @@ var css=
 '.ln-grid{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 6px;padding:0;margin:12px auto 4px;max-width:640px}.ln-grid li{flex:0 0 calc(25% - 6px);max-width:84px}'+
 '.ln-j{position:relative;display:block;width:100%;max-width:84px;margin:0 auto;padding:2px;min-height:60px;border:0;background:none;cursor:pointer}'+
 '.ln-j svg{display:block;width:100%;height:auto;overflow:visible;transition:transform .25s}'+
-'.ln-c{fill:#efe4f5;stroke:#d9a648;stroke-width:1.5}.ln-k{fill:none;stroke:#c08a2c;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.55}'+
-'.ln-j>span{position:absolute;inset:0 0 12%;display:flex;align-items:center;justify-content:center;font:600 1.45rem/1 var(--serif,"Cormorant Garamond",Georgia,serif);color:#3a1163}'+
+'.ln-c{fill:#a81e2d;stroke:#d9a648;stroke-width:1.5}.ln-k{fill:none;stroke:#ecc56f;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.8}'+
+'.ln-j>span{position:absolute;inset:0 0 12%;display:flex;align-items:center;justify-content:center;font:600 1.45rem/1 var(--serif,"Cormorant Garamond",Georgia,serif);color:#fff}'+
 '.ln-j[disabled]{cursor:default}.ln-j[disabled] .ln-c{fill:rgba(255,255,255,.08);stroke:rgba(236,208,150,.5)}.ln-j[disabled] .ln-k{display:none}.ln-j[disabled]>span{color:#d8d1ea}'+
-'.ln-j.now .ln-c{fill:#ecd096;stroke:#fff}.ln-j.now svg{filter:drop-shadow(0 0 8px rgba(236,208,150,.75))}'+
+'.ln-j.now .ln-c{fill:#c42a3b;stroke:#fff;stroke-width:2.5}.ln-j.now svg{filter:drop-shadow(0 0 9px rgba(236,208,150,.95))}'+
 '.ln-j.ok::after{content:"✓";position:absolute;top:0;right:2px;width:20px;height:20px;border-radius:50%;background:#2f6b4f;color:#fff;font:700 .75rem/20px var(--sans,system-ui,sans-serif);text-align:center}'+
 '.ln-j:not([disabled]):hover svg{transform:scale(1.06)}'+
 '.ln button:focus-visible,.ln a:focus-visible{outline:2px solid #ecd096;outline-offset:2px}'+
