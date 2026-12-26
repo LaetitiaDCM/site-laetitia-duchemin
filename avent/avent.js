@@ -48,7 +48,7 @@ var ARRIVEE = "Demain, deux petits lutins farceurs s'installent sur le site. Du 
 /* Nouvel An : décompte du 26 au 31 décembre, puis message et feu d'artifice du 1er au 7 janvier. */
 var NOUVEL_AN = [
  "Les lutins sont repartis, et une nouvelle année commence. Je vous souhaite qu'elle vous apporte de la douceur, des liens qui font du bien et des moments où vous vous sentez en sécurité.",
- "Prendre soin de sa santé mentale ne passe pas forcément par de grandes résolutions. Ce sont souvent de petits gestes, répétés à son rythme : une pause pour respirer, une émotion accueillie, une aide demandée quand c'est trop lourd.",
+ "Prendre soin de sa santé mentale passe souvent par de petits gestes, répétés à son rythme : une pause pour respirer, une émotion accueillie, une aide demandée quand c'est trop lourd.",
  "Si les fêtes ont été difficiles, vous n'avez rien à rattraper. Chaque jour peut être un nouveau départ, sans attendre le 1er janvier."
 ];
 var AIDE = '/exercices/#apaiser'; /* « Besoin d'aide maintenant » */
