@@ -878,7 +878,7 @@ var RES_IDEES=[
  {id:'alcool',t:'Faire le point sur l’alcool',pq:"Janvier est le mois du Dry January : l’occasion d’observer la place de l’alcool dans votre vie, sans jugement, et de choisir ce que vous voulez en faire.",
   pas:"Noter cette semaine les moments où je bois, et ce que je ressens juste avant.",
   mois:["Semaine 1 : observer sans rien changer : quand, combien, avec qui, pour quoi.","Semaine 2 : faire le point avec le questionnaire de la page Alcool.","Semaine 3 : choisir mon objectif : des jours sans alcool, boire moins, ou une pause d’un mois.","Semaine 4 : préparer une autre option pour les moments clés : une boisson, une activité, une personne à appeler."],
-  coince:"Si vous buvez régulièrement ou beaucoup, faites le point avec un médecin avant d’arrêter : un sevrage se prépare. Si l’alcool vous aide à supporter des émotions difficiles, un accompagnement peut vous aider à trouver d’autres appuis.",
+  coince:"Si vous buvez régulièrement ou beaucoup, faites le point avec un médecin avant de réduire fortement ou d’arrêter : un sevrage se prépare. Si l’alcool vous aide à supporter des émotions difficiles, un accompagnement peut vous aider à trouver d’autres appuis.",
   liens:[{page:'/alcool/#faire-le-point',l:'Faire le point sur l’alcool'},{page:'/alcool/#changer-a-votre-rythme',l:'Changer à votre rythme'}]},
  {id:'aide',t:'Demander de l’aide quand c’est trop lourd',pq:"Demander de l’aide est une compétence, pas une faiblesse. Savoir vers qui se tourner avant d’en avoir besoin rend la démarche plus simple le moment venu.",
   pas:"Noter dans ma trousse de secours deux personnes que je peux appeler.",
@@ -923,7 +923,7 @@ function resCard(x,i,n){
       '<p class="help">Tous les textes sont modifiables : gardez ce qui vous parle, changez le reste avec vos mots.</p>'+
       resScale(x,'imp','À quel point c’est important pour moi','Un peu','Beaucoup')+resScale(x,'fais','À quel point c’est faisable en ce moment','Difficile','Facile')+
       resLinks(x)+
-      (state.confirm==='resdel:'+x.id?confirmHTML('Retirer cette résolution ?','resdel'):'<button type="button" class="linkbtn" data-resdel="'+x.id+'" style="align-self:flex-start">Retirer cette résolution</button>')+
+      (state.confirm==='resdel:'+x.id?confirmHTML('Retirer cette résolution ?','resdel','Retirer'):'<button type="button" class="linkbtn" data-resdel="'+x.id+'" style="align-self:flex-start">Retirer cette résolution</button>')+
     '</div>':'')+'</li>'}
 function vResolutions(){
   var d=resGet(), it=d.items, pris={}; it.forEach(function(x){if(x.base) pris[x.base]=1});
@@ -975,7 +975,7 @@ function resClick(d,el){
   return false}
 function resInput(t){
   if(t.dataset.rf){var x=resItem(t.dataset.ri); if(!x) return true; x[t.dataset.rf]=t.value; resSave(); if(t.tagName==='TEXTAREA') resGrow();
-    if(t.dataset.rf==='t'){var b=main.querySelector('[data-resopen="'+x.id+'"] b'); if(b) b.textContent=t.value.trim()||'Ma résolution'} return true}
+    if(t.dataset.rf==='t'){var b=main.querySelector('[data-resopen="'+x.id+'"] b'); if(b) b.textContent=t.value.trim()||'Ma résolution'; var nm=t.value.trim()||'Ma résolution'; main.querySelectorAll('[data-resmv][data-ri="'+x.id+'"]').forEach(function(m){m.setAttribute('aria-label',(m.dataset.resmv==='-1'?'Monter : ':'Descendre : ')+nm)})} return true}
   if(t.dataset.rs){var y=resItem(t.dataset.ri); if(!y) return true; y[t.dataset.rs]=+t.value; resSave(); var o=$('#rsv-'+t.dataset.rs+'-'+y.id); if(o) o.textContent=t.value;
     var s=main.querySelector('[data-resopen="'+y.id+'"] span'); if(s) s.textContent='Importance '+(y.imp||3)+'/5 · Faisable '+(y.fais||3)+'/5'; return true}
   return false}
@@ -1040,7 +1040,7 @@ function vFiche(){
 function playIco(){return aud.paused?'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>'}
 function mmss(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 
-function confirmHTML(msg,act){return '<div class="confirm" role="alertdialog" aria-label="Confirmation"><p style="margin:0">'+msg+'</p><div class="nav2"><button type="button" class="btn" data-cancel="1">Annuler</button><button type="button" class="btn solid" data-do="'+act+'">Effacer</button></div></div>'}
+function confirmHTML(msg,act,ok){return '<div class="confirm" role="alertdialog" aria-label="Confirmation"><p style="margin:0">'+msg+'</p><div class="nav2"><button type="button" class="btn" data-cancel="1">Annuler</button><button type="button" class="btn solid" data-do="'+act+'">'+(ok||'Effacer')+'</button></div></div>'}
 
 function filled(k,d){
   if(state.kind==='pos'){ if(k==='moments') return !!d.photo||(d.moments||[]).some(function(m){return (m||'').trim()}); return true; }
@@ -1333,7 +1333,7 @@ document.addEventListener('click',function(ev){
   if(d.b||d.f){var key=d.b?'b':'f',v=d.b||d.f,on=state[key][0]===v; state[key]=on?[]:[v]; main.querySelectorAll('[data-'+key+']').forEach(function(c){c.setAttribute('aria-pressed',!on&&c.dataset[key]===v)}); renderRes(); return}
   if(d.reset){state.b=[];state.f=[];state.q='';render();return}
   if(d.fiche){state.fiche=d.fiche;go('fiche');return}
-  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||(from==='trousse'?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse') window.scrollTo(0,0); return}
+  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||((from==='trousse'||from==='resolutions')?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse'||from==='resolutions') window.scrollTo(0,0); return}
   if(d.mini){ if(d.mini==='open'){go('ecouter');return}
     if(d.mini==='pp'){ if(aud.paused){var pm=aud.play(); if(pm&&pm.catch)pm.catch(function(){})} else aud.pause(); return}
     if(d.mini==='close'){aud.pause(); try{aud.currentTime=0}catch(x){} aud.removeAttribute('src'); aud.load(); syncMini(); return} }
