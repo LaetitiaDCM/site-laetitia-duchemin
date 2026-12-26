@@ -381,7 +381,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .bes-it .range input{accent-color:var(--gold-deep)}
 .chip[data-bes][aria-pressed="true"],.chip[data-bessel][aria-pressed="true"],.chip[data-besqui][aria-pressed="true"]{border-color:var(--gold)}.chip[data-bes][aria-pressed="true"]::before,.chip[data-bessel][aria-pressed="true"]::before,.chip[data-besqui][aria-pressed="true"]::before{content:"✓"/"";margin-right:6px;color:var(--gold-soft)}
 .bes-c{text-align:center}
-.chip.bes-w{white-space:normal;text-align:left;border-radius:22px;flex:0 1 auto}.chip:disabled{opacity:.6;cursor:default}
+.chip.bes-w{white-space:normal;text-align:left;border-radius:22px;flex:0 1 auto;max-width:100%;overflow-wrap:anywhere}.chip:disabled{opacity:.6;cursor:default}
 .bes-add{display:flex;gap:8px}.bes-add .res-in{flex:1;min-width:0}.bes-add .btn{padding:8px 16px;font-size:.9rem}
 .bes-ex{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .bes-ph{margin:10px 0 4px;padding:12px 14px;border-left:3px solid var(--gold);border-radius:8px;background:var(--tint);font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.35;overflow-wrap:anywhere}
@@ -1012,8 +1012,8 @@ var BES_FAM=[
   ['valorise','Être valorisé·e','de me sentir valorisé·e',['me dire ce que tu apprécies chez moi ?','que l’on fête ensemble cette réussite ?']],
   ['compris','Me sentir compris·e','de me sentir compris·e',['me redire avec tes mots ce que tu as compris ?','me poser des questions avant de me répondre ?']]]},
  {t:'Liberté',b:[
-  ['pourmoi','Du temps pour moi','de temps pour moi',['que je garde une soirée pour moi chaque semaine ?','que je prenne une heure pour moi ce week-end ?']],
-  ['amis','Voir mes amis','de voir mes amis',['que je sorte avec mes amis samedi ?','que l’on note nos sorties à chacun dans un agenda ?']],
+  ['pourmoi','Du temps pour moi','de temps pour moi',['que l’on choisisse chacun une soirée à soi dans la semaine ?','que l’on s’organise pour que chacun ait une heure à soi ce week-end ?']],
+  ['amis','Voir mes amis','de voir mes amis',['que l’on s’organise pour ma soirée de samedi avec mes amis ?','que l’on note les sorties de chacun dans un agenda ?']],
   ['espace','Avoir mon espace','d’avoir mon espace',['que j’aie un coin à moi à la maison ?','me laisser un moment au calme quand je rentre ?']]]},
  {t:'Partage',b:[
   ['projets','Des projets communs','de projets communs',['que l’on choisisse un projet pour les prochains mois ?','que l’on parle de nos envies ce week-end ?']],
@@ -1031,16 +1031,21 @@ function besGet(){if(!besMem){try{var d=JSON.parse(localStorage.getItem(BES_KEY)
 function besSave(){try{localStorage.setItem(BES_KEY,JSON.stringify(besGet()))}catch(e){}}
 function besItem(id){return besGet().items.filter(function(x){return x.id===id})[0]}
 function besLab(x){return BES_IDX[x.id]?BES_IDX[x.id][1]:x.t}
-function besDe(v){v=v.trim(); return /^(de |du |des |d[’'])/i.test(v)?v:(/^[aeiouyhàâéèêëîïôœùû]/i.test(v)?'d’':'de ')+v}
-function besAdd(id,t){var b=BES_IDX[id], g=besGet(), x={id:id,imp:3,pre:3,sel:besSel().length<3,sens:'',quand:'',bes:b?b[2]:besDe(t.charAt(0).toLowerCase()+t.slice(1)),dem:''}; if(!b) x.t=t; g.items.push(x); return x}
+/* Saisies libres : première lettre en minuscule, début de phrase déjà écrit retiré */
+function besMin(v,re){v=(v||'').trim().replace(/[\s.…]+$/,'').replace(/^[«"\s…]+/,''); if(re) v=v.replace(re,''); return /^[A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ]/.test(v)?v:v.charAt(0).toLowerCase()+v.slice(1)}
+function besDe(v){v=besMin(v,/^j[’']ai besoin\s*/i);
+  if(/^(de |du |des |d[’']|que |qu[’'])/i.test(v)) return v;
+  if(/^le /i.test(v)) return 'du '+v.slice(3); if(/^les /i.test(v)) return 'des '+v.slice(4);
+  return (/^([aeiouàâéèêëîïôœùû]|h[aeiouéêè])/i.test(v)&&!/^(haut|hauteur|hors|onz|oui)/i.test(v)?'d’':'de ')+v}
+function besAdd(id,t){var b=BES_IDX[id], g=besGet(), x={id:id,imp:3,pre:3,sel:besSel().length<3,sens:'',quand:'',bes:b?b[2]:besDe(t),dem:''}; if(!b) x.t=t; g.items.push(x); return x}
 /* Les besoins importants et peu présents en tête ; à égalité, l'ordre choisi. */
 function besScore(x){return (x.imp||3)*(6-(x.pre||3))}
 function besSel(){return besGet().items.filter(function(x){return x.sel}).map(function(x,i){return [x,i]}).sort(function(a,b){return besScore(b[0])-besScore(a[0])||a[1]-b[1]}).map(function(p){return p[0]})}
 /* La phrase commence par le ressenti, comme sur la page Relation saine et la fiche Parler en « je ». */
 function besPhrase(x){
-  var c=function(v){return (v||'').trim().replace(/[\s.…]+$/,'')}, s=c(x.sens), q=c(x.quand).replace(/^quand /i,''), b=c(x.bes), d=c(x.dem).replace(/\s*\?$/,'');
-  var qu=/^(que|qu[’']) ?/i.test(d);
-  return 'Je me sens '+(s||'…')+' quand '+(q||'…')+(/[.!?]$/.test(q)?' ':'. ')+'J’ai besoin '+(b?besDe(b):'de…')+(b?'. ':' ')+'Est-ce que tu serais d’accord '+(d?(qu?'pour ':(/^pour /i.test(d)?'':'pour '))+d:'pour…')+' ?'}
+  var s=besMin(x.sens,/^je me (sens|suis senti[·a-z]*)\s+/i), q=besMin(x.quand,/^(quand|lorsque|lorsqu[’'])\s*/i), b=besMin(x.bes),
+    d=besMin(x.dem,/^est[- ]ce que tu serais d[’']accord\s*/i).replace(/[\s?!.]+$/,'');
+  return 'Je me sens '+(s||'…')+' quand '+(q||'…')+(/[.!?]$/.test(q)?' ':'. ')+'J’ai besoin '+(b?besDe(b)+'. ':'de… ')+'Est-ce que tu serais d’accord '+(d?(/^(pour |d[’'])/i.test(d)?'':'pour ')+d:'pour…')+' ?'}
 function besScale(x,k,lab,lo,hi){var v=x[k]||3;
   return '<div class="range"><label for="bs-'+k+'-'+x.id+'">'+lab+' : <b id="bsv-'+k+'-'+x.id+'">'+v+'</b> / 5</label><input id="bs-'+k+'-'+x.id+'" type="range" min="1" max="5" step="1" value="'+v+'" data-bs="'+k+'" data-bi="'+x.id+'"><div class="scale"><span>'+lo+'</span><span>'+hi+'</span></div></div>'}
 var BES_F=[
@@ -1049,10 +1054,10 @@ var BES_F=[
  {k:'bes',t:'J’ai besoin…',p:'Ex. : de temps avec toi'},
  {k:'dem',t:'Est-ce que tu serais d’accord pour… (une demande concrète)',p:'Écrivez votre demande, ou partez d’un exemple'}
 ];
-function besField(x,f){return '<label class="res-l" for="b'+f.k+'-'+x.id+'">'+f.t+'</label><textarea class="res-in" id="b'+f.k+'-'+x.id+'" rows="1" data-bf="'+f.k+'" data-bi="'+x.id+'" placeholder="'+esc(f.p)+'">'+esc(x[f.k])+'</textarea>'}
+function besField(x,f){return '<label class="res-l" for="b'+f.k+'-'+x.id+'">'+f.t+'</label><textarea class="res-in" id="b'+f.k+'-'+x.id+'" rows="1" autocapitalize="none" data-bf="'+f.k+'" data-bi="'+x.id+'" placeholder="'+esc(f.p)+'">'+esc(x[f.k])+'</textarea>'}
 function vBesoins(){
   var g=besGet(), it=g.items, on={}, sel=besSel(), plus=it.length>3; it.forEach(function(x){on[x.id]=1});
-  var chip=function(id,t){return '<button type="button" class="chip" data-bes="'+id+'" aria-pressed="'+!!on[id]+'">'+esc(t)+'</button>'};
+  var chip=function(id,t){return '<button type="button" class="chip bes-w" data-bes="'+id+'" aria-pressed="'+!!on[id]+'">'+esc(t)+'</button>'};
   return '<section class="view"><button type="button" class="back" data-back="1">← Retour</button>'+
    '<h1 class="h1">Nos besoins à deux</h1><p class="lead">Repérez ce qui compte pour vous dans une relation, puis trouvez les mots pour le dire.</p>'+
    '<div class="private">'+ICON_LOCK+'<span>Vos réponses s’enregistrent sur ce téléphone au fil de l’écriture. Rien n’est envoyé automatiquement, et vous pouvez tout effacer en bas de cette page.</span></div>'+
@@ -1060,10 +1065,10 @@ function vBesoins(){
    secH('Mes besoins dans cette relation')+'<p class="help">Touchez ce qui compte pour vous.</p>'+
    BES_FAM.map(function(f,i){return '<div class="bes-f" role="group" aria-labelledby="besf'+i+'"><h3 id="besf'+i+'">'+f.t+'</h3><div class="chips wrap">'+f.b.map(function(b){return chip(b[0],b[1])}).join('')+'</div></div>'}).join('')+
    '<div class="bes-f"><h3 id="besfx">Un autre besoin, avec mes mots</h3>'+(it.some(function(x){return !BES_IDX[x.id]})?'<div class="chips wrap" role="group" aria-labelledby="besfx" style="margin-bottom:8px">'+it.filter(function(x){return !BES_IDX[x.id]}).map(function(x){return chip(x.id,x.t)}).join('')+'</div>':'')+
-     '<div class="bes-add"><input class="res-in" id="besNew" type="text" maxlength="60" aria-labelledby="besfx" placeholder="Ex. : de la douceur"><button type="button" class="btn" data-besnew="1" aria-label="Ajouter ce besoin">Ajouter</button></div></div>'+
+     '<div class="bes-add"><input class="res-in" id="besNew" type="text" autocapitalize="none" maxlength="60" aria-labelledby="besfx" placeholder="Ex. : de la douceur"><button type="button" class="btn" data-besnew="1" aria-label="Ajouter ce besoin">Ajouter</button></div></div>'+
    secH('Où j’en suis')+
    (!it.length?'<p class="empty">Vos besoins apparaîtront ici dès que vous en aurez choisi un.</p>':
-     (plus?'<p class="help">Vous avez choisi '+it.length+' besoins. Gardez-en trois au plus pour commencer.</p><div class="chips wrap" role="group" aria-label="Les besoins à explorer, trois au plus">'+it.map(function(x){return '<button type="button" class="chip" data-bessel="'+x.id+'" aria-pressed="'+!!x.sel+'"'+(!x.sel&&sel.length>=3?' disabled':'')+'>'+esc(besLab(x))+'</button>'}).join('')+'</div>':'')+
+     (plus?'<p class="help">Vous avez choisi '+it.length+' besoins. Gardez-en trois au plus pour commencer.</p><div class="chips wrap" role="group" aria-label="Les besoins à explorer, trois au plus">'+it.map(function(x){return '<button type="button" class="chip bes-w" data-bessel="'+x.id+'" aria-pressed="'+!!x.sel+'"'+(!x.sel&&sel.length>=3?' disabled':'')+'>'+esc(besLab(x))+'</button>'}).join('')+'</div>':'')+
      (sel.length>1?'<p class="help">Les besoins importants et peu présents en ce moment remontent en tête.</p>':'')+
      '<ol class="res-list" id="besList">'+sel.map(function(x,i){return '<li class="res-it bes-it"><div class="res-head"><span class="res-n" aria-hidden="true">'+(i+1)+'</span><h3>'+esc(besLab(x))+'</h3></div><div class="res-body">'+besScale(x,'imp','Important pour moi','Un peu','Beaucoup')+besScale(x,'pre','Présent en ce moment','Très peu','Beaucoup')+'</div></li>'}).join('')+'</ol>')+
    (sel.length?secH('Le dire en « je »')+'<p class="help">Commencez par ce que vous ressentez, puis décrivez la situation. Tout est modifiable.</p>'+
