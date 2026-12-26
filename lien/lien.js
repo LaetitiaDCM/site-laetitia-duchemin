@@ -3,12 +3,14 @@
    - Une case s'ouvre chaque jour ; les jours passés restent ouverts jusqu'au 14.
    - Rien n'est envoyé : les gestes cochés et le choix « masquer » restent sur le téléphone (localStorage).
    - Aperçu à une date donnée : ajouter ?lien=2027-02-05 à l'adresse (gardé pendant la visite).
-   Textes validés par Laetitia le 26/12/2026. Pour modifier un geste : uniquement le tableau JOURS ci-dessous. */
+   Textes validés par Laetitia le 26/12/2026. Pour modifier un geste : uniquement le tableau JOURS ci-dessous.
+   Fiches « Édition Saint-Valentin » : lien/fiches/affiche-<id>-saint-valentin-<EDITION>.pdf. Une nouvelle année demande de nouvelles fiches, puis de changer EDITION. */
 (function(){
 'use strict';
 
+var EDITION=2027;
 /* t : le geste · l : liens, [libellé, type, valeur]
-   types : fiche (fiche de l'appli, PDF sur le site) · pdf (PDF seulement) · outil (« Nos besoins à deux ») */
+   types : fiche (existe dans l'appli, PDF de l'édition en plus) · pdf (PDF de l'édition seulement) · outil (« Nos besoins à deux ») */
 var JOURS=[
  {t:"Me poser trois minutes et me demander : « De quoi ai-je besoin aujourd’hui ? »", l:[['Mes besoins fondamentaux','fiche','mes-besoins-fondamentaux']]},
  {t:"Remarquer une sensation agréable dans mon corps : une chaleur, une détente, l’appui de mes pieds au sol."},
@@ -53,6 +55,8 @@ var css=
 '.ln{margin:0 auto;max-width:1080px;padding:0 16px}.app .ln{padding:0;margin:0;width:100%;min-width:0;max-width:none}'+
 '.ln-box{background:linear-gradient(160deg,#3a1163 0%,#22135e 55%,#0d2c8c 100%);border:1px solid rgba(217,166,72,.55);border-radius:20px;padding:22px 16px 14px;margin:28px 0;color:#f3ecdf;box-shadow:0 10px 30px rgba(27,17,64,.25)}'+
 '.app .ln-box{margin:0}'+
+'.ln-ban{display:block;width:calc(100% + 32px);max-width:660px;height:auto;margin:-12px -16px 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}'+
+'@media (min-width:700px){.ln-ban{width:100%;margin:-6px auto 10px}}'+
 '.ln h2,.ln h3{font-family:var(--serif,"Cormorant Garamond",Georgia,serif);font-weight:500;text-align:center;color:#ecd096;text-wrap:balance}'+
 '.ln h2{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.15;margin:0 0 4px}'+
 '.ln h3{font-size:1.3rem;line-height:1.2;margin:20px 0 4px}'+
@@ -99,7 +103,7 @@ function grille(a,b){
 }
 function html(){
   if(store.off) return '<p class="ln-off">Les 14 jours du lien sont masqués. <button type="button" class="ln-link" data-ln-on="1">Les afficher</button></p>';
-  return '<div class="ln-box"><h2>14 jours du lien</h2><p class="ln-sub">Prendre soin de soi, avant de prendre soin des autres</p>'+
+  return '<div class="ln-box"><img class="ln-ban" src="/lien/banderole.webp" width="960" height="303" alt="" decoding="async"><h2>14 jours du lien</h2><p class="ln-sub">Prendre soin de soi, avant de prendre soin des autres</p>'+
     '<p>Du 1er au 14 février, un petit geste par jour, à faire à votre rythme. Vous pouvez en passer, ou y revenir plus tard.</p>'+
     '<h3>'+esc('Semaine 1 : le lien à soi')+'</h3>'+grille(1,7)+
     '<h3>'+esc('Semaine 2 : de moi vers l’autre')+'</h3>'+
@@ -112,8 +116,9 @@ function html(){
 var dlg, retour=0;
 function lien(x){
   if(x[1]==='outil') return isApp?'<button type="button" class="ln-btn" data-tab="besoins">'+esc(x[0])+'</button>':'<a class="ln-btn" href="/appli/#besoins">'+esc(x[0])+'</a>';
-  if(x[1]==='fiche'&&isApp) return '<button type="button" class="ln-btn" data-fiche="'+x[2]+'">'+esc('Ouvrir la fiche : '+x[0])+'</button>';
-  return '<a class="ln-btn" href="/documents/affiche-'+x[2]+'.pdf" target="_blank" rel="noopener">'+esc('Télécharger la fiche : '+x[0])+'</a>';
+  var appli=x[1]==='fiche'&&isApp;
+  return (appli?'<button type="button" class="ln-btn" data-fiche="'+x[2]+'">'+esc('Ouvrir la fiche : '+x[0])+'</button>':'')+
+    '<a class="ln-btn" href="/lien/fiches/affiche-'+x[2]+'-saint-valentin-'+EDITION+'.pdf" target="_blank" rel="noopener">'+esc(appli?'Télécharger l’édition Saint-Valentin '+EDITION:'Télécharger la fiche : '+x[0])+'</a>';
 }
 function ouvrir(n){
   if(!dlg){
