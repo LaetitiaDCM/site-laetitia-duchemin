@@ -36,10 +36,10 @@ var css=
 
 function f(n){ return Math.round(n*10)/10 }
 
-/* Un fil en festons ; à chaque attache, un bouquet peint avec un cœur ; entre deux, des perles dorées et de petits cœurs réparés à l'or. */
+/* Un fil en festons ; à chaque attache, un bouquet peint (iris et Scilla luciliae) avec un cœur ; entre deux, des perles dorées et de petits cœurs réparés à l'or. */
 function draw(W){
   var small=W<600, n=Math.max(2,Math.round(W/(small?130:210))), span=W/n, y0=small?12:14, sag=small?13:17;
-  var bw=small?56:88, bh=bw*174/200, fil='', perles='', coeurs='', noeuds='';
+  var bw=small?56:88, bh=bw*172/200, fil='', perles='', coeurs='', noeuds='';
   for(var i=0;i<=n;i++){
     var x0=(i-.5)*span;
     fil+=(i?'':'M'+f(x0)+' '+y0)+' Q'+f(x0+span/2)+' '+f(y0+2*sag)+' '+f(x0+span)+' '+y0;
@@ -47,7 +47,7 @@ function draw(W){
     /* petit cœur au creux du feston, suspendu à un fil court */
     var cx=x0+span/2, cy=y0+sag, L=small?7:10, s=small?.24:.31;
     coeurs+='<g class="gc"><path d="M'+f(cx)+' '+f(cy)+'v'+L+'" stroke="var(--fil)" stroke-width="1" fill="none"/><g transform="translate('+f(cx-32*s)+' '+f(cy+L-8*s)+') scale('+s+')"><path d="M32 56C14 43 4 33 4 20 4 11 11 4 19 4c6 0 10.5 3 13 8 2.5-5 7-8 13-8 8 0 15 7 15 16 0 13-10 23-28 36z" fill="#b3202f" stroke="#d9a648" stroke-width="3"/><path d="M46 4l-3 9 5 6-4 9M7 29l9 2 4 9 8 5" fill="none" stroke="#f0cd7c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>';
-    if(i<n) noeuds+='<image href="/lien/noeud.webp" x="'+f(x0+span-bw/2)+'" y="'+f(y0-bh*.42)+'" width="'+bw+'" height="'+f(bh)+'"/>';
+    if(i<n) noeuds+='<image href="/lien/bouquet-iris.webp" x="'+f(x0+span-bw/2)+'" y="'+f(y0-bh*.42)+'" width="'+bw+'" height="'+f(bh)+'"/>';
   }
   return '<svg xmlns="http://www.w3.org/2000/svg" width="'+f(W)+'" height="'+H+'" viewBox="0 0 '+f(W)+' '+H+'" aria-hidden="true" focusable="false">'+
     '<path d="'+fil+'" fill="none" stroke="var(--fil)" stroke-width="1.2"/><g fill="var(--perle)">'+perles+'</g><g>'+coeurs+'</g>'+noeuds+'</svg>';
