@@ -159,7 +159,7 @@ async function exercices(acces, entree) {
     return [tete, ...trouvees.slice(0, n).map(detail), ...(suite.length ? [`Aussi : ${suite.join(" ; ")}.`] : []), tout, ...prudence, SECOURS].join("\n");
   };
   let n = trouvees.length;
-  while (n > 0 && ecrire(n).length > SORTIE_MAX) n--;
+  while (n > 0 && ecrire(n).length > (acces.max || SORTIE_MAX)) n--;
   return { texte: ecrire(n) };
 }
 
