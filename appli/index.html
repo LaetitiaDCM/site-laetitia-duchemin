@@ -426,6 +426,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 }
 .foot{font-size:.78rem;color:var(--muted);text-align:center;padding:10px 0 0}
 .stack.rdv{margin-top:14px;align-items:center}
+.foot.insta{padding:0;font-size:.92rem}.foot.insta a{display:inline-flex;align-items:center;min-height:44px}
 .stack.rdv .btn{padding:10px 22px;min-height:44px;font-size:.92rem}
 @media (prefers-reduced-motion:no-preference){.view{animation:in .25s ease-out}@keyframes in{from{opacity:.85;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
@@ -544,6 +545,7 @@ var RINGS='<img class="rings" src="/logo-260.webp" alt="" width="170" height="17
 
 var SITE='https://laetitia-duchemin-psychologue.fr';
 var RDV='https://rdv.deiz.fr/laetitia-duchemin-psychologue';
+var INSTA='https://www.instagram.com/laetitia.duchemin.psychologue/';
 function rdvBtn(c){return '<a class="btn'+(c?' '+c:'')+'" href="'+RDV+'" target="_blank" rel="noopener">Prendre rendez-vous</a>'}
 var TESTS=[
  {g:'Émotions et stress',id:'gad7',t:'Mon niveau d’anxiété',s:'GAD-7',n:'7 questions · 2 min',d:'La fréquence des signes d’anxiété au cours des deux dernières semaines.',u:'/anxiete/#questionnaire-gad-7',i:'wave'},
@@ -748,6 +750,7 @@ function vAccueil(){
    secH('J’ai besoin de','outils','Tous les exercices')+'<div class="chips wrap">'+bes+'</div>'+
    '<p class="foot">Une appli d’exercices et de psychoéducation. Elle ne remplace pas un accompagnement.</p>'+
    '<div class="stack rdv">'+rdvBtn()+'</div>'+
+   '<p class="foot insta"><a href="'+INSTA+'" target="_blank" rel="noopener">Laetitia Duchemin sur Instagram</a></p>'+
   '</section>';
 }
 function vTests(){
