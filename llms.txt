@@ -30,7 +30,7 @@
 - [Trauma de l'enfance](https://laetitia-duchemin-psychologue.fr/trauma-de-l-enfance/): trauma de l'enfance, négligence émotionnelle, étude ACE, traces à l'âge adulte, transmission entre générations, se reconstruire
 - [Honte et culpabilité](https://laetitia-duchemin-psychologue.fr/honte-et-culpabilite/): différence entre honte et culpabilité (Tangney), après un trauma, culpabilité du survivant, autocompassion
 - [Emprise](https://laetitia-duchemin-psychologue.fr/emprise/): emprise et relation toxique, contrôle coercitif, lien traumatique, « pervers narcissique » (terme non clinique), s'en libérer, ressources (3919, 119), pourquoi est-il si difficile de partir (élastique, cycle de la violence de Walker, espoir, isolement, doute, honte, liens concrets, peur), le moment de la séparation, « pervers narcissique » : origine (Racamier, Hirigoyen), comportements, narcissisme et trouble de la personnalité
-- [Une relation saine](https://laetitia-duchemin-psychologue.fr/relation-saine/): repères d'une relation saine (respect, sécurité, liberté, confiance, communication, réciprocité, soutien, réparation), base de sécurité, les conflits sont sains (Gottman), parler en « je » et Communication NonViolente, effet Michel-Ange et équilibre de la relation, Carl Gustav Jung, partager les bonnes nouvelles, boussole du calme, violentomètre, numéros d'aide
+- [Une relation saine](https://laetitia-duchemin-psychologue.fr/relation-saine/): repères d'une relation saine (respect, sécurité, liberté, confiance, communication, réciprocité, soutien, réparation), base de sécurité, fiche à cocher des signes d'une relation qui fait du bien, les conflits sont sains (Gottman), parler en « je » et Communication NonViolente, outil « Nos besoins à deux », effet Michel-Ange et équilibre de la relation, Carl Gustav Jung, partager les bonnes nouvelles, boussole du calme, violentomètre, numéros d'aide
 - [Le corps en psychothérapie](https://laetitia-duchemin-psychologue.fr/le-corps-en-psychotherapie/): mémoire du corps, neuroception, intéroception, mouvement et activité physique, respiration et cohérence cardiaque (guide animé), relaxation, sophrologie, stimulations bilatérales, EFT, approches corporelles du trauma
 - [IFS, les parts de soi](https://laetitia-duchemin-psychologue.fr/ifs/): modèle IFS de Richard Schwartz, managers, pompiers, exilés et Soi
 - [EFT clinique](https://laetitia-duchemin-psychologue.fr/eft/): EFT clinique, outil d'auto-soin, déroulé et 15 points de stimulation, points d'acupression et médecine chinoise (méridiens, Thought Field Therapy)
@@ -39,6 +39,12 @@
 - [Pornographie et comportements sexuels compulsifs](https://laetitia-duchemin-psychologue.fr/pornographie-comportements-sexuels-compulsifs/): perte de contrôle plutôt que fréquence (CIM-11), premier contact précoce, circuit de la récompense et escalade, honte et incongruence morale, place et ressenti du ou de la partenaire, pistes concrètes, accompagnement des personnes et des partenaires
 - [Fenêtre de tolérance](https://laetitia-duchemin-psychologue.fr/fenetre-de-tolerance/): trois états (fenêtre, hyper, hypoactivation), zone optimale d'apprentissage, échelle polyvagale, pendulation
 - [Hypersensibilité et haute sensibilité](https://laetitia-duchemin-psychologue.fr/hypersensibilite/): haute sensibilité (Clobert et Gauvrit), quatre dimensions, exercice du STOP
+- [Sommeil et cauchemars](https://laetitia-duchemin-psychologue.fr/sommeil/): cycles du sommeil, insomnie, hypersomnie, autres troubles, cauchemars, agenda du sommeil et conseils
+- [Trahison et infidélité](https://laetitia-duchemin-psychologue.fr/trahison-infidelite/): Trahison ou infidélité : comprendre le choc, les images qui reviennent, les premiers repères pour tenir et l’accompagnement individuel possible.
+- [Épuisement et burn-out](https://laetitia-duchemin-psychologue.fr/burn-out/): Burn-out : reconnaître les signes d’épuisement, le distinguer de la dépression, savoir vers qui se tourner et comment un accompagnement peut aider.
+- [Dépression](https://laetitia-duchemin-psychologue.fr/depression/): Dépression : les signes qui doivent alerter, le lien fréquent avec l’anxiété, les traitements recommandés et comment un accompagnement peut aider.
+- [Activité physique et santé mentale](https://laetitia-duchemin-psychologue.fr/activite-physique/): Activité physique et santé mentale : ce que les études montrent sur l’humeur, l’anxiété et le trauma, et comment commencer doucement, à votre rythme.
+- [Alimentation et santé mentale](https://laetitia-duchemin-psychologue.fr/alimentation-sante-mentale/): Alimentation et santé mentale : ce que les études montrent sur l’humeur, le microbiote et les compléments, à lire sans régime ni culpabilité.
 - [Personnalité](https://laetitia-duchemin-psychologue.fr/personnalite/): tempérament et caractère, les cinq grands traits (Big Five), questionnaire court BFI-10 avec graphique en araignée, trait de personnalité ou adaptation, la personnalité évolue (Roberts), synthèse personnalisée des résultats
 - [Anxiété](https://laetitia-duchemin-psychologue.fr/anxiete/): continuum stress, anxiété, angoisse, différence anxiété/angoisse, ruminations et anticipation du pire, ce qui l'entretient, repères pour l'apaiser
 - [Crise d'angoisse et attaque de panique](https://laetitia-duchemin-psychologue.fr/crise-d-angoisse/): comprendre la crise, le cercle de la peur, apprendre à baisser l'intensité
@@ -51,7 +57,7 @@
 - [TCTSY](https://laetitia-duchemin-psychologue.fr/tctsy/): Trauma Center Trauma-Sensitive Yoga, principes, recherche, accompagnement
 - [Confiance en soi](https://laetitia-duchemin-psychologue.fr/confiance-en-soi/): définition, sources selon Bandura, outil simple, roue « Image de moi » interactive, accompagnement
 - [Estime de soi](https://laetitia-duchemin-psychologue.fr/estime-de-soi/): les trois piliers, signes d'une estime de soi fragile, origines, échelle de Rosenberg, autocompassion et questionnaire de Neff (version courte), accompagnement
-- [Affirmation de soi](https://laetitia-duchemin-psychologue.fr/affirmation-de-soi/): quatre attitudes, méthode DESC, oser dire non (règle des trois « ne pas »), accompagnement
+- [Affirmation de soi](https://laetitia-duchemin-psychologue.fr/affirmation-de-soi/): quatre attitudes, méthode DESC, oser dire non (règle des trois « ne pas »), suradaptation relationnelle (silence de soi), accompagnement
 - [Syndrome de l'imposteur](https://laetitia-duchemin-psychologue.fr/syndrome-de-l-imposteur/): cycle de l'imposteur (Clance), cinq profils de Valerie Young, origines, repères pour l'apaiser, questionnaire : échelle de Clance (20 items)
 - [Résilience](https://laetitia-duchemin-psychologue.fr/resilience/): auto-compassion, faire surface avant de faire face, accompagnement intégratif
 - [Théorie polyvagale](https://laetitia-duchemin-psychologue.fr/theorie-polyvagale/): trois états du système nerveux autonome (Stephen Porges), utilisés comme cartographie clinique et fonctionnelle, appuyée sur des connaissances établies (réactions de défense, co-régulation, respiration), vidéo, lien avec la fenêtre de tolérance
@@ -60,6 +66,8 @@
 - [Appli Mes outils](https://laetitia-duchemin-psychologue.fr/appli/): appli web installable sans compte, fiches d'exercices, 8 audios guidés hors connexion (dont 4 pour les enfants), carnet personnel (trousse de secours, situation problématique, déclencheurs, agenda du sommeil, 5 moments positifs) stocké uniquement sur le téléphone et imprimable, accès aux 6 questionnaires du site
 - [Tarifs et modalités](https://laetitia-duchemin-psychologue.fr/#infos): première consultation 1 h (70 €), consultation 1 h (70 €), séance ICV 1 h à 1 h 30 (90 €), non remboursées par l'Assurance maladie, prise en charge partielle par certaines mutuelles selon le contrat, honoraires exonérés de TVA
 - [Réserver en ligne](https://rdv.deiz.fr/laetitia-duchemin-psychologue)
-- [Texte intégral du site](https://laetitia-duchemin-psychologue.fr/llms-full.txt): contenu complet des 53 pages, pour les assistants IA
+- [Instagram](https://www.instagram.com/laetitia.duchemin.psychologue/)
+- [TikTok](https://www.tiktok.com/@laetitiaducheminp)
+- [Texte intégral du site](https://laetitia-duchemin-psychologue.fr/llms-full.txt): contenu complet des 60 pages, pour les assistants IA
 
-Mis à jour le 13 décembre 2026.
+Mis à jour le 28 décembre 2026.

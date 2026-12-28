@@ -358,6 +358,36 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .tr-bloc .confirm{scroll-margin-bottom:170px}
 @media print{#printArea.trp{font-size:9pt}#printArea.trp header{margin-bottom:4pt}#printArea.trp p{margin:4pt 0 0}#printArea.trp p.urgp{margin-top:18pt}#printArea.trp li{overflow-wrap:anywhere}#printArea.trp ul{margin:0;padding-left:14pt}#printArea.trp .blank{border-bottom:.6pt solid #cfc4ae;height:14pt;margin:0}#printArea.trp h2.pt{margin:8pt 0 2pt;break-after:avoid}}
 #printArea{display:none}
+.res-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.res-it{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:8px 10px;scroll-margin-top:12px}
+.res-head{display:flex;align-items:center;gap:8px}
+.res-n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;font-weight:500;font-size:.92rem}
+.res-tog{flex:1;min-width:0;min-height:44px;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;padding:6px 2px;display:flex;flex-direction:column;gap:2px}
+.res-tog b{font-family:var(--serif);font-size:1.2rem;font-weight:600;line-height:1.15;overflow-wrap:anywhere}.res-tog span{font-size:.8rem;color:var(--muted)}
+.res-mv{display:flex;flex:0 0 auto}.res-mv button{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:1.2rem;cursor:pointer;border-radius:10px}.res-mv button:disabled{opacity:.3;cursor:default}
+.res-body{display:flex;flex-direction:column;gap:6px;padding:6px 4px 4px}
+.res-l{font-size:.86rem;font-weight:500;margin-top:6px}
+.res-in{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;min-height:46px;resize:none;overflow:hidden;box-sizing:border-box}
+.res-body .help{margin:2px 0 4px;font-size:.84rem;color:var(--muted)}
+.res-body .range{margin-top:8px}.res-body .range input{min-height:44px}
+.res-go{font-size:.88rem;margin:8px 0 0;display:flex;flex-direction:column;align-items:flex-start}.res-go span{color:var(--muted)}.res-go .linkbtn{display:inline-flex;align-items:center;min-height:44px;padding:0;font-size:.9rem;color:var(--ink);text-align:left}
+.res-ideas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.res-ideas li{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 12px}
+.res-ideas li>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.res-ideas b{font-weight:500}.res-ideas li>div span{font-size:.82rem;color:var(--muted)}
+.res-ideas .btn{flex:0 0 auto;padding:8px 16px;min-height:46px;font-size:.9rem}
+.res-ok{flex:0 0 auto;font-size:.8rem;color:var(--gold-deep);max-width:7em;text-align:center}
+/* nos besoins à deux */
+.bes-f h3,.bes-it h3{font-family:var(--serif);font-size:1.2rem;font-weight:600;line-height:1.15;margin:0}.bes-f h3{margin-bottom:8px}
+.bes-it h3{min-width:0;overflow-wrap:anywhere}
+.bes-it .range input{accent-color:var(--gold-deep)}
+.chip[data-bes][aria-pressed="true"],.chip[data-bessel][aria-pressed="true"],.chip[data-besqui][aria-pressed="true"]{border-color:var(--gold)}.chip[data-bes][aria-pressed="true"]::before,.chip[data-bessel][aria-pressed="true"]::before,.chip[data-besqui][aria-pressed="true"]::before{content:"✓"/"";margin-right:6px;color:var(--gold-soft)}
+.bes-c{text-align:center}
+.chip.bes-w{white-space:normal;text-align:left;border-radius:22px;flex:0 1 auto;max-width:100%;overflow-wrap:anywhere}.chip:disabled{opacity:.6;cursor:default}
+.bes-add{display:flex;gap:8px}.bes-add .res-in{flex:1;min-width:0}.bes-add .btn{padding:8px 16px;font-size:.9rem}
+.bes-ex{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.bes-ph{margin:10px 0 4px;padding:12px 14px;border-left:3px solid var(--gold);border-radius:8px;background:var(--tint);font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.35;overflow-wrap:anywhere}
+.bes-urg p{margin:0;font-size:.95rem}.bes-urg a{color:inherit}.bes-urg p a{display:inline-block;padding:11px 0;margin:-11px 0}.bes-urg dt a{display:inline-flex;align-items:center;min-width:44px;min-height:44px}
+@media print{#printArea.resp .rp{break-inside:avoid;border-top:.6pt solid #cfc4ae;padding-top:4pt;margin-top:6pt}#printArea.resp h2.pt small{font:400 8pt var(--sans);color:#56537a;margin-left:6pt}#printArea.resp .blank{display:block;border:0;border-bottom:.6pt dotted #8b84a8;height:18pt;margin:0}#printArea.resp header p{margin:0;color:#56537a}}
 @media print{
   @page{size:A4 landscape;margin:12mm}
   html,body{height:auto!important;min-height:0!important}
@@ -396,6 +426,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 }
 .foot{font-size:.78rem;color:var(--muted);text-align:center;padding:10px 0 0}
 .stack.rdv{margin-top:14px;align-items:center}
+.foot.insta{padding:0;font-size:.92rem}.foot.insta a{display:inline-flex;align-items:center;min-height:44px}
 .stack.rdv .btn{padding:10px 22px;min-height:44px;font-size:.92rem}
 @media (prefers-reduced-motion:no-preference){.view{animation:in .25s ease-out}@keyframes in{from{opacity:.85;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
@@ -417,6 +448,7 @@ ol.moms{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 <div id="printArea" aria-hidden="true"></div>
 
 <script src="/avent/avent.js"></script>
+<script src="/lien/lien.js"></script>
 <script>
 var DATA = {"besoins": [["crise", "Crise d'angoisse ou de panique"], ["anxiete", "Anxiété et stress"], ["emotions", "Émotions"], ["estime", "Estime de soi"], ["relations", "Relations et attachement"], ["trauma", "Trauma et dissociation"], ["habitude", "Changer une habitude"], ["sommeil", "Sommeil"], ["enfant", "Avec un enfant"], ["pro", "Pour les professionnels"]], "formats": [["audio", "Audio guidé"], ["remplir", "Fiche à remplir"], ["affiche", "Affiche à lire"]], "sos": ["la-crise-de-panique", "ancrage-5-4-3-2-1", "exercices-de-respiration"], "fiches": [{"id": "exercices-de-respiration", "t": "Exercices de respiration", "d": "Huit façons de revenir à son souffle : respiration consciente (audio guidé), mentale, numérique, paille, triangle, carrée, abdominale et cohérence cardiaque.", "img": "img/exercices-de-respiration.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-exercices-de-respiration.pdf", "page": "https://laetitia-duchemin-psychologue.fr/anxiete/", "b": ["crise", "anxiete", "emotions"], "f": ["audio", "affiche"], "tr": ["resp"]}, {"id": "la-coherence-cardiaque", "t": "La cohérence cardiaque", "d": "Inspirer cinq secondes, expirer cinq secondes : le rythme 365, avec un guide animé à suivre en ligne.", "img": "img/la-coherence-cardiaque.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-coherence-cardiaque.pdf", "page": "https://laetitia-duchemin-psychologue.fr/le-corps-en-psychotherapie/#la-coherence-cardiaque", "b": ["anxiete", "emotions"], "f": ["affiche"]}, {"id": "la-relaxation", "t": "La relaxation de Schultz", "d": "Une relaxation guidée par la voix, qui invite le corps à se détendre à travers des sensations de lourdeur et de chaleur.", "img": "img/la-relaxation.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-relaxation.pdf", "page": "https://laetitia-duchemin-psychologue.fr/exercices/relaxation-schultz/", "b": ["anxiete", "emotions"], "f": ["audio", "affiche"], "tr": ["relax"]}, {"id": "exercices-de-sophrologie", "t": "Exercices de sophrologie", "d": "Bouger et respirer pour relâcher les tensions du quotidien, dans la nuque, les épaules et le dos.", "img": "img/exercices-de-sophrologie.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-exercices-de-sophrologie.pdf", "page": "https://laetitia-duchemin-psychologue.fr/anxiete/", "b": ["anxiete", "emotions"], "f": ["affiche"]}, {"id": "ancrage-5-4-3-2-1", "t": "L'ancrage 5-4-3-2-1", "d": "Revenir au présent par les cinq sens quand on se sent « partir ».", "img": "img/ancrage-5-4-3-2-1.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-ancrage-5-4-3-2-1.pdf", "page": "https://laetitia-duchemin-psychologue.fr/dissociation/#un-outil-d-ancrage", "b": ["crise", "anxiete", "trauma", "emotions"], "f": ["affiche"]}, {"id": "la-pleine-conscience", "t": "La pleine conscience", "d": "Revenir au moment présent, sans jugement : choisir son point d'ancrage, faire une pause, marcher, et une progression en trois temps guidés.", "img": "img/la-pleine-conscience.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-pleine-conscience.pdf", "page": "https://laetitia-duchemin-psychologue.fr/pleine-conscience-sensible-au-trauma/", "b": ["anxiete", "trauma", "emotions"], "f": ["audio", "affiche"], "tr": ["resp", "body", "meteo"]}, {"id": "la-crise-de-panique", "t": "La crise de panique", "d": "Laisser passer la vague : les six étapes pour traverser la crise, et neuf outils pour revenir ici et maintenant.", "img": "img/la-crise-de-panique.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-crise-de-panique.pdf", "page": "https://laetitia-duchemin-psychologue.fr/crise-d-angoisse/", "b": ["crise"], "f": ["affiche"]}, {"id": "eft-clinique", "t": "L'EFT clinique", "d": "Des tapotements sur 15 points pour apaiser une émotion qui déborde.", "img": "img/eft-clinique.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-eft-clinique.pdf", "page": "https://laetitia-duchemin-psychologue.fr/eft/#comment-ca-se-passe", "b": ["crise", "anxiete", "emotions"], "f": ["affiche"]}, {"id": "pendulation", "t": "La pendulation", "d": "Osciller entre une sensation inconfortable et un appui extérieur, pour apprendre à mieux la supporter.", "img": "img/pendulation.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-pendulation.pdf", "page": "https://laetitia-duchemin-psychologue.fr/fenetre-de-tolerance/#elargir", "b": ["trauma", "emotions"], "f": ["affiche"]}, {"id": "la-roue-des-emotions", "t": "La roue des émotions", "d": "Six émotions universelles et les besoins qu'elles peuvent signaler, avec trois questions pour écouter une émotion.", "img": "img/la-roue-des-emotions.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-roue-des-emotions.pdf", "page": "https://laetitia-duchemin-psychologue.fr/les-emotions/#les-emotions-universelles", "b": ["emotions", "enfant"], "f": ["affiche"]}, {"id": "le-cerveau-dans-la-main", "t": "Le cerveau dans la main", "d": "Comprendre les débordements émotionnels avec le modèle de Daniel Siegel, et apprendre à refermer la main.", "img": "img/le-cerveau-dans-la-main.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-le-cerveau-dans-la-main.pdf", "page": "https://laetitia-duchemin-psychologue.fr/les-emotions/#un-outil-le-cerveau-dans-la-main", "b": ["emotions", "enfant"], "f": ["affiche"]}, {"id": "echelle-des-etats", "t": "L'échelle de mes états", "d": "L'exercice de Deb Dana : « Je me sens… et le monde est… », du bas vers le haut de l'échelle.", "img": "img/echelle-des-etats.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-echelle-des-etats.pdf", "page": "https://laetitia-duchemin-psychologue.fr/theorie-polyvagale/#l-echelle-de-ses-etats", "b": ["emotions", "trauma"], "f": ["remplir"]}, {"id": "fenetre-de-tolerance", "t": "La fenêtre de tolérance", "d": "Repérer ses trois états, de l'hyperactivation à l'hypoactivation, et ce qui aide à revenir dans sa zone.", "img": "img/fenetre-de-tolerance.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-fenetre-de-tolerance.pdf", "page": "https://laetitia-duchemin-psychologue.fr/regulation-emotionnelle/#la-fenetre-de-tolerance", "b": ["emotions", "trauma"], "f": ["affiche"]}, {"id": "les-messagers-du-bien-etre", "t": "Les messagers du bien-être", "d": "Dopamine, sérotonine, ocytocine, endorphines : les gestes du quotidien qui les soutiennent.", "img": "img/les-messagers-du-bien-etre.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-les-messagers-du-bien-etre.pdf", "page": "https://laetitia-duchemin-psychologue.fr/neuropsychologie/#messagers-du-bien-etre", "b": ["emotions"], "f": ["affiche"]}, {"id": "mon-carnet-des-declencheurs", "t": "Mon carnet des déclencheurs", "d": "Noter la situation, les sensations, l'émotion et ce qui a aidé, pour repérer ses déclencheurs et ses appuis.", "img": "img/mon-carnet-des-declencheurs.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mon-carnet-des-declencheurs.pdf", "page": "https://laetitia-duchemin-psychologue.fr/declencheurs-emotionnels/#mon-carnet", "b": ["emotions", "trauma"], "f": ["remplir"]}, {"id": "mes-besoins-fondamentaux", "t": "Mes besoins fondamentaux", "d": "Les cinq besoins affectifs décrits par Jeffrey Young, et des idées concrètes pour en prendre soin au quotidien.", "img": "img/mes-besoins-fondamentaux.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mes-besoins-fondamentaux.pdf", "page": "https://laetitia-duchemin-psychologue.fr/regulation-emotionnelle/", "b": ["emotions", "estime"], "f": ["affiche"]}, {"id": "regulation-emotionnelle", "t": "Des outils pour apaiser ses émotions", "d": "Moduler l'intensité d'une émotion en s'appuyant sur ce qui vous fait du bien : un souvenir, une personne, un lieu, un son.", "img": "img/regulation-emotionnelle.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-regulation-emotionnelle.pdf", "page": "https://laetitia-duchemin-psychologue.fr/regulation-emotionnelle/", "b": ["emotions"], "f": ["affiche"]}, {"id": "la-methode-tipp", "t": "La méthode TIPP", "d": "Quatre gestes du corps pour apaiser une émotion forte : ancrage par l'eau, shaking, respiration et relaxation musculaire.", "img": "img/la-methode-tipp.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-methode-tipp.pdf", "page": "https://laetitia-duchemin-psychologue.fr/regulation-emotionnelle/#la-methode-tipp", "b": ["crise", "anxiete", "emotions"], "f": ["affiche"]}, {"id": "me-parler-comme-a-un-ami", "t": "Me parler comme à un·e ami·e", "d": "Un détour vers l'auto-compassion : se dire ce qu'on dirait à un·e ami·e.", "img": "img/me-parler-comme-a-un-ami.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-me-parler-comme-a-un-ami.pdf", "page": "https://laetitia-duchemin-psychologue.fr/resilience/#un-detour-utile-s-adresser-a-soi-comme-a-un-e-ami-e", "b": ["estime"], "f": ["remplir"]}, {"id": "mes-5-moments-positifs", "t": "Mes 5 moments positifs du jour", "d": "Noter chaque jour cinq choses positives, agréables ou satisfaisantes : les petits moments qui ont fait du bien.", "img": "img/mes-5-moments-positifs.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mes-5-moments-positifs.pdf", "page": "https://laetitia-duchemin-psychologue.fr/confiance-en-soi/#un-outil-simple", "b": ["estime"], "f": ["remplir"], "carnet": "pos"}, {"id": "mes-petites-lueurs", "t": "Mes petites lueurs", "d": "Un carnet d'une semaine pour remarquer et noter les petites lueurs de sécurité du quotidien (d'après Deb Dana).", "img": "img/mes-petites-lueurs.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mes-petites-lueurs.pdf", "page": "https://laetitia-duchemin-psychologue.fr/dependance-affective/#un-deuxieme-outil-mes-petites-lueurs", "b": ["estime", "relations"], "f": ["remplir"]}, {"id": "agenda-du-sommeil", "t": "Mon agenda du sommeil", "d": "Noter ses nuits, ses siestes et sa forme pendant 15 jours à un mois, pour repérer ce qui favorise le sommeil et ce qui le perturbe.", "img": "img/agenda-du-sommeil.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-agenda-du-sommeil.pdf", "page": "", "b": ["sommeil", "anxiete"], "f": ["remplir"], "carnet": "som"}, {"id": "balance-decisionnelle", "t": "Ma balance décisionnelle", "d": "Quatre cases pour voir plus clair dans ce qui retient et ce qui motive à changer.", "img": "img/balance-decisionnelle.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-balance-decisionnelle.pdf", "page": "https://laetitia-duchemin-psychologue.fr/addictions/#deux-outils", "b": ["habitude"], "f": ["remplir"]}, {"id": "parler-en-je", "t": "Parler en « je »", "d": "Les quatre étapes de la Communication NonViolente, en commençant par le ressenti, pour ouvrir le dialogue.", "img": "img/parler-en-je.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-parler-en-je.pdf", "page": "https://laetitia-duchemin-psychologue.fr/relation-saine/#la-communication-nonviolente", "b": ["relations"], "f": ["affiche"]}, {"id": "hier-ou-aujourd-hui", "t": "Hier ou aujourd'hui ?", "d": "Cinq questions pour distinguer l'alarme ancienne de la situation présente, quand la peur d'être quitté·e monte.", "img": "img/hier-ou-aujourd-hui.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-hier-ou-aujourd-hui.pdf", "page": "https://laetitia-duchemin-psychologue.fr/peur-de-l-abandon/#un-outil-hier-ou-aujourd-hui", "b": ["relations", "trauma"], "f": ["affiche"]}, {"id": "traverser-l-absence", "t": "Traverser l'absence", "d": "Quatre étapes pour traverser l'absence de l'autre, pas à pas, en revenant vers la sécurité de son corps.", "img": "img/traverser-l-absence.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-traverser-l-absence.pdf", "page": "https://laetitia-duchemin-psychologue.fr/dependance-affective/#un-outil-traverser-l-absence", "b": ["relations"], "f": ["affiche"]}, {"id": "approche-et-fuite", "t": "Approche et fuite", "d": "Un carnet d'une semaine pour observer ses mouvements d'approche et de fuite dans la relation.", "img": "img/approche-et-fuite.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-approche-et-fuite.pdf", "page": "https://laetitia-duchemin-psychologue.fr/attachement-desorganise/#un-outil-reperer-ses-mouvements-d-approche-et-de-fuite", "b": ["relations", "trauma"], "f": ["remplir"]}, {"id": "calinotherapie", "t": "La câlinothérapie", "d": "Des moments de câlins réguliers entre parent et enfant, pour ressentir le lien.", "img": "img/calinotherapie.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-calinotherapie.pdf", "page": "https://laetitia-duchemin-psychologue.fr/li-icv-enfants-adolescents/#la-calinotherapie", "b": ["enfant", "relations"], "f": ["affiche"]}, {"id": "la-meteo-de-mes-emotions", "t": "La météo de mes émotions", "d": "Pour les enfants : repérer le temps qu'il fait en soi, ce dont on a besoin, et colorier où l'émotion se sent dans le corps.", "b": ["enfant", "emotions"], "f": ["audio", "remplir"], "img": "img/la-meteo-de-mes-emotions.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-meteo-de-mes-emotions.pdf", "page": "", "tr": ["meteo-enf", "rayon"]}, {"id": "respirer-en-jouant", "t": "Respirer en jouant", "d": "Pour les enfants : la fleur et la bougie, le ballon, la main, le nuage gris, le souffle du dragon.", "b": ["enfant", "anxiete", "emotions"], "f": ["audio", "affiche"], "img": "img/respirer-en-jouant.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-respirer-en-jouant.pdf", "page": "", "tr": ["souffle"]}, {"id": "mon-thermometre-de-la-colere", "t": "Mon thermomètre de la colère", "d": "Pour les enfants : repérer quand la colère monte, du vert au rouge, et ce qui aide à chaque niveau.", "b": ["enfant", "emotions"], "f": ["remplir"], "img": "img/mon-thermometre-de-la-colere.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mon-thermometre-de-la-colere.pdf", "page": ""}, {"id": "ma-boite-d-apaisement", "t": "Ma boîte d'apaisement", "d": "Pour les enfants : une boîte à remplir d'objets pour les cinq sens, qui aident à revenir au calme.", "b": ["enfant", "emotions"], "f": ["audio", "remplir"], "img": "img/ma-boite-d-apaisement.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-ma-boite-d-apaisement.pdf", "page": "", "tr": ["chat"]}, {"id": "mes-3-petits-bonheurs", "t": "Mes 3 petits bonheurs", "d": "Pour les enfants : le rituel du soir, trois petits moments qui ont fait du bien aujourd'hui.", "b": ["enfant", "estime"], "f": ["remplir"], "img": "img/mes-3-petits-bonheurs.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-mes-3-petits-bonheurs.pdf", "page": ""}, {"id": "accueillir-l-emotion-de-mon-enfant", "t": "Accueillir l'émotion de mon enfant", "d": "Pour les parents : la validation émotionnelle en cinq étapes, et des phrases qui aident à accueillir ce que l'enfant ressent.", "img": "img/accueillir-l-emotion-de-mon-enfant.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-accueillir-l-emotion-de-mon-enfant.pdf", "page": "https://laetitia-duchemin-psychologue.fr/validation-emotionnelle/", "b": ["enfant", "emotions", "relations"], "f": ["affiche"]}, {"id": "la-co-regulation", "t": "La co-régulation", "d": "Pour les parents : comment mon calme aide celui de mon enfant quand l'émotion déborde, et quoi faire quand je n'y arrive pas.", "img": "img/la-co-regulation.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-la-co-regulation.pdf", "page": "https://laetitia-duchemin-psychologue.fr/co-regulation/", "b": ["enfant", "emotions", "relations"], "f": ["affiche"]}, {"id": "fenetre-de-tolerance-A3", "t": "La fenêtre de tolérance, version murale", "d": "Une version grand format (A3), avec les trois zones et l'échelle qui remonte vers la sécurité, pour un cabinet ou une salle d'attente.", "img": "img/fenetre-de-tolerance-A3.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-fenetre-de-tolerance-A3.pdf", "page": "https://laetitia-duchemin-psychologue.fr/fenetre-de-tolerance/", "b": ["pro"], "f": ["affiche"]}, {"id": "fenetre-de-tolerance-li-icv", "t": "La fenêtre de tolérance pendant la LI-ICV", "d": "Comment l'activation émotionnelle peut fluctuer au fil des répétitions, puis se stabiliser dans la fenêtre.", "img": "img/fenetre-de-tolerance-li-icv.webp", "pdf": "https://laetitia-duchemin-psychologue.fr/documents/affiche-fenetre-de-tolerance-li-icv.pdf", "page": "https://laetitia-duchemin-psychologue.fr/li-icv/#deroule", "b": ["pro"], "f": ["affiche"]}], "tracks": [{"id": "relax", "fiche": "la-relaxation", "lab": "Relaxation", "t": "La relaxation autogène de Schultz", "meta": "11 min · lourdeur, chaleur, respiration", "src": "audio/relaxation-schultz.mp3", "dur": "11:04", "yt": "https://youtu.be/oqwQvymdX_Q"}, {"id": "resp", "fiche": "la-pleine-conscience", "lab": "Pleine conscience · 1", "t": "La respiration consciente", "meta": "7 min · suivre le mouvement naturel du souffle", "src": "audio/respiration-consciente.mp3", "dur": "6:31", "yt": "https://youtu.be/Aog8HDxqDs0"}, {"id": "body", "fiche": "la-pleine-conscience", "lab": "Pleine conscience · 2", "t": "Le body-scan", "meta": "10 min · parcourir le corps avec attention", "src": "audio/body-scan.mp3", "dur": "10:04", "yt": "https://youtu.be/QeoTge2MyZM"}, {"id": "meteo", "fiche": "la-pleine-conscience", "lab": "Pleine conscience · 3", "t": "La météo intérieure", "meta": "6 min · observer le temps qu’il fait en soi", "src": "audio/meteo-interieure.mp3", "dur": "6:01", "yt": "https://youtu.be/dUy8nwuoZFs"}, {"id": "souffle", "fiche": "respirer-en-jouant", "lab": "Pour les enfants", "t": "Le souffle magique", "meta": "4 min · des jeux de souffle pour se calmer", "src": "audio/souffle-magique-enfant.mp3", "dur": "4:24", "yt": "https://youtu.be/PnJ4EvUzA5c"}, {"id": "chat", "fiche": "ma-boite-d-apaisement", "lab": "Pour les enfants", "t": "Le chat qui se repose", "meta": "4 min · une petite relaxation tout en douceur", "src": "audio/chat-qui-se-repose-enfant.mp3", "dur": "4:19", "yt": "https://youtu.be/5w36c3fY5QI"}, {"id": "rayon", "fiche": "la-meteo-de-mes-emotions", "lab": "Pour les enfants", "t": "Le petit rayon de lumière", "meta": "4 min · écouter son corps, tout doucement", "src": "audio/petit-rayon-de-lumiere-enfant.mp3", "dur": "3:51", "yt": "https://youtu.be/aR-LaYQ7fno"}, {"id": "meteo-enf", "fiche": "la-meteo-de-mes-emotions", "lab": "Pour les enfants", "t": "La météo de mes émotions", "meta": "6 min · quel temps fait-il en moi ? Avec un adulte les premières fois", "src": "audio/meteo-des-emotions-enfant.mp3", "dur": "5:56", "yt": "https://youtu.be/ySpO8y1OvaU"}]};
 (function(){
@@ -513,6 +545,7 @@ var RINGS='<img class="rings" src="/logo-260.webp" alt="" width="170" height="17
 
 var SITE='https://laetitia-duchemin-psychologue.fr';
 var RDV='https://rdv.deiz.fr/laetitia-duchemin-psychologue';
+var INSTA='https://www.instagram.com/laetitia.duchemin.psychologue/', TIKTOK='https://www.tiktok.com/@laetitiaducheminp';
 function rdvBtn(c){return '<a class="btn'+(c?' '+c:'')+'" href="'+RDV+'" target="_blank" rel="noopener">Prendre rendez-vous</a>'}
 var TESTS=[
  {g:'Émotions et stress',id:'gad7',t:'Mon niveau d’anxiété',s:'GAD-7',n:'7 questions · 2 min',d:'La fréquence des signes d’anxiété au cours des deux dernières semaines.',u:'/anxiete/#questionnaire-gad-7',i:'wave'},
@@ -533,6 +566,8 @@ var GL={
  situ:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
  decl:'<path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16v.5"/>',
  som:'<path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/>',
+ duo:'<path d="M9.5 19.5C5 16 2.5 13.3 2.5 9.9A4 4 0 019.5 7.3a4 4 0 017 2.6c0 3.4-2.5 6.1-7 9.6z"/><path d="M15 5.6a3.6 3.6 0 016.5 2.3c0 2.9-1.9 5.2-5 7.9"/>',
+ res:'<path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/>',
  pos:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>'
 };
 function gl(k,cls){return '<span class="gl'+(cls?' '+cls:'')+'" aria-hidden="true"><svg viewBox="0 0 24 24">'+GL[k]+'</svg></span>'}
@@ -705,7 +740,9 @@ function vAccueil(){
    '<div class="hello"><h1 class="h1">'+hello()+'</h1><p>'+esc(d.charAt(0).toUpperCase()+d.slice(1))+'</p></div>'+
    installHTML()+'<button type="button" class="calm" data-tab="sos">'+RINGS+'<h2>Besoin de vous apaiser maintenant ?</h2><p>Trois outils pour faire baisser l’intensité, et les numéros d’urgence.</p><span class="go">Y aller</span></button>'+
    '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
-   (window.AVENT?AVENT.html():'')+
+   (resSaison()?'<button type="button" class="tr-card" data-tab="resolutions">'+gl('res','c-test')+'<span><b>Mes résolutions '+resYear()+'</b><span>Un plan d’action pour chacune, classé par priorité</span></span></button>':'')+
+   (besSaison()?BES_CARD:'')+
+   (window.AVENT?AVENT.html():'')+(window.LIEN?LIEN.html():'')+
    secH('Écouter','ecouter')+'<ul class="rail">'+DATA.tracks.map(trackCard).join('')+'</ul>'+
    secH('Mon carnet','carnet',last?'Mes pages':'')+'<div class="rail tools">'+TOOLS.map(function(o){return toolCard(o,1)}).join('')+'</div>'+
    (last?'<p class="help" style="font-size:.86rem;margin-top:-8px">Dernière page : '+esc(KLAB[last.kind||'beck'])+', '+esc(fmtDate(last.date))+'</p>':'')+
@@ -713,6 +750,7 @@ function vAccueil(){
    secH('J’ai besoin de','outils','Tous les exercices')+'<div class="chips wrap">'+bes+'</div>'+
    '<p class="foot">Une appli d’exercices et de psychoéducation. Elle ne remplace pas un accompagnement.</p>'+
    '<div class="stack rdv">'+rdvBtn()+'</div>'+
+   '<p class="foot insta"><a href="'+INSTA+'" target="_blank" rel="noopener">Laetitia Duchemin sur Instagram</a> · <a href="'+TIKTOK+'" target="_blank" rel="noopener">TikTok</a></p>'+
   '</section>';
 }
 function vTests(){
@@ -751,6 +789,8 @@ function vCarnet(){
   var nb=c.entries.filter(function(e){return !e.ex}).length;
   return '<section class="view"><div class="nb-cover"><img src="/logo-260.webp" alt="" width="170" height="170"><p class="lab">Laetitia Duchemin · psychologue</p><h1>Mon carnet</h1><p>'+(nb?nb+' page'+(nb>1?'s':'')+' écrite'+(nb>1?'s':'')+'. ':'')+'Votre trousse de secours et quatre outils à remplir pas à pas, à votre rythme.</p></div>'+
    '<button type="button" class="tr-card" data-tab="trousse">'+gl('situ','c-test')+'<span><b>Ma trousse de secours</b><span>Mes souvenirs, mes personnes soutenantes, mes sons…</span></span></button>'+
+   '<button type="button" class="tr-card" data-tab="resolutions">'+gl('res','c-test')+'<span><b>Mes résolutions '+resYear()+'</b><span>Un plan d’action pour chacune, classé par priorité</span></span></button>'+
+   BES_CARD+
    secH('Une nouvelle page')+'<div class="tabs4">'+TOOLS.map(function(o){return '<button type="button" class="divider" data-new="'+o.k+'"><span class="ong o-'+o.k+'">'+esc({beck:'Situation',decl:'Déclencheurs',som:'Sommeil',pos:'Moments positifs'}[o.k])+'</span><b>'+esc(o.t)+'</b><span class="d">'+esc(o.d)+'</span><span class="plus">+ Écrire</span></button>'}).join('')+'</div>'+
    '<div class="private">'+ICON_LOCK+'<span>Vos notes restent sur ce téléphone. Rien n’est envoyé automatiquement, ni à moi ni à personne. Vous choisissez ce que vous imprimez ou m’envoyez avant un rendez-vous.</span></div>'+
    (c.entries.length?secH('Mes pages')+(kinds.length>1?'<div class="chips" role="group" aria-label="Filtrer mes pages"><button type="button" class="chip" data-fk="" aria-pressed="'+(!fk)+'">Tout</button>'+kinds.map(function(k){return '<button type="button" class="chip" data-fk="'+k+'" aria-pressed="'+(fk===k)+'">'+esc(KLAB[k])+'</button>'}).join('')+'</div>':'')+
@@ -811,6 +851,300 @@ function trPrint(){
 }
 addEventListener('resize',function(){if(state.tab==='trousse') trGrow()});
 
+/* ---------- mes résolutions : une liste personnalisable, un plan pour chacune, gardée sur l'appareil ---------- */
+var RES_IDEES=[
+ {id:'sommeil',t:'Mieux dormir',pq:"Le sommeil m’aide à réguler mes émotions, ma concentration et mon énergie. Quelques habitudes régulières peuvent l’aider, sans chercher la nuit parfaite.",
+  pas:"Me lever à la même heure trois matins cette semaine, même après une nuit courte.",
+  mois:["Semaine 1 : noter mes nuits dans l’agenda du sommeil, sans rien changer.","Semaine 2 : garder une heure de lever régulière, le week-end compris.","Semaine 3 : installer un rituel calme avant le coucher, lumière douce et écrans posés.","Semaine 4 : si le sommeil ne vient pas, me lever pour une activité calme, puis revenir au lit quand la fatigue revient."],
+  coince:"Une mauvaise nuit ne défait pas mes efforts : je garde surtout mon heure de lever. Si les difficultés durent depuis plusieurs semaines, j’en parle à mon médecin.",
+  liens:[{fiche:'agenda-du-sommeil'},{page:'/sommeil/',l:'La page Sommeil'}]},
+ {id:'bouger',t:'Bouger un peu plus',pq:"Bouger, même un peu, peut soutenir mon humeur, mon sommeil et ma façon de vivre le stress. Le meilleur mouvement est celui qui me plaît.",
+  pas:"Marcher 10 minutes deux jours cette semaine, à l’heure qui me convient.",
+  mois:["Semaine 1 : choisir une activité qui me fait envie : marche, danse, vélo, étirements…","Semaine 2 : la pratiquer deux ou trois fois ; 10 minutes suffisent.","Semaine 3 : allonger un peu, ou ajouter une fois, si mon corps est d’accord.","Semaine 4 : repérer ce qui m’aide à m’y tenir : une heure fixe, une personne, une musique."],
+  coince:"La fatigue, une douleur ou un manque d’envie sont des informations : je reviens au plus petit pas, même 5 minutes. En cas de problème de santé, je demande conseil à mon médecin.",
+  liens:[{page:'/activite-physique/#par-ou-commencer',l:'Par où commencer'}]},
+ {id:'pauses',t:'Faire des pauses et souffler dans la journée',pq:"Le stress s’accumule quand mes journées s’enchaînent sans répit. De courtes pauses régulières aident mon corps à redescendre avant que la tension ne monte trop.",
+  pas:"Trois fois par jour cette semaine, faire trois respirations lentes en relâchant les épaules.",
+  mois:["Semaine 1 : associer une pause à un moment qui existe déjà : le café, la fin d’un appel, un trajet.","Semaine 2 : essayer un exercice de respiration ou la cohérence cardiaque, 5 minutes par jour.","Semaine 3 : ajouter une vraie pause sans écran dans la journée, même courte.","Semaine 4 : repérer les signes de tension dans mon corps, et m’arrêter dès qu’ils apparaissent."],
+  coince:"Une pause oubliée fait partie de l’apprentissage. Je choisis un repère visible, un post-it ou une alarme douce, et je reprends au moment suivant.",
+  liens:[{fiche:'exercices-de-respiration'},{fiche:'la-coherence-cardiaque'}]},
+ {id:'ecrans',t:'Passer moins de temps sur les écrans',pq:"Je veux choisir le temps que je passe sur les écrans, pour retrouver de la place pour le repos, les liens et le sommeil.",
+  pas:"Regarder mon temps d’écran de la semaine, sans me juger, et choisir un moment sans téléphone.",
+  mois:["Semaine 1 : repérer les moments où je prends mon téléphone sans l’avoir décidé.","Semaine 2 : laisser le téléphone hors de la chambre, ou en dehors des repas.","Semaine 3 : désactiver les notifications qui ne me sont pas utiles.","Semaine 4 : prévoir une activité pour le temps retrouvé : lire, sortir, appeler quelqu’un."],
+  coince:"Si le téléphone m’aide à apaiser une émotion difficile, c’est une information précieuse : je cherche une autre façon de m’apaiser, plutôt que de me l’interdire.",
+  liens:[{fiche:'balance-decisionnelle'}]},
+ {id:'limites',t:'Poser mes limites, oser dire non',pq:"Dire non à ce qui m’épuise, c’est dire oui à mes besoins. Une limite posée protège aussi la relation, en évitant que le ressentiment s’installe.",
+  pas:"Cette semaine, prendre un temps avant de dire oui : « Je te réponds demain. »",
+  mois:["Semaine 1 : repérer les situations où je dis oui alors que je pense non.","Semaine 2 : m’entraîner à dire non dans une situation simple, avec une personne sûre.","Semaine 3 : exprimer un besoin en commençant par « je » : « J’ai besoin de… »","Semaine 4 : remarquer ce que je ressens après avoir posé une limite, et ce qui a changé."],
+  coince:"La gêne après un non est fréquente au début, et elle diminue avec l’entraînement. Si dire non me paraît risqué dans une relation, j’en parle à un professionnel.",
+  liens:[{page:'/affirmation-de-soi/#oser-dire-non',l:'Oser dire non'},{fiche:'parler-en-je'}]},
+ {id:'douceur',t:'Me parler avec plus de douceur',pq:"La façon dont je me parle influence mon humeur et mon envie d’agir. Une voix intérieure bienveillante m’aide à me relever après une difficulté.",
+  pas:"Une fois cette semaine, quand je me critique, me demander : « Qu’est-ce que je dirais à un·e ami·e ? »",
+  mois:["Semaine 1 : remarquer les phrases dures que je m’adresse, sans les juger.","Semaine 2 : en reformuler une par jour, comme je le ferais pour un·e ami·e.","Semaine 3 : noter chaque soir une chose que j’ai bien faite, ou un effort fourni.","Semaine 4 : choisir une phrase douce qui m’aide, et la garder à portée de main."],
+  coince:"Ma voix critique est souvent ancienne, et elle s’adoucit avec le temps. Je peux dire des phrases douces avant d’y croire : remarquer la voix critique est déjà un pas.",
+  liens:[{fiche:'me-parler-comme-a-un-ami'}]},
+ {id:'plaisir',t:'Prendre du temps pour moi, pour le plaisir',pq:"Les moments agréables me rechargent, m’apaisent et nourrissent mon humeur. J’y ai droit, sans avoir à les mériter.",
+  pas:"Prévoir dans mon agenda 20 minutes pour une activité agréable, rien que pour moi.",
+  mois:["Semaine 1 : faire la liste des petites choses qui me font du bien.","Semaine 2 : en prévoir deux, comme un rendez-vous avec moi-même.","Semaine 3 : remarquer et noter les moments agréables de mes journées.","Semaine 4 : garder un moment pour moi chaque semaine, même court."],
+  coince:"Si rien ne me fait envie en ce moment, je commence par une activité très simple, et je remarque la moindre sensation agréable. Si ce manque d’envie dure, j’en parle à un professionnel.",
+  liens:[{fiche:'mes-5-moments-positifs'},{fiche:'les-messagers-du-bien-etre'}]},
+ {id:'liens',t:'Entretenir mes liens',pq:"Les relations qui me font du bien m’aident à traverser les moments difficiles. Elles se nourrissent de petits contacts réguliers.",
+  pas:"Envoyer un message à une personne à qui je pense, juste pour prendre des nouvelles.",
+  mois:["Semaine 1 : noter les personnes avec qui je me sens bien.","Semaine 2 : reprendre contact avec l’une d’elles.","Semaine 3 : proposer un moment ensemble : un appel, un café, une marche.","Semaine 4 : remarquer les relations qui me font du bien, et celles qui me fatiguent."],
+  coince:"Si reprendre contact me paraît difficile, je commence par un geste léger, comme un message court. Les liens peuvent aussi naître d’une activité, d’une association ou d’un groupe.",
+  liens:[{page:'/relation-saine/',l:'Une relation saine'}]},
+ {id:'alcool',t:'Faire le point sur l’alcool',pq:"Janvier est le mois du Dry January : l’occasion d’observer la place de l’alcool dans ma vie, sans me juger, et de choisir ce que je veux en faire.",
+  pas:"Noter cette semaine les moments où je bois, et ce que je ressens juste avant.",
+  mois:["Semaine 1 : observer sans rien changer : quand, combien, avec qui, pour quoi.","Semaine 2 : faire le point avec le questionnaire de la page Alcool.","Semaine 3 : choisir mon objectif : des jours sans alcool, boire moins, ou une pause d’un mois.","Semaine 4 : préparer une autre option pour les moments clés : une boisson, une activité, une personne à appeler."],
+  coince:"Si je bois régulièrement ou beaucoup, je fais le point avec un médecin avant de réduire fortement ou d’arrêter : un sevrage se prépare. Si l’alcool m’aide à supporter des émotions difficiles, un accompagnement peut m’aider à trouver d’autres appuis.",
+  liens:[{page:'/alcool/#faire-le-point',l:'Faire le point sur l’alcool'},{page:'/alcool/#changer-a-votre-rythme',l:'Changer à votre rythme'}]},
+ {id:'aide',t:'Demander de l’aide quand c’est trop lourd',pq:"Demander de l’aide est une compétence qui s’apprend. Savoir vers qui me tourner avant d’en avoir besoin rend la démarche plus simple le moment venu.",
+  pas:"Noter dans ma trousse de secours deux personnes que je peux appeler.",
+  mois:["Semaine 1 : repérer les signes qui me montrent que c’est trop lourd : sommeil, irritabilité, envie de m’isoler…","Semaine 2 : remplir ma trousse de secours avec mes personnes et mes ressources.","Semaine 3 : confier à une personne de confiance une chose qui me pèse.","Semaine 4 : si le poids reste là, prendre rendez-vous avec mon médecin ou un·e psychologue."],
+  coince:"Si je suis en détresse ou si des idées suicidaires me traversent, j’appelle le 3114, gratuit, 24 h/24. En cas d’urgence, j’appelle le 15 ou le 112.",
+  liens:[{tab:'trousse',l:'Ma trousse de secours'}]}
+];
+var RES_IDX={}; RES_IDEES.forEach(function(r){RES_IDX[r.id]=r});
+var RES_F=[
+ {k:'pq',t:'Pourquoi ça compte pour moi',p:'Ce que cette résolution peut m’apporter…'},
+ {k:'pas',t:'Mon premier petit pas cette semaine',p:'Un pas très concret, presque trop facile…'},
+ {k:'mois',t:'Sur un mois',p:'Semaine 1 : …\nSemaine 2 : …'},
+ {k:'coince',t:'Si ça coince',p:'Ce que je me dirai, ce que je ferai…'}
+];
+var RES_KEY='ld-resolutions';
+function resData(){try{var d=JSON.parse(localStorage.getItem(RES_KEY)||'null'); if(d&&d.items) return d}catch(e){} return {items:[]}}
+var resMem=null;
+function resGet(){if(!resMem) resMem=resData(); return resMem}
+function resSave(){try{localStorage.setItem(RES_KEY,JSON.stringify(resGet()))}catch(e){}}
+function resItem(id){return resGet().items.filter(function(x){return x.id===id})[0]}
+function resScore(x){return (x.imp||3)*(x.fais||3)}
+function resAdd(base){var r=RES_IDX[base], x={id:'r'+Date.now(),base:base||null,t:r?r.t:'',pq:r?r.pq:'',pas:r?r.pas:'',mois:r?r.mois.join('\n'):'',coince:r?r.coince:'',imp:3,fais:3};
+  resGet().items.push(x); resSave(); state.resOpen=x.id; return x}
+function resSaison(){var d=new Date(); return (d.getMonth()===11&&d.getDate()>=20)||d.getMonth()===0}
+function resYear(){var d=new Date(); return d.getMonth()===11&&d.getDate()>=20?d.getFullYear()+1:d.getFullYear()}
+function resLinks(x){var r=RES_IDX[x.base]; if(!r) return '';
+  return '<p class="res-go"><span>Pour aller plus loin :</span> '+r.liens.map(function(l){
+    if(l.fiche&&byId[l.fiche]) return '<button type="button" class="linkbtn" data-fiche="'+l.fiche+'">'+esc(byId[l.fiche].t)+'</button>';
+    if(l.tab) return '<button type="button" class="linkbtn" data-tab="'+l.tab+'">'+esc(l.l)+'</button>';
+    return l.page?'<a class="linkbtn" href="'+SITE+l.page+'" target="_blank" rel="noopener">'+esc(l.l)+'</a>':'';
+  }).join('')+'</p>'}
+function resScale(x,k,lab,lo,hi){var v=x[k]||3;
+  return '<div class="range"><label for="rs-'+k+'-'+x.id+'">'+lab+' : <b id="rsv-'+k+'-'+x.id+'">'+v+'</b> / 5</label><input id="rs-'+k+'-'+x.id+'" type="range" min="1" max="5" step="1" value="'+v+'" data-rs="'+k+'" data-ri="'+x.id+'"><div class="scale"><span>'+lo+'</span><span>'+hi+'</span></div></div>'}
+function resCard(x,i,n){
+  var nom=x.t.trim()||'Ma résolution', open=state.resOpen===x.id;
+  return '<li class="res-it" id="res-'+x.id+'"><div class="res-head"><span class="res-n" aria-hidden="true">'+(i+1)+'</span>'+
+    '<button type="button" class="res-tog" data-resopen="'+x.id+'" aria-expanded="'+open+'"><b>'+esc(nom)+'</b><span>Importance '+(x.imp||3)+'/5 · Faisable '+(x.fais||3)+'/5</span></button>'+
+    '<span class="res-mv"><button type="button" data-resmv="-1" data-ri="'+x.id+'" aria-label="Monter : '+esc(nom)+'"'+(i===0?' disabled':'')+'>↑</button><button type="button" data-resmv="1" data-ri="'+x.id+'" aria-label="Descendre : '+esc(nom)+'"'+(i===n-1?' disabled':'')+'>↓</button></span></div>'+
+    (open?'<div class="res-body">'+
+      '<label class="res-l" for="rt-'+x.id+'">Ma résolution</label><input class="res-in" id="rt-'+x.id+'" type="text" data-rf="t" data-ri="'+x.id+'" value="'+esc(x.t)+'" placeholder="Ex. : apprendre à me reposer">'+
+      RES_F.map(function(f){return '<label class="res-l" for="r'+f.k+'-'+x.id+'">'+f.t+'</label><textarea class="res-in" id="r'+f.k+'-'+x.id+'" rows="2" data-rf="'+f.k+'" data-ri="'+x.id+'" placeholder="'+esc(f.p)+'">'+esc(x[f.k])+'</textarea>'}).join('')+
+      '<p class="help">Tous les textes sont modifiables : gardez ce qui vous parle, changez le reste avec vos mots.</p>'+
+      resScale(x,'imp','À quel point c’est important pour moi','Un peu','Beaucoup')+resScale(x,'fais','À quel point c’est faisable en ce moment','Difficile','Facile')+
+      resLinks(x)+
+      (state.confirm==='resdel:'+x.id?confirmHTML('Retirer cette résolution ?','resdel','Retirer'):'<button type="button" class="linkbtn" data-resdel="'+x.id+'" style="align-self:flex-start">Retirer cette résolution</button>')+
+    '</div>':'')+'</li>'}
+function vResolutions(){
+  var d=resGet(), it=d.items, pris={}; it.forEach(function(x){if(x.base) pris[x.base]=1});
+  return '<section class="view"><button type="button" class="back" data-back="1">← Retour</button>'+
+   '<h1 class="h1">Mes résolutions '+resYear()+'</h1><p class="lead">Choisissez ce qui compte pour vous, transformez-le en petits pas, puis classez vos résolutions par priorité. Une à trois suffisent pour commencer.</p>'+
+   '<div class="private">'+ICON_LOCK+'<span>Vos résolutions s’enregistrent sur ce téléphone au fil de l’écriture. Rien n’est envoyé automatiquement.</span></div>'+
+   secH('Ma liste')+(it.length?'<ol class="res-list">'+it.map(function(x,i){return resCard(x,i,it.length)}).join('')+'</ol>':'<p class="empty">Votre liste est vide : ajoutez une idée ci-dessous, ou écrivez votre propre résolution.</p>')+
+   (it.length>3?'<p class="note">Vous avez choisi '+it.length+' résolutions. Pour commencer, gardez les trois premières : les autres attendront leur tour, sans pression.</p>':'')+
+   '<div class="stack">'+(it.length>1?'<button type="button" class="btn" data-ressort="1">Classer selon mes réponses</button><p class="help" style="margin:-4px 0 0;text-align:center">Les plus importantes et les plus faisables en premier. Vous pouvez ensuite les déplacer avec les flèches.</p>':'')+
+   '<button type="button" class="btn solid" data-resnew="1">+ Écrire ma propre résolution</button></div>'+
+   secH('Des idées pour commencer')+'<ul class="res-ideas">'+RES_IDEES.map(function(r){return '<li><div><b>'+esc(r.t)+'</b><span>'+esc(r.pq)+'</span></div>'+
+     (pris[r.id]?'<span class="res-ok">Dans ma liste</span>':'<button type="button" class="btn" data-resadd="'+r.id+'" aria-label="Ajouter : '+esc(r.t)+'">Ajouter</button>')+'</li>'}).join('')+'</ul>'+
+   '<div class="stack">'+(it.length?'<button type="button" class="btn solid" data-resprint="1">Imprimer ou enregistrer en PDF</button><button type="button" class="btn" data-resshare="1">Envoyer à ma psychologue</button>':'')+
+   '<a class="btn" href="'+SITE+'/documents/affiche-mes-resolutions.pdf" target="_blank" rel="noopener">Télécharger la fiche à remplir à la main</a>'+rdvBtn()+
+   (it.length?'<button type="button" class="linkbtn" data-copy="resolutions" style="align-self:center">Copier le texte</button>':'')+'</div>'+
+   (it.length?(state.confirm==='resall'?confirmHTML('Effacer toutes mes résolutions ?','reswipe'):'<button type="button" class="linkbtn" data-ask="resall" style="align-self:center">Effacer mes résolutions</button>'):'')+
+  '</section>';
+}
+function resGrow(){main.querySelectorAll('textarea.res-in').forEach(function(t){t.style.height='auto'; t.style.height=(t.scrollHeight+2)+'px'})}
+function resText(){var it=resGet().items; return ['Mes résolutions '+resYear(),''].concat(it.map(function(x,i){
+  return (i+1)+'. '+(x.t.trim()||'Ma résolution')+' (importance '+(x.imp||3)+'/5, faisable '+(x.fais||3)+'/5)\n'+RES_F.map(function(f){var v=(x[f.k]||'').trim(); return v?f.t+' :\n'+v+'\n':''}).filter(Boolean).join('')}))
+  .join('\n')}
+function resPrint(){
+  var p=$('#printArea'); if(!p){p=document.createElement('div');p.id='printArea';document.body.appendChild(p)}
+  p.className='trp resp';
+  var st=document.getElementById('tqPage'); if(st) st.remove();
+  st=document.createElement('style'); st.id='tqPage'; st.textContent='@page{size:A4 portrait;margin:12mm}'; document.body.appendChild(st);
+  p.innerHTML='<header><h1>Mes résolutions '+resYear()+'</h1><p>Par ordre de priorité</p></header>'+resGet().items.map(function(x,i){
+    return '<div class="rp"><h2 class="pt">'+(i+1)+'. '+esc(x.t.trim()||'Ma résolution')+' <small>Importance '+(x.imp||3)+'/5 · Faisable '+(x.fais||3)+'/5</small></h2>'+
+      RES_F.map(function(f){var v=(x[f.k]||'').trim(); return '<p><b>'+f.t+' :</b><br>'+(v?esc(v).replace(/\n/g,'<br>'):'<span class="blank"></span>')+'</p>'}).join('')+
+      '<p><b>Ce que j’ai remarqué :</b></p><p class="blank"></p><p class="blank"></p></div>'}).join('')+
+   '<footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
+  var done=function(){var x=document.getElementById('tqPage'); if(x) x.remove(); p.className=''; window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  try{window.print()}catch(e){}
+}
+function resClick(d,el){
+  if(d.resopen){state.resOpen=state.resOpen===d.resopen?null:d.resopen; state.confirm=null; render(); var b=main.querySelector('[data-resopen="'+d.resopen+'"]'); if(b) b.focus({preventScroll:true}); return true}
+  if(d.resadd){var x=resAdd(d.resadd); state.confirm=null; render(); var h=main.querySelector('#res-'+x.id); if(h){h.scrollIntoView({block:'start'}); var b2=h.querySelector('[data-resopen]'); if(b2) b2.focus({preventScroll:true})} toast('Ajoutée à ma liste'); return true}
+  if(d.resnew){var y=resAdd(null); state.confirm=null; render(); var t=main.querySelector('#rt-'+y.id); if(t){t.closest('li').scrollIntoView({block:'start'}); t.focus({preventScroll:true})} return true}
+  if(d.resmv){var it=resGet().items, i=it.indexOf(resItem(d.ri)), j=i+(+d.resmv); if(i<0||j<0||j>=it.length) return true; var tmp=it[i]; it[i]=it[j]; it[j]=tmp; resSave(); render();
+    var b3=main.querySelector('[data-resmv="'+d.resmv+'"][data-ri="'+d.ri+'"]'); if(!b3||b3.disabled) b3=main.querySelector('[data-resmv][data-ri="'+d.ri+'"]:not([disabled])'); if(b3) b3.focus({preventScroll:true}); return true}
+  if(d.ressort){resGet().items.sort(function(a,b){return resScore(b)-resScore(a)||(b.imp||3)-(a.imp||3)}); resSave(); render(); toast('Résolutions classées'); return true}
+  if(d.resdel){state.confirm='resdel:'+d.resdel; render(); var no=main.querySelector('.confirm [data-cancel]'); if(no) no.focus({preventScroll:true}); return true}
+  if(d['do']==='resdel'){var id=(state.confirm||'').split(':')[1], g=resGet(); g.items=g.items.filter(function(x){return x.id!==id}); resSave(); state.confirm=null; render(); toast('Résolution retirée'); return true}
+  if(d['do']==='reswipe'){resMem={items:[]}; resSave(); state.confirm=null; state.resOpen=null; render(); toast('Résolutions effacées'); return true}
+  if(d.resprint){resPrint(); return true}
+  if(d.resshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Mes résolutions')+'&body='+encodeURIComponent(resText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return true}
+  return false}
+function resInput(t){
+  if(t.dataset.rf){var x=resItem(t.dataset.ri); if(!x) return true; x[t.dataset.rf]=t.value; resSave(); if(t.tagName==='TEXTAREA') resGrow();
+    if(t.dataset.rf==='t'){var b=main.querySelector('[data-resopen="'+x.id+'"] b'); if(b) b.textContent=t.value.trim()||'Ma résolution'; var nm=t.value.trim()||'Ma résolution'; main.querySelectorAll('[data-resmv][data-ri="'+x.id+'"]').forEach(function(m){m.setAttribute('aria-label',(m.dataset.resmv==='-1'?'Monter : ':'Descendre : ')+nm)})} return true}
+  if(t.dataset.rs){var y=resItem(t.dataset.ri); if(!y) return true; y[t.dataset.rs]=+t.value; resSave(); var o=$('#rsv-'+t.dataset.rs+'-'+y.id); if(o) o.textContent=t.value;
+    var s=main.querySelector('[data-resopen="'+y.id+'"] span'); if(s) s.textContent='Importance '+(y.imp||3)+'/5 · Faisable '+(y.fais||3)+'/5'; return true}
+  return false}
+addEventListener('resize',function(){if(state.tab==='resolutions'||state.tab==='besoins') resGrow()});
+window.addEventListener('storage',function(ev){if(ev.key===RES_KEY){resMem=null; if(state.tab==='resolutions'){state.confirm=null; render()}}});
+
+/* ---------- nos besoins à deux : une seule page, gardée sur l'appareil, séparée du carnet ---------- */
+/* Un besoin : [identifiant, libellé à cocher, suite de « J'ai besoin… », exemples de demandes (suite de « Est-ce que tu serais d'accord pour… »)] */
+var BES_FAM=[
+ {t:'Sécurité',b:[
+  ['cadre','Savoir où nous en sommes','de savoir où nous en sommes',['que l’on prenne un moment cette semaine pour parler de nous ?','me dire comment tu vois les choses entre nous ?']],
+  ['compter','Pouvoir compter sur l’autre','de pouvoir compter sur toi',['me prévenir quand un plan change ?','que l’on se redise ce que chacun fait cette semaine ?']],
+  ['rassure','Être rassuré·e','d’être rassuré·e',['m’envoyer un message quand tu as du retard ?','me redire ce qui compte pour toi dans notre lien ?']]]},
+ {t:'Proximité',b:[
+  ['tendresse','La tendresse','de tendresse',['que l’on se prenne dans les bras en se retrouvant ?','que l’on s’installe l’un près de l’autre ce soir ?']],
+  ['temps','Du temps ensemble','de temps avec toi',['que l’on se garde une soirée cette semaine ?','que l’on partage un repas sans téléphone ?']],
+  ['ecoute','Être écouté·e','d’être écouté·e',['m’écouter dix minutes, sans chercher de solution ?','poser ton téléphone pendant que je te parle ?']]]},
+ {t:'Reconnaissance',b:[
+  ['merci','Être remercié·e','d’être remercié·e',['me le dire quand quelque chose que j’ai fait t’a aidé·e ?','que l’on se dise un merci par jour ?']],
+  ['valorise','Être valorisé·e','de me sentir valorisé·e',['me dire ce que tu apprécies chez moi ?','que l’on fête ensemble cette réussite ?']],
+  ['compris','Me sentir compris·e','de me sentir compris·e',['me redire avec tes mots ce que tu as compris ?','me poser des questions avant de me répondre ?']]]},
+ {t:'Liberté',b:[
+  ['pourmoi','Du temps pour moi','de temps pour moi',['que l’on choisisse chacun une soirée à soi dans la semaine ?','que l’on s’organise pour que chacun ait une heure à soi ce week-end ?']],
+  ['amis','Voir mes amis','de voir mes amis',['que l’on s’organise pour ma soirée de samedi avec mes amis ?','que l’on note les sorties de chacun dans un agenda ?']],
+  ['espace','Avoir mon espace','d’avoir mon espace',['que j’aie un coin à moi à la maison ?','me laisser un moment au calme quand je rentre ?']]]},
+ {t:'Partage',b:[
+  ['projets','Des projets communs','de projets communs',['que l’on choisisse un projet pour les prochains mois ?','que l’on parle de nos envies ce week-end ?']],
+  ['rire','Rire ensemble','de rire avec toi',['que l’on regarde quelque chose de drôle ce soir ?','que l’on ressorte un jeu ce week-end ?']],
+  ['activites','Des activités à deux','de faire des activités avec toi',['que l’on aille marcher ensemble dimanche ?','que l’on essaie une nouvelle activité ce mois-ci ?']]]},
+ {t:'Soutien',b:[
+  ['aide','Une aide concrète','d’une aide concrète',['m’accompagner à ce rendez-vous ?','t’occuper du repas ce soir ?']],
+  ['taches','Le partage des tâches','de partager les tâches',['que l’on se répartisse les tâches de la semaine ?','prendre en charge les courses cette semaine ?']],
+  ['reconfort','Du réconfort','de réconfort',['me prendre dans tes bras un moment ?','rester près de moi, sans forcément parler ?']]]}
+];
+var BES_IDX={}; BES_FAM.forEach(function(f){f.b.forEach(function(b){BES_IDX[b[0]]=b})});
+var BES_KEY='ld-besoins', besMem=null;
+function besNew(){return {qui:'',items:[]}}
+function besGet(){if(!besMem){try{var d=JSON.parse(localStorage.getItem(BES_KEY)||'null'); if(d&&d.items) besMem=d}catch(e){} if(!besMem) besMem=besNew()} return besMem}
+function besSave(){try{localStorage.setItem(BES_KEY,JSON.stringify(besGet()))}catch(e){}}
+function besItem(id){return besGet().items.filter(function(x){return x.id===id})[0]}
+function besLab(x){return BES_IDX[x.id]?BES_IDX[x.id][1]:x.t}
+/* Saisies libres : première lettre en minuscule, début de phrase déjà écrit retiré */
+function besMin(v,re){v=(v||'').trim().replace(/[\s.…]+$/,'').replace(/^[«"\s…]+/,''); if(re) v=v.replace(re,''); return /^[A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ]/.test(v)?v:v.charAt(0).toLowerCase()+v.slice(1)}
+function besDe(v){v=besMin(v,/^j[’']ai besoin\s*/i);
+  if(/^(de |du |des |d[’']|que |qu[’'])/i.test(v)) return v;
+  if(/^le /i.test(v)) return 'du '+v.slice(3); if(/^les /i.test(v)) return 'des '+v.slice(4);
+  return (/^([aeiouàâéèêëîïôœùû]|h[aeiouéêè])/i.test(v)&&!/^(haut|hauteur|hors|onz|oui)/i.test(v)?'d’':'de ')+v}
+function besAdd(id,t){var b=BES_IDX[id], g=besGet(), x={id:id,imp:3,pre:3,sel:besSel().length<3,sens:'',quand:'',bes:b?b[2]:besDe(t),dem:''}; if(!b) x.t=t; g.items.push(x); return x}
+/* Les besoins importants et peu présents en tête ; à égalité, l'ordre choisi. */
+function besScore(x){return (x.imp||3)*(6-(x.pre||3))}
+function besSel(){return besGet().items.filter(function(x){return x.sel}).map(function(x,i){return [x,i]}).sort(function(a,b){return besScore(b[0])-besScore(a[0])||a[1]-b[1]}).map(function(p){return p[0]})}
+/* La phrase commence par le ressenti, comme sur la page Relation saine et la fiche Parler en « je ». */
+function besPhrase(x){
+  var s=besMin(x.sens,/^je me (sens|suis senti[·a-z]*)\s+/i), q=besMin(x.quand,/^(quand|lorsque|lorsqu[’'])\s*/i), b=besMin(x.bes),
+    d=besMin(x.dem,/^est[- ]ce que tu serais d[’']accord\s*/i).replace(/[\s?!.]+$/,'');
+  return 'Je me sens '+(s||'…')+' quand '+(q||'…')+(!q||/[.!?]$/.test(q)?' ':'. ')+'J’ai besoin '+(b?besDe(b)+'. ':'de… ')+'Est-ce que tu serais d’accord '+(d?(/^(pour |d[’'])/i.test(d)?'':'pour ')+d:'pour…')+' ?'}
+function besScale(x,k,lab,lo,hi){var v=x[k]||3;
+  return '<div class="range"><label for="bs-'+k+'-'+x.id+'">'+lab+' : <b id="bsv-'+k+'-'+x.id+'">'+v+'</b> / 5</label><input id="bs-'+k+'-'+x.id+'" type="range" min="1" max="5" step="1" value="'+v+'" data-bs="'+k+'" data-bi="'+x.id+'"><div class="scale"><span>'+lo+'</span><span>'+hi+'</span></div></div>'}
+var BES_F=[
+ {k:'sens',t:'Je me sens…',p:'Ex. : seul·e, inquiet·ète, fatigué·e'},
+ {k:'quand',t:'quand… (les faits, comme une caméra les filmerait)',p:'Ex. : nous passons la soirée chacun sur son téléphone'},
+ {k:'bes',t:'J’ai besoin…',p:'Ex. : de temps avec toi'},
+ {k:'dem',t:'Est-ce que tu serais d’accord pour… (une demande concrète)',p:'Écrivez votre demande, ou partez d’un exemple'}
+];
+function besField(x,f){return '<label class="res-l" for="b'+f.k+'-'+x.id+'">'+f.t+'</label><textarea class="res-in" id="b'+f.k+'-'+x.id+'" rows="1" autocapitalize="none" data-bf="'+f.k+'" data-bi="'+x.id+'" placeholder="'+esc(f.p)+'">'+esc(x[f.k])+'</textarea>'}
+function vBesoins(){
+  var g=besGet(), it=g.items, on={}, sel=besSel(), plus=it.length>3; it.forEach(function(x){on[x.id]=1});
+  var chip=function(id,t){return '<button type="button" class="chip bes-w" data-bes="'+id+'" aria-pressed="'+!!on[id]+'">'+esc(t)+'</button>'};
+  return '<section class="view"><button type="button" class="back" data-back="1">← Retour</button>'+
+   '<h1 class="h1">Nos besoins à deux</h1><p class="lead">Repérez ce qui compte pour vous dans une relation, puis trouvez les mots pour le dire.</p>'+
+   '<div class="private">'+ICON_LOCK+'<span>Vos réponses s’enregistrent sur ce téléphone au fil de l’écriture. Rien n’est envoyé automatiquement, et vous pouvez tout effacer en bas de cette page.</span></div>'+
+   secH('Avec qui ?')+'<div class="chips wrap" role="group" aria-label="Avec qui ?">'+[['partenaire','Mon ou ma partenaire'],['proche','Un proche : ami·e, parent, frère ou sœur…']].map(function(q){return '<button type="button" class="chip bes-w" data-besqui="'+q[0]+'" aria-pressed="'+(g.qui===q[0])+'">'+q[1]+'</button>'}).join('')+'</div>'+
+   secH('Mes besoins dans cette relation')+'<p class="help">Touchez ce qui compte pour vous.</p>'+
+   BES_FAM.map(function(f,i){return '<div class="bes-f" role="group" aria-labelledby="besf'+i+'"><h3 id="besf'+i+'">'+f.t+'</h3><div class="chips wrap">'+f.b.map(function(b){return chip(b[0],b[1])}).join('')+'</div></div>'}).join('')+
+   '<div class="bes-f"><h3 id="besfx">Un autre besoin, avec mes mots</h3>'+(it.some(function(x){return !BES_IDX[x.id]})?'<div class="chips wrap" role="group" aria-labelledby="besfx" style="margin-bottom:8px">'+it.filter(function(x){return !BES_IDX[x.id]}).map(function(x){return chip(x.id,x.t)}).join('')+'</div>':'')+
+     '<div class="bes-add"><input class="res-in" id="besNew" type="text" autocapitalize="none" maxlength="60" aria-labelledby="besfx" placeholder="Ex. : de douceur"><button type="button" class="btn" data-besnew="1" aria-label="Ajouter ce besoin">Ajouter</button></div></div>'+
+   secH('Où j’en suis')+
+   (!it.length?'<p class="empty">Vos besoins apparaîtront ici dès que vous en aurez choisi un.</p>':
+     (plus?'<p class="help">Vous avez choisi '+it.length+' besoins. Gardez-en trois au plus pour commencer.</p><div class="chips wrap" role="group" aria-label="Les besoins à explorer, trois au plus">'+it.map(function(x){return '<button type="button" class="chip bes-w" data-bessel="'+x.id+'" aria-pressed="'+!!x.sel+'"'+(!x.sel&&sel.length>=3?' disabled':'')+'>'+esc(besLab(x))+'</button>'}).join('')+'</div>':'')+
+     (sel.length>1?'<p class="help">Les besoins importants et peu présents en ce moment remontent en tête.</p>':'')+
+     '<ol class="res-list" id="besList">'+sel.map(function(x,i){return '<li class="res-it bes-it"><div class="res-head"><span class="res-n" aria-hidden="true">'+(i+1)+'</span><h3>'+esc(besLab(x))+'</h3></div><div class="res-body">'+besScale(x,'imp','Important pour moi','Un peu','Beaucoup')+besScale(x,'pre','Présent en ce moment','Très peu','Beaucoup')+'</div></li>'}).join('')+'</ol>')+
+   (sel.length?secH('Le dire en « je »')+'<p class="help">Commencez par ce que vous ressentez, puis décrivez la situation. Tout est modifiable.</p>'+
+     '<ul class="res-list">'+sel.map(function(x,i){var b=BES_IDX[x.id], op=state.besOpen?state.besOpen===x.id:i===0;
+       return '<li class="res-it"><div class="res-head"><button type="button" class="res-tog" data-besopen="'+x.id+'" aria-expanded="'+op+'"><b>'+esc(besLab(x))+'</b><span>'+(op?'Ma phrase':'Écrire ma phrase')+'</span></button></div>'+
+       (op?'<div class="res-body">'+BES_F.map(function(f){return besField(x,f)}).join('')+
+         (b?'<p class="help">Des exemples de demandes :</p><div class="bes-ex">'+b[3].map(function(e,j){return '<button type="button" class="chip bes-w" data-besex="'+j+'" data-bi="'+x.id+'">'+esc('… '+e)+'</button>'}).join('')+'</div>':'')+
+         '<blockquote class="bes-ph" id="bph-'+x.id+'">« '+esc(besPhrase(x))+' »</blockquote></div>':'')+'</li>'}).join('')+'</ul>'+
+     '<p class="note">Une demande laisse à l’autre la possibilité de dire non : on cherche alors une solution ensemble.</p>':'')+
+   secH('À deux, si vous le souhaitez')+'<p class="help">Chacun remplit l’outil de son côté. Puis vous comparez vos réponses et vous en parlez, à un moment calme.</p>'+
+   '<div class="stack">'+(sel.length?'<button type="button" class="btn solid" data-besprint="1">Imprimer ou enregistrer en PDF</button><button type="button" class="btn" data-besshare="1">Envoyer à ma psychologue</button>':'')+
+   '<button type="button" class="btn" data-fiche="parler-en-je">Ouvrir la fiche : Parler en « je »</button>'+
+   '<a class="btn bes-c" href="'+SITE+'/documents/affiche-les-signes-d-une-relation-qui-fait-du-bien.pdf" target="_blank" rel="noopener">Télécharger la fiche : Les signes d’une relation qui fait du bien</a>'+
+   (sel.length?'<button type="button" class="linkbtn" data-copy="besoins" style="align-self:center">Copier le texte</button>':'')+'</div>'+
+   '<div class="urg bes-urg"><p>Si exprimer un besoin vous fait peur dans cette relation, si l’autre vous dénigre, vous surveille ou vous menace, la page <a href="'+SITE+'/emprise/" target="_blank" rel="noopener">Emprise</a> peut vous aider à y voir plus clair.</p><dl>'+
+     '<dt><a href="tel:3919">3919</a></dt><dd>Violences Femmes Info, gratuit, anonyme, 24 h/24, 7 j/7</dd>'+
+     '<dt><a href="tel:116006">116 006</a></dt><dd>Aide aux victimes, pour toutes et tous, gratuit, 7 j/7, de 9 h à 20 h</dd>'+
+     '<dt><a href="tel:17">17</a></dt><dd>Police ou gendarmerie, en cas de danger (ou le 112)</dd></dl></div>'+
+   '<div class="stack rdv">'+rdvBtn()+'</div>'+
+   (it.length||g.qui?(state.confirm==='besall'?confirmHTML('Effacer toutes mes réponses ?','beswipe'):'<button type="button" class="linkbtn" data-ask="besall" style="align-self:center">Effacer mes réponses</button>'):'')+
+  '</section>';
+}
+function besQui(){return {partenaire:'Avec mon ou ma partenaire',proche:'Avec un proche'}[besGet().qui]||''}
+/* Une phrase n'est reprise que si la personne l'a commencée. */
+function besEcrit(x){return !!((x.sens||'')+(x.quand||'')+(x.dem||'')).trim()}
+function besText(){var au=besGet().items.filter(function(x){return !x.sel}).map(besLab);
+  return ['Nos besoins à deux',besQui(),''].concat(besSel().map(function(x,i){return (i+1)+'. '+besLab(x)+' (important '+(x.imp||3)+'/5, présent '+(x.pre||3)+'/5)'+(besEcrit(x)?'\n« '+besPhrase(x)+' »':'')+'\n'}),au.length?['Autres besoins qui comptent : '+au.join(', ')]:[]).filter(function(l,i){return i!==1||l}).join('\n')}
+function besPrint(){
+  var p=$('#printArea'); if(!p){p=document.createElement('div');p.id='printArea';document.body.appendChild(p)}
+  p.className='trp resp';
+  var st=document.getElementById('tqPage'); if(st) st.remove();
+  st=document.createElement('style'); st.id='tqPage'; st.textContent='@page{size:A4 portrait;margin:12mm}'; document.body.appendChild(st);
+  var au=besGet().items.filter(function(x){return !x.sel}).map(besLab);
+  p.innerHTML='<header><h1>Nos besoins à deux</h1><p>'+besQui()+'</p></header>'+besSel().map(function(x,i){
+    return '<div class="rp"><h2 class="pt">'+(i+1)+'. '+esc(besLab(x))+' <small>Important '+(x.imp||3)+'/5 · Présent '+(x.pre||3)+'/5</small></h2>'+
+      (besEcrit(x)?'<p>« '+esc(besPhrase(x))+' »</p>':'<p><b>Je me sens… quand… J’ai besoin… Est-ce que tu serais d’accord pour… ?</b></p><p class="blank"></p><p class="blank"></p>')+
+      '<p><b>Ce que l’autre en dit, ce que nous essayons :</b></p><p class="blank"></p><p class="blank"></p></div>'}).join('')+
+   (au.length?'<p style="margin-top:10pt"><b>Autres besoins qui comptent pour moi :</b> '+esc(au.join(', '))+'</p>':'')+
+   '<p style="margin-top:10pt">Une demande laisse à l’autre la possibilité de dire non : on cherche alors une solution ensemble.</p>'+
+   '<footer>Laetitia Duchemin · Psychologue clinicienne intégrative · laetitia-duchemin-psychologue.fr</footer>';
+  var done=function(){var x=document.getElementById('tqPage'); if(x) x.remove(); p.className=''; window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  try{window.print()}catch(e){}
+}
+function besFocus(q){var e=main.querySelector(q); if(e) e.focus({preventScroll:true})}
+/* Nouvel affichage sans que l'élément touché bouge à l'écran */
+function besRender(q){var a=main.querySelector(q), y=a?a.getBoundingClientRect().top:0; render(); var b=main.querySelector(q); if(b){window.scrollBy(0,b.getBoundingClientRect().top-y); b.focus({preventScroll:true})}}
+function besClick(d){
+  if(d.besqui){var g=besGet(); g.qui=g.qui===d.besqui?'':d.besqui; besSave(); besRender('[data-besqui="'+d.besqui+'"]'); return true}
+  if(d.bes){var x=besItem(d.bes), g2=besGet();
+    if(x){g2.items=g2.items.filter(function(y){return y!==x}); if(besSel().length<3){var n=g2.items.filter(function(y){return !y.sel})[0]; if(n) n.sel=true}} else besAdd(d.bes);
+    besSave(); besRender('[data-bes="'+d.bes+'"]'); return true}
+  if(d.besnew){var i=main.querySelector('#besNew'), v=i.value.trim(); if(!v){i.focus(); return true} besAdd('p'+Date.now(),v.charAt(0).toUpperCase()+v.slice(1)); besSave(); besRender('#besNew'); toast('Besoin ajouté'); return true}
+  if(d.bessel){var z=besItem(d.bessel); if(z){z.sel=!z.sel; besSave()} besRender('[data-bessel="'+d.bessel+'"]'); return true}
+  if(d.besopen){var c=main.querySelector('[data-besopen][aria-expanded="true"]'); state.besOpen=c&&c.dataset.besopen===d.besopen?'aucun':d.besopen; besRender('[data-besopen="'+d.besopen+'"]'); return true}
+  if(d.besex){var w=besItem(d.bi); w.dem=BES_IDX[w.id][3][+d.besex]; besSave(); besRender('[data-besex="'+d.besex+'"][data-bi="'+d.bi+'"]'); return true}
+  if(d['do']==='beswipe'){besMem=besNew(); try{localStorage.removeItem(BES_KEY)}catch(e){} state.confirm=null; state.besOpen=null; render(); window.scrollTo(0,0); toast('Réponses effacées'); return true}
+  if(d.besprint){besPrint(); return true}
+  if(d.besshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Nos besoins à deux')+'&body='+encodeURIComponent(besText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return true}
+  return false}
+function besInput(t){
+  if(t.dataset.bf){var x=besItem(t.dataset.bi); if(!x) return true; x[t.dataset.bf]=t.value; besSave(); resGrow(); var p=main.querySelector('#bph-'+x.id); if(p) p.textContent='« '+besPhrase(x)+' »'; return true}
+  if(t.dataset.bs){var y=besItem(t.dataset.bi); if(!y) return true; y[t.dataset.bs]=+t.value; besSave(); var o=main.querySelector('#bsv-'+t.dataset.bs+'-'+y.id); if(o) o.textContent=t.value; return true}
+  return false}
+/* Le classement se refait quand le curseur est relâché, et seulement si l'ordre change. */
+document.addEventListener('change',function(ev){var t=ev.target; if(!t.dataset||!t.dataset.bs) return;
+  var now=[].map.call(main.querySelectorAll('#besList [data-bs="imp"]'),function(i){return i.dataset.bi}).join(), want=besSel().map(function(x){return x.id}).join();
+  if(now!==want) besRender('#'+t.id)});
+document.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.id==='besNew'){ev.preventDefault(); besClick({besnew:1})}});
+window.addEventListener('storage',function(ev){if(ev.key===BES_KEY){besMem=null; if(state.tab==='besoins'){state.confirm=null; render()}}});
+function besSaison(){var d=new Date(); return d.getMonth()===1||!!window.LIEN}
+var BES_CARD='<button type="button" class="tr-card" data-tab="besoins">'+gl('duo','c-test')+'<span><b>Nos besoins à deux</b><span>Repérer ce qui compte, et le dire en « je »</span></span></button>';
 function vSOS(){
   var items=DATA.sos.map(function(id){return itemHTML(byId[id])}).join('');
   return '<section class="view"><button type="button" class="back" data-tab="accueil">← Accueil</button>'+
@@ -869,7 +1203,7 @@ function vFiche(){
 function playIco(){return aud.paused?'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>'}
 function mmss(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 
-function confirmHTML(msg,act){return '<div class="confirm" role="alertdialog" aria-label="Confirmation"><p style="margin:0">'+msg+'</p><div class="nav2"><button type="button" class="btn" data-cancel="1">Annuler</button><button type="button" class="btn solid" data-do="'+act+'">Effacer</button></div></div>'}
+function confirmHTML(msg,act,ok){return '<div class="confirm" role="alertdialog" aria-label="Confirmation"><p style="margin:0">'+msg+'</p><div class="nav2"><button type="button" class="btn" data-cancel="1">Annuler</button><button type="button" class="btn solid" data-do="'+act+'">'+(ok||'Effacer')+'</button></div></div>'}
 
 function filled(k,d){
   if(state.kind==='pos'){ if(k==='moments') return !!d.photo||(d.moments||[]).some(function(m){return (m||'').trim()}); return true; }
@@ -1016,15 +1350,16 @@ function render(){
   var t=state.tab, html;
   if(t==='sos') html=vSOS(); else if(t==='outils') html=vOutils(); else if(t==='fiche') html=vFiche();
   else if(t==='ecouter') html=vEcouter(); else if(t==='carnet') html=vCarnet(); else if(t==='step') html=vStep();
-  else if(t==='entry') html=vEntry(); else if(t==='trousse') html=vTrousse(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
+  else if(t==='entry') html=vEntry(); else if(t==='trousse') html=vTrousse(); else if(t==='resolutions') html=vResolutions(); else if(t==='besoins') html=vBesoins(); else if(t==='tests') html=vTests(); else if(t==='test') html=vTest(); else html=vAccueil();
   main.innerHTML=html;
   phShow();
   if(t==='trousse') trGrow();
+  if(t==='resolutions'||t==='besoins') resGrow();
   if(t==='outils') renderRes();
   if(t==='ecouter') syncPlayer();
   syncMini();
   navSync();
-  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',tests:'tests',test:'tests'}[t];
+  var tabFor={accueil:'accueil',sos:'accueil',outils:'outils',fiche:history.length&&history[history.length-1]==='outils'?'outils':'accueil',ecouter:'ecouter',carnet:'carnet',step:'carnet',entry:'carnet',trousse:'carnet',resolutions:'carnet',besoins:'carnet',tests:'tests',test:'tests'}[t];
   document.querySelectorAll('.tabs [data-tab]').forEach(function(b){b.setAttribute('aria-current',b.dataset.tab===tabFor?'page':'false')});
 }
 function go(tab){if(state.tab!==tab){navPush(); history.push(state.tab)} state.tab=tab; state.confirm=null; render(); window.scrollTo(0,0); var h=main.querySelector('h1'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
@@ -1161,7 +1496,7 @@ document.addEventListener('click',function(ev){
   if(d.b||d.f){var key=d.b?'b':'f',v=d.b||d.f,on=state[key][0]===v; state[key]=on?[]:[v]; main.querySelectorAll('[data-'+key+']').forEach(function(c){c.setAttribute('aria-pressed',!on&&c.dataset[key]===v)}); renderRes(); return}
   if(d.reset){state.b=[];state.f=[];state.q='';render();return}
   if(d.fiche){state.fiche=d.fiche;go('fiche');return}
-  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||(from==='trousse'?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse') window.scrollTo(0,0); return}
+  if(d.back){if(navN>0){navBack();return} var from=state.tab, prev=history.pop()||((from==='trousse'||from==='resolutions'||from==='besoins')?'carnet':'accueil'); state.tab=prev; state.confirm=null; render(); if(from==='trousse'||from==='resolutions'||from==='besoins') window.scrollTo(0,0); return}
   if(d.mini){ if(d.mini==='open'){go('ecouter');return}
     if(d.mini==='pp'){ if(aud.paused){var pm=aud.play(); if(pm&&pm.catch)pm.catch(function(){})} else aud.pause(); return}
     if(d.mini==='close'){aud.pause(); try{aud.currentTime=0}catch(x){} aud.removeAttribute('src'); aud.load(); syncMini(); return} }
@@ -1191,6 +1526,8 @@ document.addEventListener('click',function(ev){
   if(d.trprint){trPrint();return}
   if(d.trshare){var am=document.createElement('a'); am.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Ma trousse de secours')+'&body='+encodeURIComponent(trText()); am.click(); toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
   if(d['do']==='trwipe'){delete load().trousse; save(); state.confirm=null; render(); toast('Trousse effacée'); return}
+  if(resClick(d,el)) return;
+  if(besClick(d)) return;
   if(tqClick(d,el)) return;
   if(d.ask){state.confirm=d.ask;render();return}
   if(d.cancel){state.confirm=null;render();return}
@@ -1200,7 +1537,7 @@ document.addEventListener('click',function(ev){
   if(d.print){var all=load().entries, list=d.print==='all'?all.filter(function(x){return !x.ex}):all.filter(function(x){return x.id===d.print}); if(!list.length) list=all; printEntries(list); return}
   if(d.share){var e3=load().entries.filter(function(x){return x.id===d.share})[0], t3=entryText(e3);
     var a=document.createElement('a');a.href='mailto:'+PSY_MAIL+'?subject='+encodeURIComponent('Mon carnet avant notre rendez-vous')+'&body='+encodeURIComponent(t3);a.click();toast('Si rien ne s’ouvre, utilisez « Copier le texte »'); return}
-  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=d.copy==='trousse'?trText():entryText(e2);
+  if(d.copy){var e2=load().entries.filter(function(x){return x.id===d.copy})[0], txt=d.copy==='trousse'?trText():(d.copy==='resolutions'?resText():d.copy==='besoins'?besText():entryText(e2));
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('Copié')},function(){fallbackCopy(txt)})} else fallbackCopy(txt); return}
 });
 var PSY_MAIL='duchemin.laetitia.psy@gmail.com';
@@ -1237,6 +1574,8 @@ document.addEventListener('focusout',function(ev){var t=ev.target; if(t.dataset&
 document.addEventListener('input',function(ev){
   var t=ev.target;
   if(t.id==='q'){state.q=t.value;renderRes();return}
+  if(resInput(t)) return;
+  if(besInput(t)) return;
   if(t.dataset.trk){var tr=trData(), i=+t.dataset.i; if(t.dataset.p){tr.personnes[i][t.dataset.p]=t.value; if(t.dataset.p==='t'){var a=main.querySelector('[data-call="'+i+'"]'), n=trTel(t.value); a.hidden=!n; if(n) a.href='tel:'+n; else a.removeAttribute('href')}} else {tr[t.dataset.trk][i]=t.value; trGrow()} save(); return}
   if(t.dataset.k&&state.tab==='step'){updNext();}
   if(t.dataset.t==='jourP'&&state.draft){posDate2(t.value); return}
@@ -1253,8 +1592,9 @@ document.addEventListener('input',function(ev){
 var start=(location.hash||'').replace('#','');
 var fh=start.match(/^fiche=(.+)$/); if(fh&&byId[fh[1]]){state.fiche=fh[1];state.tab='fiche'}
 if(window.AVENT){AVENT.onchange=function(){if(state.tab==='accueil'||state.tab==='outils')render()}}
+if(window.LIEN){LIEN.onchange=function(){if(state.tab==='accueil')render()}}
 addEventListener('click',function(ev){var el=ev.target.closest('[data-av-fiche],[data-av-sos],[data-av-play]');if(!el)return;ev.preventDefault();var dl=document.querySelector('dialog.av-dlg');if(dl&&dl.open)dl.close();if(el.dataset.avSos){go('sos');return}if(el.dataset.avPlay){go('ecouter');playId(el.dataset.avPlay);return}state.fiche=el.dataset.avFiche;go('fiche')});
-if(['outils','ecouter','carnet','sos','tests','trousse'].indexOf(start)>-1) state.tab=start;
+if(['outils','ecouter','carnet','sos','tests','trousse','resolutions','besoins'].indexOf(start)>-1) state.tab=start;
 render();
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('/appli/sw.js',{scope:'/appli/'}).catch(function(){})}catch(e){}}
 })();

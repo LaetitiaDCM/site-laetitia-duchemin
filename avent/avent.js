@@ -48,7 +48,7 @@ var ARRIVEE = "Demain, deux petits lutins farceurs s'installent sur le site. Du 
 /* Nouvel An : décompte du 26 au 31 décembre, puis message et feu d'artifice du 1er au 7 janvier. */
 var NOUVEL_AN = [
  "Les lutins sont repartis, et une nouvelle année commence. Je vous souhaite qu'elle vous apporte de la douceur, des liens qui font du bien et des moments où vous vous sentez en sécurité.",
- "Prendre soin de sa santé mentale ne passe pas forcément par de grandes résolutions. Ce sont souvent de petits gestes, répétés à son rythme : une pause pour respirer, une émotion accueillie, une aide demandée quand c'est trop lourd.",
+ "Prendre soin de sa santé mentale passe souvent par de petits gestes, répétés à son rythme : une pause pour respirer, une émotion accueillie, une aide demandée quand c'est trop lourd.",
  "Si les fêtes ont été difficiles, vous n'avez rien à rattraper. Chaque jour peut être un nouveau départ, sans attendre le 1er janvier."
 ];
 var AIDE = '/exercices/#apaiser'; /* « Besoin d'aide maintenant » */
@@ -147,6 +147,7 @@ var css=
 '.av-in h2{margin-top:0}'+
 '.av-wide{display:block;width:100%;height:auto;margin:6px 0 8px;border-radius:14px}'+
 '.av-countbox{text-align:center;margin:6px 0 14px}'+
+'.av-res{text-align:center}.av-res a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:underline}'+
 '.av-countt{margin:0 0 6px;font:500 1.15rem/1.3 var(--serif,Georgia,serif);color:#ecd096;letter-spacing:.04em}'+
 '.av-count{display:flex;justify-content:center;gap:clamp(4px,1.5vw,8px);flex-wrap:nowrap}'+
 '.av-cu{display:flex;flex-direction:column;align-items:center;flex:1 1 0;min-width:0;max-width:78px;padding:8px 2px 6px;border:1px solid rgba(217,166,72,.55);border-radius:12px;background:rgba(13,8,48,.55)}'+
@@ -235,11 +236,13 @@ function countInner(){
   return u(d,d>1?'jours':'jour')+u(h,'heures')+u(m,'minutes')+u(sec,'secondes');
 }
 function countLabel(){ var ms=Math.max(0,left()), d=Math.floor(ms/864e5), h=Math.floor(ms%864e5/36e5), m=Math.floor(ms%36e5/6e4); function pl(n,w){return n+' '+w+(n>1?'s':'')} return 'Avant '+(YEAR+1)+' : '+pl(d,'jour')+', '+pl(h,'heure')+' et '+pl(m,'minute'); }
-function countHTML(){ return DAY>=26?'<div class="av-countbox"><p class="av-countt">Avant '+(YEAR+1)+'</p><div class="av-count" data-av-count role="timer" aria-label="'+countLabel()+'">'+countInner()+'</div></div>':''; }
+/* Résolutions : l'outil de l'appli Mes outils, proposé depuis l'accueil du site (décompte et message du Nouvel An). */
+function resHTML(){ return isApp?'':'<p class="av-hint av-res">Pour commencer l’année en douceur : choisissez vos résolutions, avec un plan d’action pour chacune. <a href="/appli/#resolutions">Préparer mes résolutions</a></p>'; }
+function countHTML(){ return DAY>=26?'<div class="av-countbox"><p class="av-countt">Avant '+(YEAR+1)+'</p><div class="av-count" data-av-count role="timer" aria-label="'+countLabel()+'">'+countInner()+'</div></div>'+resHTML():''; }
 function nyHTML(){
   return '<div class="av-box av-ny">'+(isApp?'<div class="av-fwzone" aria-hidden="true"><span class="av-year">'+NY+'</span><canvas class="av-fw"></canvas></div>':pic('bandeau','av-banner'))+
     '<h2>'+esc('Bonne année '+NY+' !')+'</h2>'+NOUVEL_AN.map(function(t){return '<p class="av-hint">'+esc(t)+'</p>'}).join('')+
-    '<p class="av-hint av-sign">Laetitia Duchemin</p>'+
+    '<p class="av-hint av-sign">Laetitia Duchemin</p>'+resHTML()+
     (calm()?'':'<div class="av-row"><button type="button" class="av-link" data-av-fw="1">Revoir le feu d’artifice</button></div>')+helpHTML()+'</div>';
 }
 function calm(){return !!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
