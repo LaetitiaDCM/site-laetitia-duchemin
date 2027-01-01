@@ -546,6 +546,8 @@ var RINGS='<img class="rings" src="/logo-260.webp" alt="" width="170" height="17
 var SITE='https://laetitia-duchemin-psychologue.fr';
 var RDV='https://rdv.deiz.fr/laetitia-duchemin-psychologue';
 var INSTA='https://www.instagram.com/laetitia.duchemin.psychologue/', TIKTOK='https://www.tiktok.com/@laetitiaducheminp';
+/* Même numéro et même message que la bulle WhatsApp du site (whatsapp-bulle.js) : questions pratiques, pas de suivi par message. */
+var WHATSAPP='https://wa.me/33759560600?text='+encodeURIComponent('Bonjour, j\'ai une question pratique (rendez-vous, organisation).');
 function rdvBtn(c){return '<a class="btn'+(c?' '+c:'')+'" href="'+RDV+'" target="_blank" rel="noopener">Prendre rendez-vous</a>'}
 var TESTS=[
  {g:'Émotions et stress',id:'gad7',t:'Mon niveau d’anxiété',s:'GAD-7',n:'7 questions · 2 min',d:'La fréquence des signes d’anxiété au cours des deux dernières semaines.',u:'/anxiete/#questionnaire-gad-7',i:'wave'},
@@ -750,6 +752,7 @@ function vAccueil(){
    secH('J’ai besoin de','outils','Tous les exercices')+'<div class="chips wrap">'+bes+'</div>'+
    '<p class="foot">Une appli d’exercices et de psychoéducation. Elle ne remplace pas un accompagnement.</p>'+
    '<div class="stack rdv">'+rdvBtn()+'</div>'+
+   '<p class="foot insta">Une question pratique ? <a href="'+WHATSAPP+'" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>'+
    '<p class="foot insta"><a href="'+INSTA+'" target="_blank" rel="noopener">Laetitia Duchemin sur Instagram</a> · <a href="'+TIKTOK+'" target="_blank" rel="noopener">TikTok</a></p>'+
   '</section>';
 }
